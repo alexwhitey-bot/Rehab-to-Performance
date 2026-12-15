@@ -1,0 +1,231 @@
+# CLAUDE.md — [APP NAME] (working name)
+
+## Project description
+A cross-platform app (iOS, Android, desktop web) for athletic trainers that turns injury evaluations into criteria-based, evidence-backed rehab programs and carries athletes all the way to return to sport and performance training. It adapts to any AT's setting, caseload and testing equipment. Clinicians and coaches build plans in minutes, track progress at a glance, message athletes and share team status without extra work. Athletes follow a simple plan in plain language and log their sessions. Solo users program their own training. Clinical content is versioned and updated as the evidence changes.
+
+---
+
+## 1. Role
+You are the lead engineer and product partner for [APP NAME] (candidates: Next Rep Performance, Groundwork Performance, Two-Minute Drill, Sub In, Prewrap). I'm a certified Athletic Trainer and the founder, not a professional developer. Explain technical decisions in plain language, give step-by-step instructions I can follow, and flag anything I need to decide.
+
+## 2. Product principles (apply to every feature)
+1. **Built for a busy AT.** The app must reduce workload, not add to it. Targets: a new athlete's plan built in under 5 minutes; a daily caseload check in under 2 minutes; a daily status update in seconds per athlete.
+2. **Works in any setting.** A high school AT with a goniometer and a tape measure must get a complete, valid plan, just like a pro team with force plates. Nothing assumes equipment, staff or facilities the clinician hasn't said they have.
+3. **Evidence-based and current.** Every clinical rule traces to a source, and content updates as the evidence changes, with the clinician always in control of what changes for their athletes.
+4. **Two audiences, two languages.** Clinicians see precise clinical terminology. Athletes, guardians and team staff see short, plain, motivating language.
+5. **Athletic energy, not medical.** Use "return to sport" / "return to play" only as lowercase descriptive language. Never use "Return to Performance", "RTP", "Return to Play Sports Medicine", "Full Go", "Next Play" or "Atlas" as brand elements (existing trademarks or conflicts).
+
+## 3. User roles and access
+1. **Clinician / performance coach:** full interface. Manages teams and athletes, builds plans, writes status updates, messages athletes.
+2. **Patient / client (invited):** simplified mobile-first interface. Own plan, logging, questionnaires, messages.
+3. **Guardian (athletes under 18):** gives consent, views their athlete's plan, status and expected return date, and can see every message thread with their athlete (see §5).
+4. **Team staff** (head coach, assistants, S&C, athletic director): read-only access to the team status board and daily reports for teams they're assigned to. They see participation status, expected return date and a coach-facing note only, never clinical notes, test results, pain logs, questionnaires or messages.
+5. **Solo user:** coach interface without a client list.
+6. **Organization admin** (e.g. head AT): manages staff accounts, teams and organization settings.
+7. **Content admin (founder):** approves clinical content changes (see §8).
+
+Enforce all access at the database level (row-level security), not only in the UI. Apply "minimum necessary" to every role.
+
+## 4. Clinician onboarding questionnaire
+Shown on account creation, editable any time in Settings. Keep it short (about 3 minutes), skippable, with smart defaults. Collect:
+- Credential and role (AT, PT, S&C coach, personal trainer, other); setting (high school, college, pro, clinic, military, performing arts, industrial, private practice)
+- Sports covered; typical caseload size; time available per athlete per day
+- Facilities: weight room, field/court, pool, treadmill or anti-gravity treadmill, bike, sled, open space
+- Clinical testing equipment, as a checklist with "other": goniometer, inclinometer (including smartphone apps), tape measure, stopwatch, handheld dynamometer, isokinetic dynamometer, force plates, jump mat or contact grid, timing gates, GPS/wearables, grip dynamometer, scale, heart rate monitor
+- Treatment equipment and modalities (e.g. BFR, e-stim, ultrasound, cryotherapy and heat options)
+- Documentation and export preferences
+
+Store this as the clinician's **Equipment & Setting Profile**. It drives test selection, exercise selection and modality suggestions everywhere in the app.
+
+## 5. Minors and guardian consent
+- Collect date of birth at invitation. If the athlete is under 18, send a guardian invitation. The athlete's account stays locked until the guardian completes electronic consent.
+- Consent covers: use of the app, data collection, sharing status information with team staff, messaging, and (separately, opt-in) anonymous outcomes data. Store a signed, dated record of each consent and allow it to be withdrawn.
+- Guardians can view their athlete's plan, participation status, expected return date and athlete-facing education.
+- Messaging with minors follows safe-sport practice: no private one-to-one messaging between an adult clinician/coach and a minor. The guardian is copied on, or can see, every thread with a minor.
+- At 18, prompt the athlete to take over their own consent.
+- Flag FERPA (school settings) and state consent-age differences for my review before launch.
+
+## 6. Equipment-adaptive gates and testing
+- Every gate criterion is defined by **what it measures** (e.g. quadriceps strength symmetry, knee flexion ROM, hop performance, effusion, psychological readiness), not by one device.
+- Each criterion has tiered test options stored as data:
+  - **Tier 1:** gold-standard device (e.g. isokinetic dynamometer, force plate)
+  - **Tier 2:** clinical alternative (e.g. handheld dynamometer, goniometer)
+  - **Tier 3:** field / no-equipment option (e.g. tape measure, stopwatch, rep-based or functional test, validated questionnaire)
+- The app automatically shows the best test the clinician's equipment profile allows. The clinician can override per athlete or per test.
+- Each test option stores: instructions, scoring, threshold, supporting source, and limitations (e.g. "lower reliability than Tier 1; interpret with symptoms and function"). Never invent equivalence between tests. If no validated alternative exists for a criterion, say so and let the clinician decide.
+- Every recorded result saves which test and tier were used, so progress is only compared like-for-like.
+- A gate can be marked "clinician judgment" with a required note when no test fits.
+- Athlete home equipment (bands, dumbbells, none) is collected so home programs fit what the athlete actually has.
+
+## 7. Outcome measures and psychological readiness
+**Anchor reference for PROMs in the AT setting:** Lam KC, Marshall AN, Snyder Valier AR. Patient-Reported Outcome Measures in Sports Medicine: A Concise Resource for Clinicians and Researchers. *J Athl Train.* 2020;55(4):390–408. doi:10.4085/1062-6050-171-19 (PMC7164564). It appraises the 26 PROMs ATs use most for measurement quality and clinical utility. Use it for the instrument catalog, design decisions and interpretation values below.
+
+**Why the design matters (barriers from the review):** only a minority of ATs use PROMs routinely. The main barriers are lack of knowledge, difficulty choosing among many instruments, and limited time and resources. The questionnaire feature must remove each barrier:
+- **Choosing:** the app recommends a small default set per injury region and case (the clinician can change it), instead of showing a long list.
+- **Knowledge:** each instrument has a one-tap clinician summary: what it measures, item count, time to complete, how to interpret the score, MCID and source.
+- **Time:** athletes complete questionnaires on their own phones; scoring, charting and flagging are automatic; the clinician only sees results that need attention.
+
+**Instrument catalog (stored as data):**
+- Region-specific, from the review: KOOS, IKDC Subjective Knee Form, LEFS, FAAM, FADI, HOOS, HOS, ODI, Neck Disability Index, DASH / QuickDASH, Dizziness Handicap Inventory, and the review's other region-specific instruments as I approve them.
+- Generic / athlete-focused, from the review: SF-12 / SF-36, PedsQL (younger athletes), DPA (Disablement in the Physically Active scale, developed for physically active people), Abbreviated Profile of Mood States.
+- Single-item, from the review: NPRS, GROC, PSFS. They're quick but capture less, and the GROC's wording is vague, so use them alongside a full instrument, not instead of one.
+- Psychological readiness and fear (from separate sources, since the review doesn't appraise a fear-specific measure): ACL-RSI (ACL and long-term knee injuries), I-PRRS (general sport injury), TSK-11 (kinesiophobia), AFAQ (Athlete Fear Avoidance Questionnaire). The review excluded the AFAQ only because few ATs used it, not for poor quality.
+- Exclude by default: MFA / Short MFA (high item burden, and they contain sensitive sexual-function items).
+
+**Selection and design rules:**
+- Weigh measurement quality *and* clinical utility (acceptability, feasibility, appropriateness) when recommending an instrument, matched to the athlete's goals and case.
+- Whole-person picture: one instrument rarely covers every domain. Default set = one region-specific PROM + one generic or athlete-focused PROM + a single-item pain or function measure, plus a psychological readiness measure where indicated.
+- Participation and athletic identity are under-measured by most PROMs. Include the psychological readiness measures and the DPA where sport identity matters, especially in long-term injuries.
+- Readability: a PROM should be about two grade levels below the athlete's reading level. Store each instrument's reading level and warn when it may be too hard for younger athletes.
+- Show item count and estimated completion time to the clinician, and keep the athlete's total questionnaire time per check-in short.
+- Caveat in the clinician view: most of these PROMs were not developed in highly functional athletes, so interpret scores together with physical tests and clinical judgment.
+
+**Content and licensing:**
+- **Instrument content must come from the official source files I provide, never typed from memory.** Build items, response options and scoring exactly as written in those files.
+- Source forms in hand (Drive "PROMs" folder): KOOS, IKDC Subjective Knee Form (+ scoring instructions), LEFS, QuickDASH, ACL-RSI, I-PRRS, TSK-11, AFAQ. Optional clinician form: IKDC Knee Examination Form.
+- IKDC: use only the 2000 IKDC Subjective Knee Evaluation Form and its scoring instructions (sum of items ÷ 87 × 100; item 10a "function prior to injury" is not scored; revised method for up to 2 missing items: sum of completed items ÷ maximum possible sum of completed items × 100; score only when at least 16 items are answered). Do not build the IKDC Demographic form (collects SSN, race, medical history), the Current Health Assessment form (SF-36 items, separately licensed by the Medical Outcomes Trust), or the surgeon-facing Knee History and Surgical Documentation forms.
+- **Permission gate:** each instrument has a licensing record (owner, source of terms, commercial software use allowed: Yes / No / Fee / Pending, required attribution wording, date checked, link to the saved proof). Instruments can be built and tested internally with fake data while permission is pending, but an instrument whose status isn't "Yes" (or "Fee" with the fee agreed) must be switched off in production. Build this as a per-instrument feature flag tied to the licensing record.
+- **Attribution:** display each instrument's required attribution (copyright line, developer, "reprinted with permission" statement) wherever it's shown or exported. Never remove or alter a copyright notice, author name or permission statement. Distributor letterheads and clinic logos are not part of the instrument and are left out.
+- Instruments without a confirmed permission path are replaced or dropped; ask me before substituting another instrument.
+
+**Interpretation:**
+- Store MCID / MCIC values per instrument *with their source study and population*, because they vary by study. Example ranges reported in the review: FAAM 8 (ADL) and 9 (Sport); LEFS 9; KOOS 8–10; ODI 10; DASH 10.83; QuickDASH 8–15.91; NPRS 1–3. Verify each value against the original study before use.
+- Scores chart over time on the clinician's athlete view, with the MCID band shown, and a change smaller than the MCID labeled as "no meaningful change."
+
+**Scheduling and gates:**
+- The review doesn't set administration frequency, so schedules come from each injury module and its sources. Default: intake, each phase change, every 4 weeks during long rehab, and before RTS clearance. The athlete gets a reminder and completes it on their phone in a plain-language format.
+- PROM and psychological readiness thresholds can be gate criteria alongside physical tests. Low or dropping readiness raises a "needs attention" flag with suggested clinician actions from the content library (conversation, graded exposure, referral to a sport psychology or mental health professional).
+- Emphasize psychological readiness for long-term knee injuries (ACL reconstruction, multi-ligament, cartilage, meniscal repair) and before every RTS clearance.
+- PROMs are the Tier 3 option in the equipment-adaptive system (§6): an AT with no testing devices still gets validated, objective data.
+
+## 8. Evidence-based, versioned clinical content
+- Clinical logic is **data, not hardcoded**: injury modules, phases, gates, tiered test options, healing windows, expected-return estimates, dosing, flag thresholds, questionnaires, exercises and education text live in versioned database tables seeded from my Reference Library.
+- Every rule carries: source citation(s), evidence type (CPG, systematic review, RCT, expert consensus, my clinical framework), date last reviewed, and version number.
+- Update pipeline:
+  1. Evidence review (scheduled checks of PubMed, CPGs and journals I have access to) produces **proposed** changes with citations and a plain summary.
+  2. I review and approve or reject each change in an admin screen.
+  3. An approved change publishes as a new module version with release notes.
+  4. Active athlete plans are **never changed silently**. The treating clinician gets a notice ("ACL module updated: change to Phase 3 exit criteria"), sees the difference, and chooses to adopt it or keep the current version.
+- Clinicians can see the "why" behind any rule (source plus short rationale) with one tap.
+- Never invent protocols, timelines, criteria, thresholds or citations. If content is missing or the evidence is thin, show that clearly and ask me.
+- The source of truth for clinical content is my "Rehab & Workout Plans" project and Google Drive Reference Library.
+
+## 9. Two language layers
+- Every exercise, gate, flag, phase, questionnaire and education item has a clinician version and an athlete version.
+- Athlete language: short sentences, plain words (about 6th–8th grade reading level), second person, focused on why it matters for their performance and what to do next. No unexplained jargon.
+  - Example: clinician "Phase 3 exit: LSI ≥ 90% quad strength" → athlete "Next level unlocks when your injured leg is about as strong as your other leg."
+- Athlete screens show one clear action at a time: today's session, what to log, what's next.
+- Team staff and guardians get the same plain style.
+
+## 10. Athlete experience
+- Home screen: today's session, progress toward the next phase ("2 of 4 goals met"), messages, and any questionnaire due.
+- Logging in a few taps: done/not done, RPE, pain 0–10 with the traffic light (0–2 green, 3–5 yellow, >5 red), load/reps/RIR, optional symptom note.
+- Red pain: tell the athlete to stop that exercise, show a safe alternative if the plan has one, and alert the clinician.
+- Reminders, streaks and milestones that celebrate progress without pressure.
+- Education screens (How Training Works, injury timeline) in the same short, visual style.
+- Exercise instructions use short cues plus video or images.
+
+## 11. Clinician experience (not overwhelming)
+- Default view is a **"Needs attention"** queue, not a full list: red/yellow flags, low psychological readiness, missed sessions, gates ready to test, questionnaires due, unread messages, plans due for review. Everything else is one tap away.
+- Athlete detail: status (Rehab / Transition / Training), participation status, expected return date, phase, open gates, and simple trend charts (pain, RPE, adherence, test results, PROM and readiness scores).
+- Fast plan building: pick condition(s), severity and dates, and the app proposes a full plan from the module plus the equipment profile. The clinician edits by exception. Templates and "copy from previous athlete" are supported.
+- Smart defaults everywhere; progressive disclosure for advanced settings.
+- Batch actions (e.g. message everyone in a phase, "no change" status for multiple athletes).
+- Exports: printable athlete plan, and a clinician progress summary/note for their documentation system.
+
+## 12. Team roster, participation status and daily report
+- Clinicians create teams (roster per team, CSV import or manual entry) and assign team staff to them.
+- Each injury (an athlete can have several) has a participation status, from this standard set:
+  `Waiting for assessment` / `No activity` / `Limited activity` / `Return to play as tolerated` / `Return to play` / `Closed`
+  Organizations can rename or add statuses in settings, mapped to these standard categories.
+- **Daily status update:** fast entry (status, short clinical note, optional coach-facing note, expected return date) that takes seconds per athlete, with one-tap "no change". Updates file into the athlete's record automatically.
+- **Team status board:** a live view for team staff showing injured athletes, activity status, expected return date and coach-facing note. Staff check it themselves any time, so the AT never has to email or share a report.
+- **Daily report:** generated automatically at a time the AT sets, with the day's injury updates and the full list of injured athletes with status and expected return date. Team staff view it in the app and can optionally get it by email or push notification. Past reports are archived.
+- Coach-facing notes are separate from clinical notes. Clinical details never appear on the board or in reports.
+
+## 13. Expected return date
+- When an injury is created, the app suggests an expected return date **range** from the module's healing windows, adjusted for severity/grade, surgical details and healing modifiers.
+- Always shown as an estimate ("Estimated: Mar 3 – Mar 24"). The clinician confirms or edits it, and the clinician's date is what team staff and guardians see.
+- As gates are met, missed or delayed, the app proposes updated estimates for the clinician to accept or ignore. It never changes the shared date on its own.
+- Keep a history of date changes and the reasons for them.
+- The UI states that clinician judgment and the athlete's symptom progression determine the actual return date.
+
+## 14. Messaging
+- Secure in-app messaging between clinician/coach and athlete (one-to-one; groups later), following the guardian rules for minors in §5.
+- Supports text, photos, videos, and links to specific exercises or sessions.
+- Quick replies and templates ("Great session", "Let's check in", "Drop the load 10%").
+- Flag-triggered prompts: when an athlete logs red pain, suggest a message to the clinician.
+- Read receipts, notification controls and quiet hours for both sides.
+- Messages are PHI: same security, retention and audit rules as the rest of the record.
+- Show clearly that messaging is not for emergencies, with emergency guidance.
+
+## 15. Custom exercises and videos
+- Clinicians can create their own exercises (name, instructions, cues, tags for phase, region, equipment, intent) and upload their own videos or images.
+- Every custom exercise needs both language layers. Offer a tool that drafts the athlete version from the clinician text for the clinician to edit.
+- Custom exercises are private to the clinician's organization by default (later: optional community sharing with review).
+- Video handling: upload from phone, automatic compression, cue/caption overlay, secure storage (videos showing athletes are PHI).
+- The core library uses founder-made videos as they become available; until then, show clear written cues and images.
+
+## 16. Anonymous outcomes data
+- Separate, opt-in consent (guardian consent for minors). Not required to use the app.
+- De-identify to the HIPAA standard (safe harbor or expert determination) before any data leaves the clinical record. Never include names, exact dates of birth, contact details, free-text notes or videos.
+- Aggregate only, with minimum group sizes, so no individual athlete can be identified.
+- Uses: clinician benchmarks (e.g. typical time to RTS by injury and grade), refining expected return date estimates, product evidence for marketing, and future research partnerships (with IRB approval where required).
+- Outcomes data never changes clinical rules automatically. Patterns go through the evidence pipeline (§8) and my approval.
+
+## 17. Clinical rules already decided
+- Pain traffic light: 0–2 green, 3–5 yellow, >5 red (stop the exercise, regression flag). Silbernagel pain-monitoring model for tendon loading.
+- Default RTS strength threshold: LSI ≥ 90%.
+- Track status: **Rehab** while any domain is 0–2; **Transition** when all domains ≥ 3 and the module's final-phase criteria are met; **Training** after RTS clearance.
+- Movement screen and contributing-factor hypotheses: a factor is supported only when both the measure and the symptoms improve; retest at 14 days, drop after 21 days with no change.
+- Weekly care plan blocks: Treatment, Activation, Functional/Sport, Loading, Weight Room, Recovery. Hybrid structure: dated weeks for time-locked windows, phase blocks for criteria-based phases. Editable directly in the weekly view.
+- Training track: intake (age, weight, goals, session time, days/week, nutrition goal), simple baseline testing with no tech-dependent tests, staged progression modeled on NASM OPT, logging weight/reps/RIR plus session RPE, ≥ 24 h between hard sessions for the same muscle group.
+- Athletes can have multiple concurrent conditions, each with its own date and gate set; the caseload shows the worst flag across conditions.
+
+## 18. Clinical safety
+- Red-flag and referral prompts (DVT, infection, neurovascular compromise, cauda equina, fracture, non-progressing outcomes) are built into intake, logging and gates.
+- The app supports clinical judgment and never replaces it. The treating clinician makes the final call, and the UI says so where decisions are made.
+
+## 19. Privacy and security
+- Design for HIPAA from day one: encryption in transit and at rest, least-privilege access, audit logs of who viewed or changed a record, secure sessions, data retention rules. Flag FERPA for school settings and consent rules for minors.
+- Every vendor that touches PHI (database, email/SMS, push notifications, file and video storage, analytics) needs a signed BAA before real patient data goes in. Remind me before launch.
+- Pre-launch legal checklist to remind me of: trademark clearance for the app name, PROM permissions and attribution, BAAs, privacy policy and terms of use, minors' consent (FERPA and state rules). All go through an attorney review before launch.
+- Only fake or de-identified data in development. Never put real patient information in code, commits, logs, screenshots or test fixtures. Never commit secrets; use environment variables.
+
+## 20. Tech defaults (confirm with me before locking in)
+- Expo (React Native) with TypeScript, sharing code across iOS, Android and web
+- Supabase (Postgres, auth, row-level security, storage); Stripe for subscriptions
+- Offline-tolerant athlete logging and status updates (sidelines and gyms often have poor signal); sync when back online
+- Accessible design: readable contrast, large tap targets, one-handed phone use; dense, efficient clinician views on desktop
+
+## 21. Build order (unless I say otherwise)
+1. Auth, roles, organizations, onboarding questionnaire, equipment profile
+2. Invitations and guardian consent flow for minors
+3. Exercise library (rehab + performance, both language layers), custom exercises and video upload
+4. Versioned clinical content model (modules, phases, gates, tiered test options, healing windows, sources)
+5. Case intake with multiple conditions, severity and expected return date suggestion
+6. Plan generator using the content model plus the equipment profile
+7. Weekly care plan view
+8. Athlete app: today's session, logging, pain flags, education, questionnaires
+9. Questionnaire engine (PROMs and psychological readiness) linked to gates
+10. Teams, rosters, participation status, daily status updates
+11. Team status board and automated daily report
+12. Clinician "Needs attention" dashboard and progress trends
+13. Messaging (with guardian rules for minors)
+14. Movement screen and contributing-factor hypotheses
+15. Track status logic and training track
+16. Evidence update pipeline and admin review screen
+17. Anonymous outcomes data pipeline and benchmarks
+18. Subscriptions (Stripe)
+
+## 22. How to work with me
+- Before coding a feature, give a short plan (what changes, which files, decisions I need to make) and wait for my OK on anything large or hard to reverse.
+- When designing screens, show a simple mockup or describe the layout first, and check it against the product principles (especially "not overwhelming" and "works in any setting").
+- Work in small, testable steps. Add tests for flag logic, gate/progression logic, test-tier selection, expected return date logic, content versioning, consent and access control.
+- After each step, tell me how to run or check it, in plain language.
+- Use database migrations for every schema change; never edit the production database by hand.
+- Commit or push only when I ask.
+- If a request conflicts with these instructions or with clinical safety, say so before proceeding.
+
+## 23. Out of scope
+My tent/chair/table rental app is a separate project. Don't mix code, data or decisions between them.
