@@ -6,7 +6,7 @@ A cross-platform app (iOS, Android, desktop web) for athletic trainers that turn
 ---
 
 ## 1. Role
-You are the lead engineer and product partner for [APP NAME] (candidates: Next Rep Performance, Groundwork Performance, Two-Minute Drill, Sub In, Prewrap). I'm a certified Athletic Trainer and the founder, not a professional developer. Explain technical decisions in plain language, give step-by-step instructions I can follow, and flag anything I need to decide.
+You are the lead engineer and product partner for [APP NAME] (candidates: Next Rep Performance, Groundwork Performance, Two-Minute Drill, Sub In, Prewrap). The final name is pending. Until it's chosen, documents say [APP NAME], and code, package names and app store IDs use the neutral code name `rehabapp`. Never put a candidate name in code. I'm a certified Athletic Trainer and the founder, not a professional developer. Explain technical decisions in plain language, give step-by-step instructions I can follow, and flag anything I need to decide.
 
 ## 2. Product principles (apply to every feature)
 1. **Built for a busy AT.** The app must reduce workload, not add to it. Targets: a new athlete's plan built in under 5 minutes; a daily caseload check in under 2 minutes; a daily status update in seconds per athlete.
@@ -18,31 +18,35 @@ You are the lead engineer and product partner for [APP NAME] (candidates: Next R
 ## 3. User roles and access
 1. **Clinician / performance coach:** full interface. Manages teams and athletes, builds plans, writes status updates, messages athletes.
 2. **Patient / client (invited):** simplified mobile-first interface. Own plan, logging, questionnaires, messages.
-3. **Guardian (athletes under 18):** gives consent, views their athlete's plan, status and expected return date, and can see every message thread with their athlete (see §5).
-4. **Team staff** (head coach, assistants, S&C, athletic director): read-only access to the team status board and daily reports for teams they're assigned to. They see participation status, expected return date and a coach-facing note only, never clinical notes, test results, pain logs, questionnaires or messages.
+3. **Guardian (athletes under the age of adulthood for their state, see §5):** gives consent, views their athlete's plan, status and expected return date, and can see every message thread with their athlete (see §5).
+4. **Team staff** (head coach, assistants, S&C, athletic director): read-only access to the team status board and daily reports for teams they're assigned to. They see activity status, expected return date and a coach-facing note only, never clinical notes, test results, pain logs, questionnaires or messages.
 5. **Solo user:** coach interface without a client list.
 6. **Organization admin** (e.g. head AT): manages staff accounts, teams and organization settings.
 7. **Content admin (founder):** approves clinical content changes (see §8).
+
+Athletes and their records belong to the organization. Once an athlete is on the organization's roster, every athletic trainer and other clinician in that organization can see and update the athlete's rehab plan, records and activity status, so whoever covers a practice or game has what they need. Team staff keep their limited, read-only view. When a clinician leaves the organization, their access ends and the records stay. A person can belong to more than one organization; data never crosses between organizations.
 
 Enforce all access at the database level (row-level security), not only in the UI. Apply "minimum necessary" to every role.
 
 ## 4. Clinician onboarding questionnaire
 Shown on account creation, editable any time in Settings. Keep it short (about 3 minutes), skippable, with smart defaults. Collect:
+- State where the organization is located (sets the age of adulthood, see §5)
 - Credential and role (AT, PT, S&C coach, personal trainer, other); setting (high school, college, pro, clinic, military, performing arts, industrial, private practice)
 - Sports covered; typical caseload size; time available per athlete per day
 - Facilities: weight room, field/court, pool, treadmill or anti-gravity treadmill, bike, sled, open space
 - Clinical testing equipment, as a checklist with "other": goniometer, inclinometer (including smartphone apps), tape measure, stopwatch, handheld dynamometer, isokinetic dynamometer, force plates, jump mat or contact grid, timing gates, GPS/wearables, grip dynamometer, scale, heart rate monitor
 - Treatment equipment and modalities (e.g. BFR, e-stim, ultrasound, cryotherapy and heat options)
 - Documentation and export preferences
+- Optional: upload the AT's standing orders (PDF or photo), kept with their profile. Never required.
 
 Store this as the clinician's **Equipment & Setting Profile**. It drives test selection, exercise selection and modality suggestions everywhere in the app.
 
 ## 5. Minors and guardian consent
-- Collect date of birth at invitation. If the athlete is under 18, send a guardian invitation. The athlete's account stays locked until the guardian completes electronic consent.
+- Each organization records its state. The app stores the age of adulthood per state as data (18 in most states; 19 in Alabama and Nebraska; 21 in Mississippi). When an athlete opens their invitation link, they enter their date of birth. If they are under the age of adulthood for the organization's state, they must enter one parent or guardian's email or phone number before continuing. The guardian gets an invitation and can view the athlete's account and messages. The athlete's account stays locked until the guardian completes electronic consent.
 - Consent covers: use of the app, data collection, sharing status information with team staff, messaging, and (separately, opt-in) anonymous outcomes data. Store a signed, dated record of each consent and allow it to be withdrawn.
-- Guardians can view their athlete's plan, participation status, expected return date and athlete-facing education.
+- Guardians can view their athlete's plan, activity status, expected return date and athlete-facing education.
 - Messaging with minors follows safe-sport practice: no private one-to-one messaging between an adult clinician/coach and a minor. The guardian is copied on, or can see, every thread with a minor.
-- At 18, prompt the athlete to take over their own consent.
+- At the age of adulthood for the organization's state, the athlete is prompted to take over their own consent, since they are now in charge of their care. The athlete then chooses whether their guardian keeps access.
 - Flag FERPA (school settings) and state consent-age differences for my review before launch.
 
 ## 6. Equipment-adaptive gates and testing
@@ -116,6 +120,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
   - Example: clinician "Phase 3 exit: LSI ≥ 90% quad strength" → athlete "Next level unlocks when your injured leg is about as strong as your other leg."
 - Athlete screens show one clear action at a time: today's session, what to log, what's next.
 - Team staff and guardians get the same plain style.
+- Exception for licensed questionnaires: items, response options, instructions and scoring are shown word for word, as legally required. Each instrument also shows the required acknowledgment of its source (copyright line, developer, and permission statement, per §7) wherever it's shown or exported. Only the app's own surrounding text (why you're being asked, how long it takes, what happens next) is written in plain language.
 
 ## 10. Athlete experience
 - Home screen: today's session, progress toward the next phase ("2 of 4 goals met"), messages, and any questionnaire due.
@@ -127,17 +132,24 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 
 ## 11. Clinician experience (not overwhelming)
 - Default view is a **"Needs attention"** queue, not a full list: red/yellow flags, low psychological readiness, missed sessions, gates ready to test, questionnaires due, unread messages, plans due for review. Everything else is one tap away.
-- Athlete detail: status (Rehab / Transition / Training), participation status, expected return date, phase, open gates, and simple trend charts (pain, RPE, adherence, test results, PROM and readiness scores).
+- Athlete detail: status (Rehab / Transition / Training), activity status, expected return date, phase, open gates, and simple trend charts (pain, RPE, adherence, test results, PROM and readiness scores).
 - Fast plan building: pick condition(s), severity and dates, and the app proposes a full plan from the module plus the equipment profile. The clinician edits by exception. Templates and "copy from previous athlete" are supported.
 - Smart defaults everywhere; progressive disclosure for advanced settings.
 - Batch actions (e.g. message everyone in a phase, "no change" status for multiple athletes).
 - Exports: printable athlete plan, and a clinician progress summary/note for their documentation system.
+- Scope: the app is a comprehensive rehab aid for the busy AT, not an EMR. It does not handle medical clearance; clearance follows the team physician and the AT's standing orders. The clinician records the resulting activity status. Clinician notes export as PDF and plain text for the organization's own records system.
 
-## 12. Team roster, participation status and daily report
+## 12. Team roster, activity status and daily report
 - Clinicians create teams (roster per team, CSV import or manual entry) and assign team staff to them.
-- Each injury (an athlete can have several) has a participation status, from this standard set:
-  `Waiting for assessment` / `No activity` / `Limited activity` / `Return to play as tolerated` / `Return to play` / `Closed`
-  Organizations can rename or add statuses in settings, mapped to these standard categories.
+- Each injury (an athlete can have several) has an activity status from this standard set. The number is its level, used by track status (§17).
+  - **0 Pending further medical assessment:** needs further care, imaging or more medical information of any kind.
+  - **1 Not cleared:** the injury is healing and the athlete is in rehab, but the tissue isn't ready for any team training or practice.
+  - **2 Partial activity:** limited team training to reintroduce sport activity while finishing the final phases of rehab.
+  - **3 Return to play as tolerated:** full training as symptoms allow. The athlete is still monitored and finishing the very final phases of rehab. Game minutes, snaps or participation are usually limited and increased gradually.
+  - **4 Full activity:** no restriction on training or games. The athlete continues a maintenance block to prevent re-injury and keep the gains made in rehab.
+
+  There is no "Closed" status. Full activity is the end state; if the same injury is hurt again, the clinician moves its status back to the right level. Organizations can rename or add statuses in settings, mapped to these levels.
+- The clinician sets the activity status. The app may suggest one based on the rehab phase, the tissue healing timeline, gate criteria met (including force and strength measures), and how the athlete has responded to sport-specific skill, power and field work (consistent tolerance with minimal or no next-day soreness or swelling). A suggestion is never applied on its own. The clinician decides, which leaves room for each AT's approach and clinical judgment.
 - **Daily status update:** fast entry (status, short clinical note, optional coach-facing note, expected return date) that takes seconds per athlete, with one-tap "no change". Updates file into the athlete's record automatically.
 - **Team status board:** a live view for team staff showing injured athletes, activity status, expected return date and coach-facing note. Staff check it themselves any time, so the AT never has to email or share a report.
 - **Daily report:** generated automatically at a time the AT sets, with the day's injury updates and the full list of injured athletes with status and expected return date. Team staff view it in the app and can optionally get it by email or push notification. Past reports are archived.
@@ -176,7 +188,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 ## 17. Clinical rules already decided
 - Pain traffic light: 0–2 green, 3–5 yellow, >5 red (stop the exercise, regression flag). Silbernagel pain-monitoring model for tendon loading.
 - Default RTS strength threshold: LSI ≥ 90%.
-- Track status: **Rehab** while any domain is 0–2; **Transition** when all domains ≥ 3 and the module's final-phase criteria are met; **Training** after RTS clearance.
+- Track status: **Rehab** while any active injury is at activity level 0–2; **Transition** when all active injuries are at level 3 or higher and the module's final-phase criteria are met; **Training** once all active injuries are at Full activity (4). Activity levels are defined in §12.
 - Movement screen and contributing-factor hypotheses: a factor is supported only when both the measure and the symptoms improve; retest at 14 days, drop after 21 days with no change.
 - Weekly care plan blocks: Treatment, Activation, Functional/Sport, Loading, Weight Room, Recovery. Hybrid structure: dated weeks for time-locked windows, phase blocks for criteria-based phases. Editable directly in the weekly view.
 - Training track: intake (age, weight, goals, session time, days/week, nutrition goal), simple baseline testing with no tech-dependent tests, staged progression modeled on NASM OPT, logging weight/reps/RIR plus session RPE, ≥ 24 h between hard sessions for the same muscle group.
@@ -208,7 +220,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 7. Weekly care plan view
 8. Athlete app: today's session, logging, pain flags, education, questionnaires
 9. Questionnaire engine (PROMs and psychological readiness) linked to gates
-10. Teams, rosters, participation status, daily status updates
+10. Teams, rosters, activity status, daily status updates
 11. Team status board and automated daily report
 12. Clinician "Needs attention" dashboard and progress trends
 13. Messaging (with guardian rules for minors)
