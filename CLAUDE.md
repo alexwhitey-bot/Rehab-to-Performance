@@ -247,7 +247,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 17. Anonymous outcomes data pipeline and benchmarks
 18. Subscriptions (Stripe)
 
-Pilot release = steps 1–8 and 10–11 for one injury module (to be chosen), with fake data until BAAs are signed.
+Pilot release = steps 1–8 and 10–11 for one injury module (ACL reconstruction), with fake data until BAAs are signed.
 
 Later modules: concussion, built with per-state rules (removal from play, clearance, graduated return to learn and return to play). Not in the first release.
 
