@@ -1,0 +1,17 @@
+{
+  "drive_folder_name": "Groundwork Performance",
+  "drive_folder_id": "1vnSH5IgBkz0zT-XQwnY15nrtiSEcLmiw",
+  "schedule": "Weekly, Sunday 7:43 PM America/New_York",
+  "excluded_folders": {
+    "Archive - Backups": "Old copies of sheets; never a source for the app.",
+    "Templates and Client Programs": "May hold real client programs. Never read or listed, so no athlete information reaches the repo."
+  },
+  "excluded_title_prefixes": ["OLD - ", "ARCHIVED - "],
+  "core_sources": {
+    "folders": ["Project Docs"],
+    "top_level_spreadsheets": true,
+    "note": "Core sources are what the app's clinical content tables are seeded from (CLAUDE.md section 8). Everything else is tracked as reference material: listed when it changes, but not compared line by line."
+  },
+  "content_seed_dir": "supabase/seed/content",
+  "notes": "The content seed folder does not exist yet. Until it does, the weekly check only reports which Drive files changed."
+}

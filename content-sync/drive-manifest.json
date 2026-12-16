@@ -1,0 +1,1936 @@
+{
+ "snapshot_taken": "2026-12-16T05:10:00Z",
+ "drive_folder_id": "1vnSH5IgBkz0zT-XQwnY15nrtiSEcLmiw",
+ "path_separator": " > ",
+ "file_count": 241,
+ "files": [
+  {
+   "path": "ACL",
+   "id": "111My-QawN5K_iPesMQteYSSKon0Ifieg89vbNpjDWgw",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-16T03:58:11.388Z",
+   "fileSize": "19503",
+   "kind": "core"
+  },
+  {
+   "path": "Adaptations to exercise",
+   "id": "17s_IN4Sp7mzB5NJJSrWm0XS3keF8YicNMDovWP1A8tw",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-08-13T16:34:34.571Z",
+   "fileSize": "1024",
+   "kind": "core"
+  },
+  {
+   "path": "Bigger Rehab Concepts/Buckets",
+   "id": "1glukCMvsqPGCQLt-DDrfK-dBF6C0brVuS929QOv7Jqc",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-16T04:25:59.196Z",
+   "fileSize": "3202",
+   "kind": "core"
+  },
+  {
+   "path": "modalities chart",
+   "id": "10tGjmezX3OOKnRu0SzqmDbGH2oQcUm3702He2acVJz8",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-02-16T19:15:00.889Z",
+   "fileSize": "1595198",
+   "kind": "core"
+  },
+  {
+   "path": "Modalities Reference Library",
+   "id": "1dp_qlOfNdLNGSwHv2MaWkkA8q-4ItzBd6exG0ENGlVs",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-15T22:48:54.696Z",
+   "fileSize": "51632",
+   "kind": "core"
+  },
+  {
+   "path": "Plyometric progressions",
+   "id": "1Yy3gqEEPYhAh60RqWR77VYhxDBVAMdNevqZwmXR1oPU",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-08-27T22:13:01.402Z",
+   "fileSize": "10356",
+   "kind": "core"
+  },
+  {
+   "path": "Program Generator",
+   "id": "1J-9DSGD7mASfUpACbwhVa6keKHzoI7ZdPaO6KQCwY5U",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-15T15:33:34.832Z",
+   "fileSize": "567491",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > ACL-Aspetar-Integration-v1.md",
+   "id": "1Kjh9SHJevnidVasaywOSkur6bEdXGgmQ",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:45:48.586Z",
+   "fileSize": "23591",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > ACL-Reference-v1.md",
+   "id": "1GCLzqScuC2Pf1MfZGhnnF3Jk7Ya90nk1",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:22.514Z",
+   "fileSize": "61486",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Biomechanical-Correction-Rules-v1.md",
+   "id": "1AEayHip-JeP7Ex1iyKRPzceq36Hih5nN",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:23.685Z",
+   "fileSize": "41633",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Bone-Stress-Injury-Module-v1.md",
+   "id": "1COHi8NBAq-nU6LhfnLH8IieTzLgLYi5Y",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:24.814Z",
+   "fileSize": "4021",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Boyle-AFT-Source-Notes-v1.md",
+   "id": "1TyI_P1Iv8GQ0xxXc4e5kPg55T7nToijY",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:26.060Z",
+   "fileSize": "73488",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Calf-Strain-Module-v1.md",
+   "id": "1NgMBqTlOPPsLU5JyOpZEsk3hK42Y5a4v",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:29.305Z",
+   "fileSize": "4027",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Care-Plan-Sheet-Editing-Guide-v1.md",
+   "id": "1o_jzRhta0k254gwDPyI0-eqmVNdLLVQ9",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:30.432Z",
+   "fileSize": "28740",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Case-Layer-Schema-v1.md",
+   "id": "1MUmQL8AQo1mhi45Z83fHU1XA03JXhO8A",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:31.438Z",
+   "fileSize": "3854",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Cervicothoracic-Module.md",
+   "id": "1mriKDNDhTDx5cqaH1tYOO85YG4oobyvH",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:32.479Z",
+   "fileSize": "61589",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > CFSC-Program-and-Progression-Sheet-v1.md",
+   "id": "1Ff6tKZP53oep6IAgynYeQYD87LgRknnh",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:27.206Z",
+   "fileSize": "31171",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > CFSC-Source-Notes-v1.md",
+   "id": "15bPFp2RlXUaRywtOGGbUdOTmR9FbrFlW",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:28.334Z",
+   "fileSize": "23082",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Complexity-Progression-Rule-v1.md",
+   "id": "1sj4SFR-o89fouLyweunMKmFCqQQ6fs6a",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:33.508Z",
+   "fileSize": "8752",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Compression-BFR-Clearance-Tool-v1.md",
+   "id": "12TWB8FEs0fRZpXZZPgF9v5tgr7zz7f4B",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:34.463Z",
+   "fileSize": "12877",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Contributing-Factors-and-Movement-Screen-v1.md",
+   "id": "1GMHdHeRfy2sf0r02X97YHPvm83spPhII",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:35.504Z",
+   "fileSize": "44455",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Core-Movement-Screen-v1.md",
+   "id": "1kA1pyOJZ3HPKZSjy201kTwfMCYrkehSY",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:46:36.469Z",
+   "fileSize": "22425",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Early-Phase-Manual-Loading-Rule-v1.md",
+   "id": "1TeamhLDCSEr_2LXcwPEbAxq5TvJG67sv",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:22.804Z",
+   "fileSize": "11759",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Elbow-and-Forearm-Module.md",
+   "id": "1y1cNa8abAKXbFwbeMMwaOGOgrsMdAXop",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:23.871Z",
+   "fileSize": "48997",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > EMG-Activation-Progression-Framework-v1.md",
+   "id": "1U5G5rZk_EfxIhVtbZutAmJFQmelUWxE9",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:13.507Z",
+   "fileSize": "25871",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Examination-Foundations-v1.md",
+   "id": "1954tOvsi340r4Kuix9vdTdrpHq1QuWFZ",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:25.148Z",
+   "fileSize": "87411",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Examination-Foundations-v2.md",
+   "id": "1OZGXIOTsbsU3x4GxV3iyWRlYXGl24LxO",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:26.178Z",
+   "fileSize": "39733",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Exercise-Count-Progression-Rule-v1.md",
+   "id": "1vTU6T18VBnHBg6gp8Sg0bkP9n0M_1iqv",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:27.325Z",
+   "fileSize": "36549",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Exercise-Library-Schema-v1.md",
+   "id": "1TJVncsDKA_uJK79YvYh-UvFLbcmnSOQO",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:28.360Z",
+   "fileSize": "3658",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > EXOS-Movement-Preparation-v1.md",
+   "id": "1OHCcOxhpc8Ogan9NtqG8_d7MohEOaYj4",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:14.624Z",
+   "fileSize": "9420",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > EXOS-Plyometric-Variables-v1.md",
+   "id": "1T_aL85WyDR3dpzfrddGfSOXVp8Kf3NR0",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:16.790Z",
+   "fileSize": "8675",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > EXOS-PT-Model-Integration-v1.md",
+   "id": "1069Qw9zsI0rKTpsVYm0kGyFxtIFpPixZ",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:15.724Z",
+   "fileSize": "41813",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > EXOS-Restoring-Fundamental-Movement-v1.md",
+   "id": "186K6SgR3HBHm41gF35iEf_4L2ijrh3R5",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:17.798Z",
+   "fileSize": "16968",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > EXOS-Speed-Movement-Progressions-v1.md",
+   "id": "1DI5Wut0KuoqrH3nxcNxGGuJrjTlQASB-",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:18.904Z",
+   "fileSize": "13446",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > EXOS-Strategy-Options-Modalities-Manual-v1.md",
+   "id": "1EOYS-jKhMgeBeCrI3TFGnhVw-yTBpEw2",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:20.089Z",
+   "fileSize": "19258",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > EXOS-Strength-Power-Progressions-v1.md",
+   "id": "1UYkFjXd9uoRtoxe52yg_jkjVDt1Tp7O8",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:21.197Z",
+   "fileSize": "9713",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Face-Eye-and-Dental-Recognition-Module.md",
+   "id": "1Fw_bs9-KIHjqyO7TMx0DbFMTy5NwuD3S",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:29.432Z",
+   "fileSize": "86305",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Fifth-Metatarsal-Fracture-Module-v1.md",
+   "id": "1OuAM_CShyXUHPNULR8UVswWEryuCBRxe",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:47:30.394Z",
+   "fileSize": "4239",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Foot-and-Toe-Module.md",
+   "id": "1pgDvcPz6Vkmn0gqlZMlMgIudILlAofEt",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:03.628Z",
+   "fileSize": "44170",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Four-Position-Framework-Source-Notes-v1.md",
+   "id": "1aXGjhWIUPurRyLk_9A2XD74_s39Asrqy",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:04.657Z",
+   "fileSize": "5330",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Groin-Adductor-Module-v1.md",
+   "id": "1eTOLD6vjhlHW9ofZH85XynVn0lCrTKbr",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:05.791Z",
+   "fileSize": "4019",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Hamstring-Module-v1.md",
+   "id": "15d1Uz70TPB0Oo98P7l2Cin468hQHGFtH",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T03:32:10.763Z",
+   "fileSize": "307346",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Head-and-Acute-Cervical-Spine-Module.md",
+   "id": "1G85nKn6C7RWktKR_s-GhpMuPKGPOHDwN",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:07.890Z",
+   "fileSize": "86796",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Head-Section-Integration-and-Project-Closeout.md",
+   "id": "1DimkumAJ09aitDh-31rg7ERBQUz-qQR7",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:06.784Z",
+   "fileSize": "46018",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Hypertrophy-and-Maintenance-Programming-Rules-v1.md",
+   "id": "1AKM8nCSCf2utLIVGnf1nzhdw71E9MDAP",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:08.834Z",
+   "fileSize": "4876",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Interval-Throwing-Program-v1.md",
+   "id": "1yqZji-c0vx-yyRngYOoo0lb4KSR08Acq",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:09.910Z",
+   "fileSize": "34441",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Knee-Apophysitis-Module-v1.md",
+   "id": "1gprG6ey7GH1l2lANNEWbazM2iVcTpB_g",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:10.854Z",
+   "fileSize": "3759",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Knee-Injury-Module-v1-pilot.md",
+   "id": "1nKrJDCtAYRoOCXVFbIURwraY4EZnuDRE",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:12.033Z",
+   "fileSize": "65956",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Knee-PCL-LCL-Module-v1.md",
+   "id": "1FQgCce-j2CBdjGq5AnSRR-ba0Luz5yfe",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:13.072Z",
+   "fileSize": "4463",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Lateral-Elbow-CPG-Reconciliation-v1.md",
+   "id": "1Dj2lFs9UHJmhbLzpZJYP7FxzFXU-88CO",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:14.056Z",
+   "fileSize": "13267",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Lower-Extremity-Section-Integration.md",
+   "id": "1Iq_iqPGEbk9ruesZMurH7PzAhS2fqNjC",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:15.091Z",
+   "fileSize": "47652",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Lower-Leg-and-Ankle-Module.md",
+   "id": "1uOibI5nzwLSNdYVE6j8wSy73KHEx9I2n",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:16.176Z",
+   "fileSize": "58241",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Lumbosacral-Module.md",
+   "id": "1n4ykMSmKZEImE0q5tlaFJJ67S94kG8Cq",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:17.228Z",
+   "fileSize": "65181",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Manual-Therapy-Approaches-II-v1.md",
+   "id": "1K__VLZauVG3dPVqPtEShib9JNHejHXB7",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:49.605Z",
+   "fileSize": "55914",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Manual-Therapy-Approaches-III-v1.md",
+   "id": "1T69alRLXPt3pzfj6sSaPR2703ZwLtyrG",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:50.852Z",
+   "fileSize": "51731",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Manual-Therapy-Approaches-IV-v1.md",
+   "id": "1OhgKnF8rZZoYijLESTQ6zWtDYZ8llyj1",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:52.043Z",
+   "fileSize": "47338",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Manual-Therapy-Approaches-V-v1.md",
+   "id": "1VuyJXLImiyU4ZMuMSWfXCAfJn-CLuCYB",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:53.047Z",
+   "fileSize": "47860",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Manual-Therapy-Approaches-v1.md",
+   "id": "1I5jiDai_bwJBs7-LXVPk5btPXZvtyE-8",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:56.421Z",
+   "fileSize": "57162",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Manual-Therapy-Approaches-VI-v1.md",
+   "id": "1gvfdLxun7vyfFWV6EVywY-nQfTaZ92pC",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:54.294Z",
+   "fileSize": "52898",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Manual-Therapy-Approaches-VII-v1.md",
+   "id": "1Oz_PG2yZOTUPE-VjhzbZmESqA9uyoJuK",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:55.326Z",
+   "fileSize": "53894",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Manual-Therapy-Foundations-v1.md",
+   "id": "1p69xKTgCsc-mNuyvADS7_zUJ3M2IteOM",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:57.541Z",
+   "fileSize": "52921",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Manual-Therapy-Foundations-v2.md",
+   "id": "1n2o8kJHmfpCQT-L4o53oDr_OJd1R5WqI",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:58.630Z",
+   "fileSize": "48347",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Motor-Control-Knowledge-Base-v1.md",
+   "id": "1PKt6GfjB-f6_rb-EpImcbNkPls-50xiN",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T03:32:16.755Z",
+   "fileSize": "394961",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Movement-Compensation-Framework-v1.md",
+   "id": "1K5EaTDFvtv1Ko4rHAFk8Wf9dYpy6gmur",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:48:59.717Z",
+   "fileSize": "18625",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > NASM-OPT-Source-Notes-v1.md",
+   "id": "1QXA5QoLTmMGInJ7LKe6AJA2xovddi-ig",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:00.743Z",
+   "fileSize": "7742",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Patellar-Tendinopathy-Module-v1.md",
+   "id": "1rLnu9UFHozHxGqC7jmutyWeDhbMMUKjI",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:02.976Z",
+   "fileSize": "43282",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Patellofemoral-Module.md",
+   "id": "1jsvsLmrAGqWhCuNSdfs5FyUK6d1Jsas8",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:04.066Z",
+   "fileSize": "49394",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Pelvis-and-Thigh-Module.md",
+   "id": "1zDcigw805jR42gt5YPrrwBz1xcp91erS",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:35.787Z",
+   "fileSize": "54874",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Prescription-Wording-Conventions-v1.md",
+   "id": "1jGHO8maKbO4BKNhUpawrHG3aYKksf8M8",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:36.848Z",
+   "fileSize": "14430",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > PROMs-AT-Setting-Source-Notes-v1.md",
+   "id": "1VMz-3NukBef-bIUxLP3l5bShToAMsP_x",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:01.726Z",
+   "fileSize": "3215",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Protocol-Template-v1.md",
+   "id": "1EhvIZ-nrpbVplC5bcc-f_8_K0ahdhkwa",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:37.901Z",
+   "fileSize": "37659",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Quad-Strain-Module-v1.md",
+   "id": "1nBJE4b9k14FpHc5ZVhD_QSTuzZvxGig7",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:38.889Z",
+   "fileSize": "4258",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Recovery-Spacing-Rule-v1.md",
+   "id": "1ddXYlIRemE7BQ_2ZHdWyfO16SmE09W13",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:40.025Z",
+   "fileSize": "2681",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Reference-Library-Sync-2026-12-07-v1.md",
+   "id": "1dipYu-La421vX1sYWnS-qNYvwz1sX_BQ",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:41Z",
+   "fileSize": "19090",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Session-Structure-v1.md",
+   "id": "1zlMdJzVMPrLDMwAyUPS7WcyjNSSVN1Yw",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:42.084Z",
+   "fileSize": "4287",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Shoulder-Instability-Program-Rules-v1.md",
+   "id": "1Zn7TCVIJL9hhyA7x59FNeptTAUJ02f1N",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:43.259Z",
+   "fileSize": "4352",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Shoulder-Module.md",
+   "id": "1VNGK9xZUbw3Wy5IFY1M6-SBNbb4sG3yh",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:44.315Z",
+   "fileSize": "65074",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Soccer-RTR-Mitchell-Integration-v1.md",
+   "id": "1fTFE0vHw5j_kaAy5vvNXhsSWKNsfgzi1",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:45.241Z",
+   "fileSize": "3688",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Tendon-Loading-Pain-Rule-v1.md",
+   "id": "1Oo82ZhIwgpc3lJJRd1hgoF0cpAHAVLFj",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:46.232Z",
+   "fileSize": "5849",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Test-Suite-Textbook-Cases-v1.md",
+   "id": "1KYRc8l-xWzwspVoihxg1fjVDjOEvE6yr",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:47.313Z",
+   "fileSize": "30547",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Therapeutic-Exercise-Foundations-II-v1.md",
+   "id": "1Xuo7NE0pL_S3i1ZdzWuqICCAkvERdPHj",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:48.320Z",
+   "fileSize": "51022",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Therapeutic-Exercise-Foundations-III-v1.md",
+   "id": "1Y71d3B8b2xNZzmllBy9rlmJ2bUSb-dAi",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:49:49.359Z",
+   "fileSize": "54164",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Therapeutic-Exercise-Foundations-IV-v1.md",
+   "id": "1fW5l4kPlLcbsuFJymXGKFQxhW7dNzWLJ",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:15.716Z",
+   "fileSize": "60066",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Therapeutic-Exercise-Foundations-V-v1.md",
+   "id": "1xmsMq8DjaNooedeBV_fyLdGk4o8iTvOp",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:16.956Z",
+   "fileSize": "68696",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Therapeutic-Exercise-Foundations-v1.md",
+   "id": "1p79lLQXIh1LZVuqSrp4scCrMLzizn5oq",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:19.206Z",
+   "fileSize": "65369",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Therapeutic-Exercise-Foundations-v2.md",
+   "id": "1G4cw6CKS6zPw6WIyM8c49Fp2qvTJYTZ9",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T03:32:18.149Z",
+   "fileSize": "329167",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Therapeutic-Exercise-Foundations-VI-v1.md",
+   "id": "1wCRoPMqTmDkkeVmY2vBQuuwMNly61ovu",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:17.982Z",
+   "fileSize": "64774",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Tissue-Healing-Reference-v1.md",
+   "id": "1Rc-6P47wmag5AOdajwC2OVRRkw2o7t04",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:20.335Z",
+   "fileSize": "62065",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Torso-Section-Integration.md",
+   "id": "1KV2Gb_BRCpsBeHDtMlRNpM_y4jVr5tVT",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:21.401Z",
+   "fileSize": "39782",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Training-Periodization-OPT-v1.md",
+   "id": "1i3__wIo_weCKgqqJGS7r8ha73mEapJ_o",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:22.524Z",
+   "fileSize": "52329",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Training-Split-Rule-v1.md",
+   "id": "1fs0OlJ00xzSIBZs9Yz-btQCEzStDu0y9",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:23.697Z",
+   "fileSize": "4215",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Training-Track-Build-Plan-v1.md",
+   "id": "1_zmAV4W_P0kRAvlvki0pcUSGDO3kgu4F",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:24.657Z",
+   "fileSize": "8780",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Upper-Extremity-Section-Integration.md",
+   "id": "17h-nIrqrGsmUsbFSibbIHVgRg3PGVN20",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:25.866Z",
+   "fileSize": "38392",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Wrist-Hand-and-Finger-Module.md",
+   "id": "1J5Oe085aIcpSt2KbWkLyhiKo3OB9n0Hr",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-16T04:50:26.957Z",
+   "fileSize": "47239",
+   "kind": "core"
+  },
+  {
+   "path": "Reference Library",
+   "id": "1IdLsV2_6P_QdDKbp-Rx2BKbIZh9vs6502Q84fiDxtMU",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-15T20:25:33.106Z",
+   "fileSize": "585177",
+   "kind": "core"
+  },
+  {
+   "path": "Rehab Protocols",
+   "id": "1xundOVXsYaEJYwUohETxttC2lNcOWU9H8-5iy71KnSY",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-08-10T01:06:50.345Z",
+   "fileSize": "1024",
+   "kind": "core"
+  },
+  {
+   "path": "Rehab/Prehab Plans",
+   "id": "1vkdbhQsiZuBB_Ic14N4dbvcEf98PeCL-oQezEI-RK2s",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-11-02T12:00:21.761Z",
+   "fileSize": "7559",
+   "kind": "core"
+  },
+  {
+   "path": "Return Progressions",
+   "id": "1v2BzNh4rFOfJuSDVgaUkwRno2Sm7GrfaLsf2cjQwSWc",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-10-31T17:51:28.238Z",
+   "fileSize": "209723",
+   "kind": "core"
+  },
+  {
+   "path": "WEITMAN OIFI CHARTS",
+   "id": "1xjSDo2aoPqfs6vgkTpK8mQeqKCNYcvehaLvcLNle0c4",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-04-09T14:11:25.225Z",
+   "fileSize": "15304",
+   "kind": "core"
+  },
+  {
+   "path": "CFSC",
+   "id": "1CsNUXUWEFJf4BDBUj7voraNbhxl__mD4",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-12-11T17:27:30.185Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "CFSC > CFSC manual.pdf",
+   "id": "1Rtjx2BC10747T0K90iLKHD8QkKFr8ZKD",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-11T17:25:18.363Z",
+   "fileSize": "8903578",
+   "kind": "reference"
+  },
+  {
+   "path": "CFSC > CFSC Notes",
+   "id": "1rzuyJlAZRURE3ofhYdKiCKTddNIE5FmEqWIAuQwH-gc",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-12-11T17:27:55.804Z",
+   "fileSize": "1024",
+   "kind": "reference"
+  },
+  {
+   "path": "Copy of June 4 four position.pdf",
+   "id": "190N3DtvZbviLx1NBgVihb1ZXP-LPrsym",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T03:49:06.604Z",
+   "fileSize": "5681366",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS",
+   "id": "1k5BCwf_ddUdEqCEXWW4iaA7xUhMRlIHF",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2025-12-15T22:07:03.349Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "CSCS > 26215809.pdf",
+   "id": "1hSkgXnwT4AVuJlp3IKSIdPVer0oDz8KN",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2025-12-15T22:07:15.231Z",
+   "fileSize": "41962730",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > certified-strength-and-conditioning-specialist-job-task-analysis-summary-2025.pdf",
+   "id": "1MZ49A3h8KmpBFDZUs-iGlFYpW49ep8mw",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2025-12-15T21:55:48Z",
+   "fileSize": "408644",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning",
+   "id": "1Bg-ytuQn9eoA_93vVr8d5VnqZGXsVZZu",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-05-07T15:57:36.945Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap01.ppt",
+   "id": "1asDC1pmlhBN_j4TwP23wdaruu2XtuDJB",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:57:44Z",
+   "fileSize": "3241984",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap02 (1).ppt",
+   "id": "1c3y1UIWsDybkKfzhFF5vtKe7YAfxMxCI",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:58:04Z",
+   "fileSize": "2384896",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap03.ppt",
+   "id": "1uOZ0PfkoHV8MBPY2IflMcuBNXizdaYkQ",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:58:20Z",
+   "fileSize": "1773568",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap04.ppt",
+   "id": "1WOWDK96rXZxMvWknEt0UHo9v36gZsiPU",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:58:33Z",
+   "fileSize": "1525760",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap05.ppt",
+   "id": "1EAT9sH7jCJEcWuBLRRVxX1BYvCfDQANU",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:58:40Z",
+   "fileSize": "1166848",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap06.ppt",
+   "id": "1UF_Yq65_snforKxgoThZ9mr7GBdMsgqG",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:58:52Z",
+   "fileSize": "832512",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap07.ppt",
+   "id": "1Wf5RqOHmaeKgJZkPrZ9K2uTtLkv9ERU5",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:58:59Z",
+   "fileSize": "704000",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap08.ppt",
+   "id": "18afYZiLiQFtFQ8U3-BjH0bX25xGGcQgT",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:59:05Z",
+   "fileSize": "813568",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap09.ppt",
+   "id": "1HBuGC5rufmR-RaCQBVnAJ371JSMPfsoK",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:59:16Z",
+   "fileSize": "622080",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap10.ppt",
+   "id": "1VpllVG0qFU5B8-D3OJOCdFzwMBBucpFD",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:59:37Z",
+   "fileSize": "588800",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap11.ppt",
+   "id": "16XQSSwH8L631lrJAO8p71mTBRztjSAS2",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:59:44Z",
+   "fileSize": "739840",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap12.ppt",
+   "id": "1rcv5uw2H1d3p-O8qDhZLGC9DyBPW3a8W",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T15:59:57Z",
+   "fileSize": "389120",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap13.ppt",
+   "id": "1XLZzaSautjh5e-FFvZTgEXSz5kVmDq1o",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:00:08Z",
+   "fileSize": "2113536",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap14.ppt",
+   "id": "1jPSh92dexdZP83i0mQOrGIIe48ZcSgXS",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:00:16Z",
+   "fileSize": "1042432",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap15.ppt",
+   "id": "1DVSJ3INlUdR36uQ4tU8GNzMnQN_SmoBs",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:00:28Z",
+   "fileSize": "592896",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap16.ppt",
+   "id": "1435v4v-uyVbjgLlWk2EsiP-XMyz8k0TG",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:00:36Z",
+   "fileSize": "455168",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap17.ppt",
+   "id": "13JJ4r1wrTAh0qj-R6rHm2JNu2xmTSWc7",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:00:43Z",
+   "fileSize": "1573376",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap18.ppt",
+   "id": "10rfd_K_SwGmSwjNljV4hWKlO8FyBv3ij",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:00:54Z",
+   "fileSize": "1275904",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap19.ppt",
+   "id": "1Q-8c_CE-vGvqfJTd5L8iwfdfdvbDYnWW",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:01:05Z",
+   "fileSize": "1501184",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap20.ppt",
+   "id": "1ynTQABW1wvtitiJBINVOX5ItM5Q6k2ot",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:01:13Z",
+   "fileSize": "632320",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap21.ppt",
+   "id": "13DBRt_YEW_2NB9GmMej1JdKj_yLno3Az",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:01:20Z",
+   "fileSize": "1084928",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap22.ppt",
+   "id": "1RqW8sRuKJ1019FW8Co1IA9g7fNzz19Yp",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:01:28Z",
+   "fileSize": "1340928",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap23.ppt",
+   "id": "1PdxNClvkuC_XtObtBXGynXIcKVZEP1hg",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:01:36Z",
+   "fileSize": "1011200",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA Essentials of Strength & Conditioning > NSCA4E_PP_chap24.ppt",
+   "id": "1d--AfOVDxW4pFZ0zIgmMGlgcHvE-uMzG",
+   "mimeType": "application/vnd.ms-powerpoint",
+   "modifiedTime": "2026-05-07T16:01:43Z",
+   "fileSize": "541184",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > nsca-certification-handbook.pdf",
+   "id": "1_hl-ciaJhTEmRVq5zmmpSl-7BLm-Sfz6",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-05-07T15:56:53Z",
+   "fileSize": "2206208",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > NSCA_basics_of_strength_and_conditioning_manual.pdf",
+   "id": "1_IZuikKeeooAnRCxff74CYu9bgadlD99",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-05-07T15:56:40Z",
+   "fileSize": "5486761",
+   "kind": "reference"
+  },
+  {
+   "path": "CSCS > Strength+and+Conditioning+How+to+program,+train+and+recover.pdf",
+   "id": "1L52WaG6jhwsQjGb4pWgJmaBZGQ-kutUC",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-05-07T16:02:08Z",
+   "fileSize": "18388975",
+   "kind": "reference"
+  },
+  {
+   "path": "DNS breakdown",
+   "id": "1T9B2ZFC5VPfWH9Zvzzzvo3gjtQC-wHPH52k7E65rX-o",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-09-27T22:33:56.240Z",
+   "fileSize": "9057",
+   "kind": "reference"
+  },
+  {
+   "path": "exos",
+   "id": "13542D4f7Wo35JkWSRkmgabip568pLQIA",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-11-19T19:43:45.951Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "exos > exos plyometric variables worksheet.pdf",
+   "id": "1rkjpq-qGMvKEms5eeitvpcVW3sRMu__L",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-10-28T23:17:59.228Z",
+   "fileSize": "165613",
+   "kind": "reference"
+  },
+  {
+   "path": "exos > exos progression worksheet example.pdf",
+   "id": "170NrxdDl3c7go9DZL75HGF0F4P6aoJbt",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-10-28T23:20:57.440Z",
+   "fileSize": "789145",
+   "kind": "reference"
+  },
+  {
+   "path": "exos > exos strength & power progressions.pdf",
+   "id": "1iBJON5OjBRlSN--EJ1BI4wBxCM9KgmBB",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-10-28T23:45:45.008Z",
+   "fileSize": "162959",
+   "kind": "reference"
+  },
+  {
+   "path": "exos PT model",
+   "id": "1vmdxGs72GZz15notkjMsYA5qECBC4W8GgduhCN2lWP0",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-11-16T17:48:42.323Z",
+   "fileSize": "50657",
+   "kind": "reference"
+  },
+  {
+   "path": "Football - RTP Model Overview",
+   "id": "1zBp4MlVsgXo4O-nQ9b-TsGGrZeLWazTi7p-j2RryC-c",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-08-15T17:30:01.352Z",
+   "fileSize": "165965",
+   "kind": "reference"
+  },
+  {
+   "path": "Groundwork Performance attorney review packet",
+   "id": "1Mmjb0Sd1y_TlcSiZA3p1yOAalJ4FgX8_r5dYkE-xzjs",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-12-16T03:44:49.266Z",
+   "fileSize": "13777",
+   "kind": "reference"
+  },
+  {
+   "path": "loading-backbone.md",
+   "id": "1vx-QwRgiuKazp1wSW3r8ZZP9S5o_-eGw7MAl41Zq-3E",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-09-16T01:34:02.394Z",
+   "fileSize": "4951",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT",
+   "id": "1Vi6-qImZWXqV9V5eanXJkTp8bRipgPRR",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-05-07T14:43:25.059Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "NASM CPT > 1.5 mi run test",
+   "id": "1QiDaZAs_a3Oeo2oRDlBkL_tY7T8nJGog6vaAKjV_2dY",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-06-12T18:08:37.234Z",
+   "fileSize": "5281",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > Copy of NASM PES Textbook Notes",
+   "id": "1o1_s_ISoR2pisxSNnypWAe6eDh6NbioUmXdE47k0BVA",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-05-07T15:52:37.007Z",
+   "fileSize": "445334",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > Copy of NASM PES Textbook Notes.pdf",
+   "id": "11guzFe2XFvp-ZP_xXljjAH2kK4gbPuBZ",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-05-07T15:52:11.896Z",
+   "fileSize": "27340387",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > cpt cert 2026.pdf",
+   "id": "1OIDIhg4mkKEi_GWpIHpkEp9aYgnVKsXK",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-29T12:46:39Z",
+   "fileSize": "275571",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_1_rep_max_conversion.pdf",
+   "id": "1Uq7o8-VAHdPsLKURV5RubeC9Pku-87AB",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:24:56Z",
+   "fileSize": "153900",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_body_composition_assessment_template.pdf",
+   "id": "1lrI9mHgcZkxoHSNpQjflmalkvAqlMDLx",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:24:19Z",
+   "fileSize": "126142",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_cardio_assessment_template.pdf",
+   "id": "1-7Jplt8GhSnWhD6YisuxXqgwuFadR86V",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:24:43Z",
+   "fileSize": "177428",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_CH11_fig11-1.jpg 2,336\u00d72,342 pixels.jpeg",
+   "id": "1gu-j3Dg7KhL99lqYx_fO-Nuegsg6J1Go",
+   "mimeType": "image/jpeg",
+   "modifiedTime": "2026-06-12T16:40:22.808Z",
+   "fileSize": "581411",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_dynamic-posture_assessment_template.pdf",
+   "id": "1bDgtBZsSPZi8JleFDiEBDvGuv7nBeP9x",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:24:43Z",
+   "fileSize": "210292",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss1.pdf",
+   "id": "14Tfk-ZccH2CaOSWrw7-ytTnI5tFDPIa9",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:25Z",
+   "fileSize": "130352",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss10.pdf",
+   "id": "1SiBT5SQEY1miYp72KKBQ70L3kIdOAFUV",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:54Z",
+   "fileSize": "129916",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss11-1.pdf",
+   "id": "1TN8pJg43QSjEiYBsZhT_Ezf7-tWFHpZA",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:54Z",
+   "fileSize": "146785",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss12.pdf",
+   "id": "1vaZlNc1lnixxszOBTBsGN8kr9dnxvQjf",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:55Z",
+   "fileSize": "130589",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss2.pdf",
+   "id": "1GDuZqnNbLlEtl_M-kxKei_1s7f2BNjxt",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:26Z",
+   "fileSize": "129721",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss3-1.pdf",
+   "id": "1wIzI075fynCp-kAL2GqVyByolNHvcwe3",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:27Z",
+   "fileSize": "128976",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss4.pdf",
+   "id": "1Et6VXqsyDcX1bg1KPv6XeZwd0FMoUxtO",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:35Z",
+   "fileSize": "131341",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss5.pdf",
+   "id": "19rgM8vX23KTdKMrt1um-V9NRYMM5XvQD",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:35Z",
+   "fileSize": "130966",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss6.pdf",
+   "id": "1sbnIkLSzNMseh7FSSPCRLGFXtb4PW3KK",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:36Z",
+   "fileSize": "131536",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss7.pdf",
+   "id": "1BSw5ckUUB6lD3-NKkH3Es8kWfea5p7Eu",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:45Z",
+   "fileSize": "130028",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss8.pdf",
+   "id": "1mJNO1Bt93wJWrXP_JHb8FeLx5ihV9C74",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:45Z",
+   "fileSize": "131641",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Fat_Loss9.pdf",
+   "id": "1LF3OjKkg69H78jzOiuHgYTrlmCsJxdhw",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:25:46Z",
+   "fileSize": "129591",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Lifestyle-and-health-history_handout.pdf",
+   "id": "1ExGqjn6TkFYm6i3TcWoUqyuHtPqioBrv",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:24:18Z",
+   "fileSize": "156289",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain1.pdf",
+   "id": "1y_YQquVg3wU7KNp1e7sNkId3zRBbIOKQ",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:09Z",
+   "fileSize": "129079",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain10.pdf",
+   "id": "1_PpmpkwTQRqkc9ISgq1p9m_lNpUxvjBi",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:28Z",
+   "fileSize": "145660",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain11.pdf",
+   "id": "1IAZIsDBEt8igJNBZAupxY6jsFX-N3NOs",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:29Z",
+   "fileSize": "143714",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain12.pdf",
+   "id": "1qexUbfIAVfvZ_GCUUs-KOHdUawNvymEl",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:30Z",
+   "fileSize": "146388",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain2.pdf",
+   "id": "1q6mWKvxbKYYxZBSb1nxFRFoT_7zFLrkF",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:09Z",
+   "fileSize": "129423",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain3.pdf",
+   "id": "1KtJ4JLqAiHvOArXM1T1h_aj_P_AWUV2J",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:10Z",
+   "fileSize": "129508",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain4.pdf",
+   "id": "1u0HGD0eHFTeU0P2bOhsF7SO9ao2CreP8",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:10Z",
+   "fileSize": "188019",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain5.pdf",
+   "id": "1OF8an2aapQz9b2lxhqihngp9aw1N9htK",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:11Z",
+   "fileSize": "147191",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain6.pdf",
+   "id": "1mwyqNFbGxCILxzUFtE_NzCR3viMITAUW",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:12Z",
+   "fileSize": "147413",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain7.pdf",
+   "id": "1f6EpbYhxpg7D6jOVFc1tdpRbnllx3DVK",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:12Z",
+   "fileSize": "145476",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain8.pdf",
+   "id": "1v6OlmNaS_1GfXHpGi3s4zmqktz80aILz",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:13Z",
+   "fileSize": "143864",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Muscle_Gain9.pdf",
+   "id": "1Mtn0_eYwj1nW61dQcl9fUFhrrpZTK0Hj",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:28Z",
+   "fileSize": "146104",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_OPT_programming_template-revised.pdf",
+   "id": "1cskbJyC19xE-gXZl3Lfy9ICBK27bTrGG",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:24:55Z",
+   "fileSize": "87476",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance1.pdf",
+   "id": "11_WnmjxVNjXBv5qYUOl_P8LM1VcEXlcl",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:42Z",
+   "fileSize": "129674",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance10.pdf",
+   "id": "1RWWBBRJopIWVOmRCTJiY-BCTP8BBjLGG",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:51Z",
+   "fileSize": "128669",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance11.pdf",
+   "id": "1Z2iBUFh4lNY9OikDwWUF6CV6xNHtlMNy",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:51Z",
+   "fileSize": "127525",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance12.pdf",
+   "id": "1c4_xS2Al0KpWLDz3pymPBSlc8CA1mEax",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:51Z",
+   "fileSize": "128481",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance2.pdf",
+   "id": "1tlnDWEbC-s0yez6Q1iVVIry5PmPj31Nj",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:43Z",
+   "fileSize": "129850",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance3.pdf",
+   "id": "13-tzTgHsbweq9XcMZkm_0q0gbr3-ACBS",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:43Z",
+   "fileSize": "129405",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance4.pdf",
+   "id": "1pae9SixJ9xdNZyLJle84ROAILw1B4CVy",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:44Z",
+   "fileSize": "131174",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance5.pdf",
+   "id": "1oPcAqa5pBKkOWXzM0vSuzhfyMsZO1gC2",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:45Z",
+   "fileSize": "129815",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance6.pdf",
+   "id": "11MitCeQ1kl5jyKfYq5PEgly7ZzqGpm7Q",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:45Z",
+   "fileSize": "130032",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance7.pdf",
+   "id": "1YEa3nlHDPVuc5dlIwnS6vA4GKhRkLRDo",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:46Z",
+   "fileSize": "129701",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance8.pdf",
+   "id": "1RRo35OngQY_yo8aqr2tktBqlF5WmtKrD",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:47Z",
+   "fileSize": "130130",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Performance9.pdf",
+   "id": "11IJAeCK8ACkQO1U9VFXQsGP0TMtXA9Ni",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:26:51Z",
+   "fileSize": "128888",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_static_posture_assessment.pdf",
+   "id": "19Ys6kr2MlZNH6HTONQgaiOsiIUowkfIx",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:24:42Z",
+   "fileSize": "133696",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Study-Guide_Section2.pdf",
+   "id": "1pJGMRiTCMrbyKyqMX1IOs-oV7kSWWYpb",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-05-29T17:13:19.126Z",
+   "fileSize": "249777",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Study-Guide_Section3.pdf",
+   "id": "1zJFRawpPpEBk8nzRpGRw-nN6RQIrUwua",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-12T00:05:54.579Z",
+   "fileSize": "746229",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_Study-Guide_Section4.pdf",
+   "id": "1iph0fe68CsMFLxuwPZXvVOr9G9lV4vtn",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-12T23:26:59.303Z",
+   "fileSize": "271964",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > CPT7_weekly-monthly-annual_programming_template.pdf",
+   "id": "1x8qkrXq4c273cBjfHzAp4Bo74kmZsLxB",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:24:44Z",
+   "fileSize": "155818",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > January2020PARQPlusFillable.pdf",
+   "id": "1aeRhue2dw7vUJSpwyPSREU5l8pIO7Fh5",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-24T19:24:16Z",
+   "fileSize": "3934173",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > NASM_CPT7_Study_Guide.pdf",
+   "id": "1RikxBtw9hSQ0P4oT4MSdq1Stk8FGkxuV",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-05-07T16:09:15Z",
+   "fileSize": "11796010",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > OPT form.avif",
+   "id": "1eka9QA6lXZuBrxC-ejkbpur9SZCL04Fu",
+   "mimeType": "image/avif",
+   "modifiedTime": "2026-06-22T22:12:12Z",
+   "fileSize": "16205",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > OPT_Performance_Training_Form",
+   "id": "1i1CzAtLIpL1Ol1EK7Qbe5k4qLWr-NqvWThe18OpN70Y",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-06-22T22:20:02.253Z",
+   "fileSize": "1698",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > OPT_Performance_Training_Form.pdf",
+   "id": "1Lh5fDr5QR0hwZ6TjP4YKHsbmpP_JNTYB",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-06-22T22:17:35Z",
+   "fileSize": "12144",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > phase 1 exercise example.avif",
+   "id": "1-LceycHIuOo0BFPBCfrLGAuIAbHMtm-d",
+   "mimeType": "image/avif",
+   "modifiedTime": "2026-06-23T21:24:24Z",
+   "fileSize": "74373",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > Rockport walk test",
+   "id": "1QhT69uyvA7ckjpcuNZ-JggrdBlgSlkz5P6XlSE3HS0E",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-06-12T18:00:46.758Z",
+   "fileSize": "2466",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > Strength Level Program Examples",
+   "id": "1AfIE7zORzPA_A-AGbdrtmwegac3-UYlGQuXxcJANtgY",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-06-23T22:37:54.240Z",
+   "fileSize": "2033284",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > StudyGuide2AccompanyNASMEssentialsSportsPerformanceTraining10 (1).pdf",
+   "id": "1SaXg4UTkq6weAJk4Hqg0yczE4EtZRiiL",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-05-07T16:10:26.157Z",
+   "fileSize": "1532285",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > Untitled document",
+   "id": "1MrPLKm5dv4rxe0aoBcn2vgNbu6qXu_EiYSPYUa_qnhE",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-06-22T22:12:53.196Z",
+   "fileSize": "137320",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > Vitamin and minerals upper limit",
+   "id": "15bpK4Rj80H7ODjemmWau6opRkUKP7ni5FKK5GKgqnIw",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-06-11T20:05:20.963Z",
+   "fileSize": "5807",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > VT testing",
+   "id": "1T2osaM3WQ8Bt-29eriM0HZQA_Jc7lVDGdFvEGcL7tik",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-06-12T18:19:28.936Z",
+   "fileSize": "4042",
+   "kind": "reference"
+  },
+  {
+   "path": "NASM CPT > YMCA step chart",
+   "id": "1KpHi1_o4QndyjAO5IeaTd73DX0kyzbNMGMeic6uP9ts",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-06-12T18:01:23.323Z",
+   "fileSize": "5287",
+   "kind": "reference"
+  },
+  {
+   "path": "prevention_of_anterior_cruciate_ligament_acl_injury_position_statement.pdf",
+   "id": "1Y-aCvwnSQMuo4cTUqiZdtruCf7xeyCtB",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-01-27T19:28:03Z",
+   "fileSize": "234295",
+   "kind": "reference"
+  },
+  {
+   "path": "Project Docs",
+   "id": "12h6jRav_Un-Of105_wVl6-BjeATkgxR_",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-12-16T03:27:42.146Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "Rehab plan template",
+   "id": "17cCvkYZdGLyDljAt6XTNVF-HhDtR69Rr",
+   "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "modifiedTime": "2025-01-16T18:31:46.536Z",
+   "fileSize": "16233",
+   "kind": "reference"
+  },
+  {
+   "path": "Rehab system sign-off checklist",
+   "id": "1H2RxBhzZoYEoHpT-jPLVKaQsjS_Xojf0-O2rgVw7Ges",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-11-29T14:59:31.790Z",
+   "fileSize": "10570",
+   "kind": "reference"
+  },
+  {
+   "path": "rehab techniques 1-50.pdf",
+   "id": "1Ylywibk0dA2FrzAN8LTVh7BOtdYBLPo1",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:13:36.026Z",
+   "fileSize": "26876614",
+   "kind": "reference"
+  },
+  {
+   "path": "Rothman ACL protocol",
+   "id": "1e1lNvKrprbqAZpYYGXOt0C4m4oEUe2RH",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-02-27T20:02:34.887Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "Rothman ACL protocol > IMG_3614.HEIC",
+   "id": "1dR2xDQTMYAt6AYnYnjhS8dj1B3-qofXb",
+   "mimeType": "image/heif",
+   "modifiedTime": "2026-02-27T19:36:58.218Z",
+   "fileSize": "2379407",
+   "kind": "reference"
+  },
+  {
+   "path": "Rothman ACL protocol > IMG_3637.HEIC",
+   "id": "1_2Ki7GH9cr9AksISuU7oXn3xOYRWJwhR",
+   "mimeType": "image/heif",
+   "modifiedTime": "2026-02-27T19:37:08.004Z",
+   "fileSize": "2681918",
+   "kind": "reference"
+  },
+  {
+   "path": "Rothman ACL protocol > IMG_3638.HEIC",
+   "id": "1EBCLmN8jsJPA7Q70Zd-mb60_DZdXW3xC",
+   "mimeType": "image/heif",
+   "modifiedTime": "2026-02-27T19:37:08.872Z",
+   "fileSize": "2373478",
+   "kind": "reference"
+  },
+  {
+   "path": "Rothman ACL protocol > IMG_3639.HEIC",
+   "id": "1k9MwndNgleP52skxMy9mOko0FBH7s_ly",
+   "mimeType": "image/heif",
+   "modifiedTime": "2026-02-27T19:37:09.004Z",
+   "fileSize": "2440657",
+   "kind": "reference"
+  },
+  {
+   "path": "Rothman ACL protocol > IMG_3640.HEIC",
+   "id": "12NPxCVQhVXzwVlBlVVx76U-BFmamMZyF",
+   "mimeType": "image/heif",
+   "modifiedTime": "2026-02-27T19:37:11.154Z",
+   "fileSize": "2446177",
+   "kind": "reference"
+  },
+  {
+   "path": "SCAT 6 RTP.pdf",
+   "id": "13BYG9Yy6zcPCXYzugQrG6dc43BJq2cqQ",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-09-30T23:23:04.094Z",
+   "fileSize": "958677",
+   "kind": "reference"
+  },
+  {
+   "path": "SCAT6 Assess",
+   "id": "1NCYeJFycPID5ROEyj3s2HMtBtsNlULIO",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-09-03T14:54:44.058Z",
+   "fileSize": "1137611",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material",
+   "id": "1hjUwlMmfKSpzFwI-P4yjfR87MJFisB9Z",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-12-16T03:27:43.001Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "Source Material > 636209313253275549_Aspetar Hamstring Protocol.pdf",
+   "id": "1cgkxmB4Y287GVg06pbNC1a9Rpu8kqp7B",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:09:56.540Z",
+   "fileSize": "12627249",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > a_systematic_approach_for_return_to_sports_testing_assessment.pdf",
+   "id": "1toeNTV5nJTcIg0_zugjW-fEsYVUdGn92",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:16:25.626Z",
+   "fileSize": "411829",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > chmielewski-et-al-2006-plyometric-exercise-in-the-rehabilitation-of-athletes-physiological-responses-and-clinical.pdf",
+   "id": "1QMtDPyY7feiJrwEKOKXpADLHbNf8BJo9",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:17:51.038Z",
+   "fileSize": "411321",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > deleware RTP protocol.pdf",
+   "id": "1kaNuivRGySN9XXfguYfIMAQtEO7aOC_P",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:18:13.425Z",
+   "fileSize": "113357",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > Elite Soccer Sprint Protocol | OpenEvidence.pdf",
+   "id": "1GEnKTYF724SWmoUW0uvm91B4J3RU-laN",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:17:08.265Z",
+   "fileSize": "41549",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > evaluation_management_outcomes_return_to_play_criteria_for_overhead_athletes_with_superior_labral_anterior_posterior_injuries.pdf",
+   "id": "1I2COvnH8xar32DmNpZdCQ868y9pLJvLS",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:15:03.807Z",
+   "fileSize": "254498",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > fphys-17-1820331.pdf",
+   "id": "13XavjlbZ-4m2h1HoFwxFbTeIFdx1C4Cn",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:17:28.772Z",
+   "fileSize": "2436774",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > Hip Arthroscopy CPG 2019 OSU.pdf",
+   "id": "1nwJIA8xSrYZJAFQYUnxzeKS5vF-wshGh",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:16:03.285Z",
+   "fileSize": "956934",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > Hip-Arthroscopy-Rehab-Protocol.pdf",
+   "id": "1Urur2BGPICEbt3aTupFjwkgNt4Sw3ARG",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:15:39.383Z",
+   "fileSize": "284329",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > Level 1 Regression:Progression Sheet (Updated June 2019).pdf",
+   "id": "1dXq8IPPsn-5uheMBUlU13XP-QnXOhejj",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:10:50.455Z",
+   "fileSize": "223415",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > Mitchell et al. - 2025 - An Evidenced-Informed Approach to How Injured Professional Soccer Players Can Successfully Return to copy-compressed (1).pdf",
+   "id": "1yDldX-pFe1EgmFPDtVYQzjGo9L7c-l3h",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:18:38.941Z",
+   "fileSize": "1039206",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > Modalities class - split PDFs",
+   "id": "1ONuWDHUQbKCnbIYnPMcYVbp9ie9jGLs1",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-12-14T05:32:14.855Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "Source Material > NSCA_basics_of_strength_and_conditioning_manual.pdf",
+   "id": "1P357uSz3JHJxJbUIzdk9kw9GutxLezUJ",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:12:13.459Z",
+   "fileSize": "5486761",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > rehab techniques 1-250.pdf",
+   "id": "1sugOL9UAfyOgsMwBo_OVfBA8qemvfzf2",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:19:30.525Z",
+   "fileSize": "663408924",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > return-to-sprint-protocol-soccer.docx",
+   "id": "1tkff-YKBqnPgKToDOclDaURJ2Kd5Ln-m",
+   "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "modifiedTime": "2026-12-16T04:19:03.006Z",
+   "fileSize": "15731",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > Soccer Sprint Protocol 2.0 ",
+   "id": "1-Pqi9ZMJPLYRqh_3i0vjZcmEbGr6_q3c",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:16:45.717Z",
+   "fileSize": "30119",
+   "kind": "reference"
+  },
+  {
+   "path": "Source Material > Strength+and+Conditioning+How+to+program,+train+and+recover.pdf",
+   "id": "1SYeluyMSkOEVIuyTeKNA0-n_ZsYD2lP1",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:14:35.408Z",
+   "fileSize": "18388975",
+   "kind": "reference"
+  },
+  {
+   "path": "Spine concussion policy",
+   "id": "1aswpD5j8dSh46ediNP7Fa1m35ZmeJ2sxi6kiXbnXI3w",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-04-20T14:24:05.918Z",
+   "fileSize": "20435",
+   "kind": "reference"
+  }
+ ]
+}
