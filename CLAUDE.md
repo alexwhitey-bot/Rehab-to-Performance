@@ -120,6 +120,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 - Clinicians can see the "why" behind any rule (source plus short rationale) with one tap.
 - Never invent protocols, timelines, criteria, thresholds or citations. If content is missing or the evidence is thin, show that clearly and ask me.
 - The source of truth for clinical content is the Google Drive folder "Groundwork Performance", which holds the project files, the Reference Library and the files from my Rehab & Workout Plans project. Content enters the app only from that folder: each import is a reviewed seed file in the repo, with the source file's name, version and date recorded. Nothing is copied from chat.
+- A weekly check (Sunday evening, Eastern time) compares that folder with the app's clinical content and proposes any change as a pull request for my review. Nothing changes in the app until I merge it. The steps, settings and excluded folders live in `content-sync/`.
 
 ## 9. Two language layers
 - Every exercise, gate, flag, phase, questionnaire and education item has a clinician version and an athlete version.
