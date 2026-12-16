@@ -20,7 +20,7 @@ This is the procedure the weekly scheduled task follows. It keeps the app's clin
    - **Replaced:** a removed file and a new file share the same title or path (common when a file is re-uploaded). Report it as one updated file.
    Mark each as core or reference, per `config.json` → `core_sources`.
 4. For each new, changed or replaced **core** file:
-   - Read it (`read_file_content` or `download_file_content` for Docs, PDFs and Markdown; Google Sheets `get_values`, tab by tab, for spreadsheets).
+   - Read it (`read_file_content` or `download_file_content` for Docs, PDFs and Markdown; for spreadsheets, Drive `read_file_content`, or Google Sheets `get_values` tab by tab if that connector is available).
    - Save its text to `content-sync/snapshots/` (Markdown as `.md`; each sheet tab as CSV under a folder named for the sheet). If a snapshot already existed, the pull request diff now shows old vs new line by line. If not, say "first snapshot, no earlier version to compare".
    - Write a short plain-language summary of what changed, quoting the clinically important parts (e.g. "ACL Phase 3 exit: quad LSI 80% → 90%").
 5. If `config.json` → `content_seed_dir` exists in the repo: find seed files whose source header names a changed Drive file. Propose updated seed files as a **new content version**: bump the version, set the review date, keep citations, and add release notes. Any rule whose source text you can't find or that looks weaker in evidence goes in the report as a question, not a change.
