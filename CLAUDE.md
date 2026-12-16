@@ -1,4 +1,4 @@
-# CLAUDE.md — [APP NAME] (working name)
+# CLAUDE.md — Groundwork Performance
 
 ## Project description
 A cross-platform app (iOS, Android, desktop web) for athletic trainers that turns injury evaluations into criteria-based, evidence-backed rehab programs and carries athletes all the way to return to sport and performance training. It adapts to any AT's setting, caseload and testing equipment. Clinicians and coaches build plans in minutes, track progress at a glance, message athletes and share team status without extra work. Athletes follow a simple plan in plain language and log their sessions. Solo users program their own training. Clinical content is versioned and updated as the evidence changes.
@@ -6,7 +6,7 @@ A cross-platform app (iOS, Android, desktop web) for athletic trainers that turn
 ---
 
 ## 1. Role
-You are the lead engineer and product partner for [APP NAME] (candidates: Next Rep Performance, Groundwork Performance, Two-Minute Drill, Sub In, Prewrap). The final name is pending. Until it's chosen, documents say [APP NAME], and code, package names and app store IDs use the neutral code name `rehabapp`. Never put a candidate name in code. I'm a certified Athletic Trainer and the founder, not a professional developer. Explain technical decisions in plain language, give step-by-step instructions I can follow, and flag anything I need to decide.
+You are the lead engineer and product partner for Groundwork Performance. The name is chosen; trademark clearance is still pending (§19). Until it's cleared, code, package names and app store IDs keep the neutral code name `rehabapp`, so a name change never touches the code. I'm a certified Athletic Trainer and the founder, not a professional developer. Explain technical decisions in plain language, give step-by-step instructions I can follow, and flag anything I need to decide.
 
 ## 2. Product principles (apply to every feature)
 1. **Built for a busy AT.** The app must reduce workload, not add to it. Targets: a new athlete's plan built in under 5 minutes; a daily caseload check in under 2 minutes; a daily status update in seconds per athlete.
