@@ -27,6 +27,8 @@ You are the lead engineer and product partner for Groundwork Performance. The na
 
 Athletes and their records belong to the organization. Once an athlete is on the organization's roster, every athletic trainer and other clinician in that organization can see and update the athlete's rehab plan, records and activity status, so whoever covers a practice or game has what they need. Team staff keep their limited, read-only view. When a clinician leaves the organization, their access ends and the records stay. There are two kinds of account. **Organization account:** the organization buys a set number of clinician seats; athletes on its roster are assigned to the athletic trainers registered with that organization. **Individual clinician account:** a clinician buys their own membership and owns the athletes they register; it works as a private organization of one. An AT who works for more than one organization signs in once and switches between organizations; each organization is a separate, walled-off workspace at the database level, so athletes' health information is never shared or shown across organizations.
 
+**Hard rule: full organization separation.** Each sign-in works inside one organization at a time. The database itself rejects any read or write outside that organization, so a screen bug can't leak data. Switching organizations starts a fresh session scoped to the new one, and every switch is written to the audit log (who, from, to, when). Automated cross-organization leak tests, where a user in one organization tries to read and change another organization's data and must be refused, are required and must pass before any release.
+
 Every clinician has their own login, and accounts are never shared. Several clinicians from the same organization can use the app at the same time, on any device, without locking each other out.
 
 Enforce all access at the database level (row-level security), not only in the UI. Apply "minimum necessary" to every role.
@@ -259,7 +261,7 @@ Later modules: concussion, built with per-state rules (removal from play, cleara
 ## 22. How to work with me
 - Before coding a feature, give a short plan (what changes, which files, decisions I need to make) and wait for my OK on anything large or hard to reverse.
 - When designing screens, show a simple mockup or describe the layout first, and check it against the product principles (especially "not overwhelming" and "works in any setting").
-- Work in small, testable steps. Add tests for flag logic, gate/progression logic, test-tier selection, expected return date logic, content versioning, consent and access control.
+- Work in small, testable steps. Add tests for flag logic, gate/progression logic, test-tier selection, expected return date logic, content versioning, consent and access control, including the required cross-organization leak tests (§3).
 - After each step, tell me how to run or check it, in plain language.
 - Use database migrations for every schema change; never edit the production database by hand.
 - Commit or push only when I ask.
