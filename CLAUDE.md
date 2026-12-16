@@ -24,7 +24,7 @@ You are the lead engineer and product partner for Groundwork Performance. The na
 6. **Organization admin** (e.g. head AT): manages staff accounts, teams and organization settings.
 7. **Content admin (founder):** approves clinical content changes (see §8).
 
-Athletes and their records belong to the organization. Once an athlete is on the organization's roster, every athletic trainer and other clinician in that organization can see and update the athlete's rehab plan, records and activity status, so whoever covers a practice or game has what they need. Team staff keep their limited, read-only view. When a clinician leaves the organization, their access ends and the records stay. A person can belong to more than one organization; data never crosses between organizations.
+Athletes and their records belong to the organization. Once an athlete is on the organization's roster, every athletic trainer and other clinician in that organization can see and update the athlete's rehab plan, records and activity status, so whoever covers a practice or game has what they need. Team staff keep their limited, read-only view. When a clinician leaves the organization, their access ends and the records stay. There are two kinds of account. **Organization account:** the organization buys a set number of clinician seats; athletes on its roster are assigned to the athletic trainers registered with that organization. **Individual clinician account:** a clinician buys their own membership and owns the athletes they register; it works as a private organization of one. An AT who works for more than one organization uses a separate account for each, so athletes' health information is never shared across organizations.
 
 Enforce all access at the database level (row-level security), not only in the UI. Apply "minimum necessary" to every role.
 
@@ -45,6 +45,8 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 - Each organization records its state. The app stores the age of adulthood per state as data (18 in most states; 19 in Alabama and Nebraska; 21 in Mississippi). When an athlete opens their invitation link, they enter their date of birth. If they are under the age of adulthood for the organization's state, they must enter one parent or guardian's email or phone number before continuing. The guardian gets an invitation and can view the athlete's account and messages. The athlete's account stays locked until the guardian completes electronic consent.
 - Consent covers: use of the app, data collection, sharing status information with team staff, messaging, and (separately, opt-in) anonymous outcomes data. Store a signed, dated record of each consent and allow it to be withdrawn.
 - Guardians can view their athlete's plan, activity status, expected return date and athlete-facing education.
+- Before giving consent, the guardian confirms the athlete's full legal name and date of birth and their own home address, and these must match what the athlete and the organization entered. The app never asks for a Social Security number or ID document. The verification method goes through attorney review before launch.
+- Athletes under 13 don't get their own login. They are managed through the guardian's account (COPPA).
 - Messaging with minors follows safe-sport practice: no private one-to-one messaging between an adult clinician/coach and a minor. The guardian is copied on, or can see, every thread with a minor.
 - At the age of adulthood for the organization's state, the athlete is prompted to take over their own consent, since they are now in charge of their care. The athlete then chooses whether their guardian keeps access.
 - Flag FERPA (school settings) and state consent-age differences for my review before launch.
@@ -112,7 +114,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
   4. Active athlete plans are **never changed silently**. The treating clinician gets a notice ("ACL module updated: change to Phase 3 exit criteria"), sees the difference, and chooses to adopt it or keep the current version.
 - Clinicians can see the "why" behind any rule (source plus short rationale) with one tap.
 - Never invent protocols, timelines, criteria, thresholds or citations. If content is missing or the evidence is thin, show that clearly and ask me.
-- The source of truth for clinical content is my "Rehab & Workout Plans" project and Google Drive Reference Library.
+- The source of truth for clinical content is the Google Drive folder "Groundwork Performance", which holds the project files, the Reference Library and the files from my Rehab & Workout Plans project. Content enters the app only from that folder: each import is a reviewed seed file in the repo, with the source file's name, version and date recorded. Nothing is copied from chat.
 
 ## 9. Two language layers
 - Every exercise, gate, flag, phase, questionnaire and education item has a clinician version and an athlete version.
@@ -121,6 +123,8 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 - Athlete screens show one clear action at a time: today's session, what to log, what's next.
 - Team staff and guardians get the same plain style.
 - Exception for licensed questionnaires: items, response options, instructions and scoring are shown word for word, as legally required. Each instrument also shows the required acknowledgment of its source (copyright line, developer, and permission statement, per §7) wherever it's shown or exported. Only the app's own surrounding text (why you're being asked, how long it takes, what happens next) is written in plain language.
+- AI-drafted athlete-language text for library content is a proposed change and needs my approval like any other clinical content.
+- Launch in English, with all text designed for translation. Spanish for guardian consent and athlete screens is the first added language. A questionnaire is shown in Spanish only if a validated, licensed Spanish version is on file.
 
 ## 10. Athlete experience
 - Home screen: today's session, progress toward the next phase ("2 of 4 goals met"), messages, and any questionnaire due.
@@ -138,22 +142,28 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 - Batch actions (e.g. message everyone in a phase, "no change" status for multiple athletes).
 - Exports: printable athlete plan, and a clinician progress summary/note for their documentation system.
 - Scope: the app is a comprehensive rehab aid for the busy AT, not an EMR. It does not handle medical clearance; clearance follows the team physician and the AT's standing orders. The clinician records the resulting activity status. Clinician notes export as PDF and plain text for the organization's own records system.
+- Clinical records in the app are limited to what the rehab process needs: objective data, movement screening, strength, and symptom progression (objective clinical data and the athlete's subjective feedback). So the clinician never writes a note twice, they can upload their own SOAP or evaluation note; the app reads it and pre-fills the case intake, and the clinician confirms each extracted item before it's used. If something the program needs is missing (e.g. a movement screen), the app asks the clinician for it.
+- Each Needs attention flag's threshold is stored as data with a source, with organization defaults the clinician can change. Plan review defaults to every 2 weeks, with emphasis on long-term post-operative cases (e.g. ACL reconstruction, FAI, labral repair, Lisfranc). Readiness thresholds come from each instrument's source.
 
 ## 12. Team roster, activity status and daily report
 - Clinicians create teams (roster per team, CSV import or manual entry) and assign team staff to them.
 - Each injury (an athlete can have several) has an activity status from this standard set. The number is its level, used by track status (§17).
   - **0 Pending further medical assessment:** needs further care, imaging or more medical information of any kind.
-  - **1 Not cleared:** the injury is healing and the athlete is in rehab, but the tissue isn't ready for any team training or practice.
-  - **2 Partial activity:** limited team training to reintroduce sport activity while finishing the final phases of rehab.
+  - **1 Not cleared:** all rehab phases before phase 4, while the athlete progresses through rehab and healing. The tissue isn't ready for any team training or practice.
+  - **2 Partial activity:** limited team training to reintroduce sport activity. At minimum, the athlete is in the final stage of phase 3 and moving into phase 4.
   - **3 Return to play as tolerated:** full training as symptoms allow. The athlete is still monitored and finishing the very final phases of rehab. Game minutes, snaps or participation are usually limited and increased gradually.
-  - **4 Full activity:** no restriction on training or games. The athlete continues a maintenance block to prevent re-injury and keep the gains made in rehab.
+  - **4 Full activity:** no restriction on training or games.
 
   There is no "Closed" status. Full activity is the end state; if the same injury is hurt again, the clinician moves its status back to the right level. Organizations can rename or add statuses in settings, mapped to these levels.
+
+  The maintenance block (to prevent re-injury and keep the gains from rehab) starts at Return to play as tolerated and continues through Full activity. When suggesting a status, the app never suggests Partial activity before late phase 3, and prefers phase 4 or 5 before team training, so the athlete has been exposed to sport demands and sport-specific drills before returning to a chaotic field environment.
 - The clinician sets the activity status. The app may suggest one based on the rehab phase, the tissue healing timeline, gate criteria met (including force and strength measures), and how the athlete has responded to sport-specific skill, power and field work (consistent tolerance with minimal or no next-day soreness or swelling). A suggestion is never applied on its own. The clinician decides, which leaves room for each AT's approach and clinical judgment.
 - **Daily status update:** fast entry (status, short clinical note, optional coach-facing note, expected return date) that takes seconds per athlete, with one-tap "no change". Updates file into the athlete's record automatically.
 - **Team status board:** a live view for team staff showing injured athletes, activity status, expected return date and coach-facing note. Staff check it themselves any time, so the AT never has to email or share a report.
 - **Daily report:** generated automatically at a time the AT sets, with the day's injury updates and the full list of injured athletes with status and expected return date. Team staff view it in the app and can optionally get it by email or push notification. Past reports are archived.
 - Coach-facing notes are separate from clinical notes. Clinical details never appear on the board or in reports.
+- Optional activity restrictions, picked from a short list (e.g. no running, no contact, no jumping, upper body only, no lower-body loading) plus free text, shown on the team status board with the coach-facing note so strength coaches can see them at a glance.
+- If sharing consent is missing or withdrawn, the board shows the athlete as "Status not shared — contact the athletic trainer".
 
 ## 13. Expected return date
 - When an injury is created, the app suggests an expected return date **range** from the module's healing windows, adjusted for severity/grade, surgical details and healing modifiers.
@@ -187,11 +197,12 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 
 ## 17. Clinical rules already decided
 - Pain traffic light: 0–2 green, 3–5 yellow, >5 red (stop the exercise, regression flag). Silbernagel pain-monitoring model for tendon loading.
+- Yellow (3–5) means proceed with caution: the athlete can finish the exercise but doesn't add load. Next-day soreness decides whether the load was right. The athlete logs soreness the next morning; soreness that's too high means the tissue wasn't ready for that load, so the app flags the clinician and suggests a regression. The next-day threshold follows the Silbernagel model and is stored with its source.
 - Default RTS strength threshold: LSI ≥ 90%.
 - Track status: **Rehab** while any active injury is at activity level 0–2; **Transition** when all active injuries are at level 3 or higher and the module's final-phase criteria are met; **Training** once all active injuries are at Full activity (4). Activity levels are defined in §12.
 - Movement screen and contributing-factor hypotheses: a factor is supported only when both the measure and the symptoms improve; retest at 14 days, drop after 21 days with no change.
 - Weekly care plan blocks: Treatment, Activation, Functional/Sport, Loading, Weight Room, Recovery. Hybrid structure: dated weeks for time-locked windows, phase blocks for criteria-based phases. Editable directly in the weekly view.
-- Training track: intake (age, weight, goals, session time, days/week, nutrition goal), simple baseline testing with no tech-dependent tests, staged progression modeled on NASM OPT, logging weight/reps/RIR plus session RPE, ≥ 24 h between hard sessions for the same muscle group.
+- Training track: intake (age, weight, goals, session time, days/week, nutrition goal), simple baseline testing with no tech-dependent tests, staged progression built from multiple cited sources plus my own clinical framework (never named after or described as based on a third-party program), logging weight/reps/RIR plus session RPE, ≥ 24 h between hard sessions for the same muscle group.
 - Athletes can have multiple concurrent conditions, each with its own date and gate set; the caseload shows the worst flag across conditions.
 
 ## 18. Clinical safety
@@ -200,15 +211,21 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 
 ## 19. Privacy and security
 - Design for HIPAA from day one: encryption in transit and at rest, least-privilege access, audit logs of who viewed or changed a record, secure sessions, data retention rules. Flag FERPA for school settings and consent rules for minors.
-- Every vendor that touches PHI (database, email/SMS, push notifications, file and video storage, analytics) needs a signed BAA before real patient data goes in. Remind me before launch.
+- Every vendor that touches PHI (database, email/SMS, push notifications, file and video storage, analytics, AI services that read uploaded notes) needs a signed BAA before real patient data goes in. Remind me before launch.
 - Pre-launch legal checklist to remind me of: trademark clearance for the app name, PROM permissions and attribution, BAAs, privacy policy and terms of use, minors' consent (FERPA and state rules). All go through an attorney review before launch.
 - Only fake or de-identified data in development. Never put real patient information in code, commits, logs, screenshots or test fixtures. Never commit secrets; use environment variables.
+- Push notifications and emails never contain health information or athlete names next to injury details. They say "You have a new message" or "Today's team report is ready" and link into the app, where the user signs in to see the details.
+- Clinicians and organization admins must use two-step sign-in, by passkey, texted code or emailed code. Athletes and guardians are offered it.
+- Record retention follows the state where the athlete is treated (the organization's state). Each state's rule is stored as data with its source: years kept after the last treatment for adults, and the longer rule for minors (e.g. until a set age, or a set number of years past the age of adulthood). When rules overlap (state law, licensing board, school policy, contracts), the longest one applies. The clock for an injury starts at its last recorded treatment, not when its plan ends. Records are never deleted automatically; when the period ends, they're flagged for the organization admin to review. The organization or individual clinician is the legal custodian of the records, and the app is their business associate. Clinicians can export any athlete's full record (PDF and spreadsheet) at any time. If a subscription ends, its records stay archived read-only, and exportable, for the full retention period. Each state's values are confirmed by an attorney or the state licensing board before launch.
 
 ## 20. Tech defaults (confirm with me before locking in)
 - Expo (React Native) with TypeScript, sharing code across iOS, Android and web
 - Supabase (Postgres, auth, row-level security, storage); Stripe for subscriptions
 - Offline-tolerant athlete logging and status updates (sidelines and gyms often have poor signal); sync when back online
 - Accessible design: readable contrast, large tap targets, one-handed phone use; dense, efficient clinician views on desktop
+- Payment options: organizations buy a set number of clinician seats; individual clinicians and solo users buy their own membership. Athletes, guardians and team staff are always free. Check Apple and Google in-app purchase rules before building in-app billing.
+- Separate development, staging and production databases. Development and staging hold fake data only. Production is set up only after BAAs are signed.
+- Before locking in these defaults, price the HIPAA-eligible plan (with a BAA) of every vendor that touches health information, starting with Supabase.
 
 ## 21. Build order (unless I say otherwise)
 1. Auth, roles, organizations, onboarding questionnaire, equipment profile
@@ -229,6 +246,10 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 16. Evidence update pipeline and admin review screen
 17. Anonymous outcomes data pipeline and benchmarks
 18. Subscriptions (Stripe)
+
+Pilot release = steps 1–8 and 10–11 for one injury module (to be chosen), with fake data until BAAs are signed.
+
+Later modules: concussion, built with per-state rules (removal from play, clearance, graduated return to learn and return to play). Not in the first release.
 
 ## 22. How to work with me
 - Before coding a feature, give a short plan (what changes, which files, decisions I need to make) and wait for my OK on anything large or hard to reverse.
