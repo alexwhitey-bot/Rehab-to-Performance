@@ -136,7 +136,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 
 ## 11. Clinician experience (not overwhelming)
 - Default view is a **"Needs attention"** queue, not a full list: red/yellow flags, low psychological readiness, missed sessions, gates ready to test, questionnaires due, unread messages, plans due for review. Everything else is one tap away.
-- Athlete detail: status (Rehab / Transition / Training), activity status, expected return date, phase, open gates, and simple trend charts (pain, RPE, adherence, test results, PROM and readiness scores).
+- Athlete detail: rehab phase (Rehab / Transition / Training), activity status, expected return date, current plan phase, open gates, and simple trend charts (pain, RPE, adherence, test results, PROM and readiness scores).
 - Fast plan building: pick condition(s), severity and dates, and the app proposes a full plan from the module plus the equipment profile. The clinician edits by exception. Templates and "copy from previous athlete" are supported.
 - Smart defaults everywhere; progressive disclosure for advanced settings.
 - Batch actions (e.g. message everyone in a phase, "no change" status for multiple athletes).
@@ -147,7 +147,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 
 ## 12. Team roster, activity status and daily report
 - Clinicians create teams (roster per team, CSV import or manual entry) and assign team staff to them.
-- Each injury (an athlete can have several) has an activity status from this standard set. The number is its level, used by track status (§17).
+- Each injury (an athlete can have several) has an activity status from this standard set. The number is its level, used by the rehab phase (§17).
   - **0 Pending further medical assessment:** needs further care, imaging or more medical information of any kind.
   - **1 Not cleared:** all rehab phases before phase 4, while the athlete progresses through rehab and healing. The tissue isn't ready for any team training or practice.
   - **2 Partial activity:** limited team training to reintroduce sport activity. At minimum, the athlete is in the final stage of phase 3 and moving into phase 4.
@@ -199,7 +199,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 - Pain traffic light: 0–2 green, 3–5 yellow, >5 red (stop the exercise, regression flag). Silbernagel pain-monitoring model for tendon loading.
 - Yellow (3–5) means proceed with caution: the athlete can finish the exercise but doesn't add load. Next-day soreness decides whether the load was right. The athlete logs soreness the next morning; soreness that's too high means the tissue wasn't ready for that load, so the app flags the clinician and suggests a regression. The next-day threshold follows the Silbernagel model and is stored with its source.
 - Default RTS strength threshold: LSI ≥ 90%.
-- Track status: **Rehab** while any active injury is at activity level 0–2; **Transition** when all active injuries are at level 3 or higher and the module's final-phase criteria are met; **Training** once all active injuries are at Full activity (4). Activity levels are defined in §12.
+- Rehab phase (shown to clinicians only; separate from the numbered plan phases): **Rehab** while any active injury is at activity level 0–2; **Transition** when all active injuries are at level 3 or higher and the module's final-phase criteria are met; **Training** once all active injuries are at Full activity (4). Activity levels are defined in §12.
 - Movement screen and contributing-factor hypotheses: a factor is supported only when both the measure and the symptoms improve; retest at 14 days, drop after 21 days with no change.
 - Weekly care plan blocks: Treatment, Activation, Functional/Sport, Loading, Weight Room, Recovery. Hybrid structure: dated weeks for time-locked windows, phase blocks for criteria-based phases. Editable directly in the weekly view.
 - Training track: intake (age, weight, goals, session time, days/week, nutrition goal), simple baseline testing with no tech-dependent tests, staged progression built from multiple cited sources plus my own clinical framework (never named after or described as based on a third-party program), logging weight/reps/RIR plus session RPE, ≥ 24 h between hard sessions for the same muscle group.
@@ -242,7 +242,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 12. Clinician "Needs attention" dashboard and progress trends
 13. Messaging (with guardian rules for minors)
 14. Movement screen and contributing-factor hypotheses
-15. Track status logic and training track
+15. Rehab phase logic and training track
 16. Evidence update pipeline and admin review screen
 17. Anonymous outcomes data pipeline and benchmarks
 18. Subscriptions (Stripe)
