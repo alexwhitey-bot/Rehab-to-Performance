@@ -120,6 +120,15 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 - Clinicians can see the "why" behind any rule (source plus short rationale) with one tap.
 - Never invent protocols, timelines, criteria, thresholds or citations. If content is missing or the evidence is thin, show that clearly and ask me.
 - The source of truth for clinical content is the Google Drive folder "Groundwork Performance", which holds the project files, the Reference Library and the files from my Rehab & Workout Plans project. Content enters the app only from that folder: each import is a reviewed seed file in the repo, with the source file's name, version and date recorded. Nothing is copied from chat.
+- **Folder layout and version rule** (Drive "Groundwork Performance", ID `1vnSH5IgBkz0zT-XQwnY15nrtiSEcLmiw`):
+  - *Project Docs:* the main reference set (injury modules, foundation docs, rules, source notes). Read here first.
+  - *Top-level spreadsheets* (Reference Library, Program Generator, ACL and others): the tables that seed the app's content.
+  - *PROMs:* the official blank questionnaire forms (§7). Selection and scoring rules are in Project Docs → PROMs-AT-Setting-Source-Notes.
+  - *Source Material* and the other topic folders: original papers, protocols and textbooks behind the docs. Reference only.
+  - *Superseded Project Docs:* old v1 drafts. Never used for decisions. Open one only when a current doc cites it by name, then use the matching section of the current version.
+  - *Templates and Client Programs* and *Archive - Backups:* not read by the code project.
+  - Always use the highest version of a doc. Current foundation docs: Examination-Foundations-v2, Manual-Therapy-Foundations-v2, Therapeutic-Exercise-Foundations-v2 (replaces the six v1 parts). Manual-Therapy-Approaches I–VII are separate topics, all current.
+  - The code project only reads Drive; it never edits or creates Drive files. Patient care plans and patient-specific information are never in this folder or the repo.
 - A weekly check (Sunday evening, Eastern time) compares that folder with the app's clinical content and proposes any change as a pull request for my review. Nothing changes in the app until I merge it. The steps, settings and excluded folders live in `content-sync/`.
 
 ## 9. Two language layers
