@@ -6,11 +6,17 @@
     "Archive - Backups": "Old copies of sheets; never a source for the app.",
     "Templates and Client Programs": "May hold real client programs. Never read or listed, so no athlete information reaches the repo."
   },
-  "excluded_title_prefixes": ["OLD - ", "ARCHIVED - "],
+  "excluded_title_prefixes": [
+    "OLD - ",
+    "ARCHIVED - "
+  ],
   "core_sources": {
-    "folders": ["Project Docs"],
+    "folders": [
+      "Project Docs",
+      "PROMs"
+    ],
     "top_level_spreadsheets": true,
-    "note": "Core sources are what the app's clinical content tables are seeded from (CLAUDE.md section 8). Everything else is tracked as reference material: listed when it changes, but not compared line by line."
+    "note": "Core sources are what the app's clinical content tables are seeded from (CLAUDE.md section 8). Everything else is tracked as reference material: listed when it changes, but not compared line by line. The PROMs folder holds the official questionnaire forms (CLAUDE.md section 7): app items, response options and scoring must match them word for word, so any change there is reported and flagged for a licensing check."
   },
   "content_seed_dir": "supabase/seed/content",
   "notes": "The content seed folder does not exist yet. Until it does, the weekly check only reports which Drive files changed."

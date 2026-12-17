@@ -4,7 +4,7 @@ The app's clinical content comes only from the Drive folder **Groundwork Perform
 
 ## How it works
 1. **Every Sunday evening** (7:43 PM Eastern), Claude looks through the Drive folder and compares it with the last snapshot (`drive-manifest.json`).
-2. It writes a short report in `reports/` listing what's new, changed, renamed or removed. For the files the app is built from (the **Project Docs** folder and the top-level spreadsheets, such as Reference Library and Program Generator), it also saves a text copy in `snapshots/` and summarizes what changed in plain words.
+2. It writes a short report in `reports/` listing what's new, changed, renamed or removed. For the files the app is built from (the **Project Docs** and **PROMs** folders and the top-level spreadsheets, such as Reference Library and Program Generator), it also saves a text copy in `snapshots/` and summarizes what changed in plain words.
 3. Once the app's content tables exist, it also drafts the matching content update as a new version, with its source and release notes.
 4. All of this arrives as a **pull request** on GitHub. You read it, and nothing changes in the app until you merge it. Plans already running keep their version until the treating clinician chooses to adopt the new one.
 
