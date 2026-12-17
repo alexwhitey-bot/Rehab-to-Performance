@@ -118,6 +118,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
   3. An approved change publishes as a new module version with release notes.
   4. Active athlete plans are **never changed silently**. The treating clinician gets a notice ("ACL module updated: change to Phase 3 exit criteria"), sees the difference, and chooses to adopt it or keep the current version.
 - Clinicians can see the "why" behind any rule (source plus short rationale) with one tap.
+- The content library and plan-generator logic are Groundwork Performance's own and are shown only inside the app. They never appear in any print, export or share. The full medical record export stays complete, including which criteria were applied to the athlete and the results.
 - Never invent protocols, timelines, criteria, thresholds or citations. If content is missing or the evidence is thin, show that clearly and ask me.
 - The source of truth for clinical content is the Google Drive folder "Groundwork Performance", which holds the project files, the Reference Library and the files from my Rehab & Workout Plans project. Content enters the app only from that folder: each import is a reviewed seed file in the repo, with the source file's name, version and date recorded. Nothing is copied from chat.
 - A weekly check (Sunday evening, Eastern time) compares that folder with the app's clinical content and proposes any change as a pull request for my review. Nothing changes in the app until I merge it. The steps, settings and excluded folders live in `content-sync/`.
@@ -134,8 +135,8 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 
 ## 10. Athlete experience
 - Home screen: today's session, progress toward the next phase ("2 of 4 goals met"), messages, and any questionnaire due.
-- Logging in a few taps: done/not done, RPE, pain 0–10 with the traffic light (0–2 green, 3–5 yellow, >5 red), load/reps/RIR, optional symptom note.
-- Red pain: tell the athlete to stop that exercise, show a safe alternative if the plan has one, and alert the clinician.
+- Logging in a few taps: done/not done, RPE, pain 0–10 with the traffic light (0–2 green, 3–4 yellow, 5 or more red), load/reps/RIR, optional symptom note.
+- Red pain: tell the athlete to stop that exercise. If the clinician listed an alternative for it in the plan, show that; otherwise show none. Alert the clinician, who decides what changes.
 - Reminders, streaks and milestones that celebrate progress without pressure.
 - Education screens (How Training Works, injury timeline) in the same short, visual style.
 - Exercise instructions use short cues plus video or images.
@@ -146,7 +147,8 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 - Fast plan building: pick condition(s), severity and dates, and the app proposes a full plan from the module plus the equipment profile. The clinician edits by exception. Templates and "copy from previous athlete" are supported.
 - Smart defaults everywhere; progressive disclosure for advanced settings.
 - Batch actions (e.g. message everyone in a phase, "no change" status for multiple athletes).
-- Exports: printable athlete plan, and a clinician progress summary/note for their documentation system.
+- **Print, export and share.** A clinician can print, export or share any athlete's plan or daily session: a printable daily session sheet (today's exercises with sets, reps, load and short cues in athlete language, spaces to write done, RPE, pain 0–10 and notes, and the organization's logo and colors if set); a spreadsheet file (Excel or CSV, which opens in Google Sheets) or a PDF; or a share to the athlete, sent as a text or email with a link only, so the athlete signs in to see it. These outputs list only the session itself: exercises, sets, reps, load, RPE, pain and notes. They never include how the program was built: no formulas, progression or dosing rules, phase or gate logic, thresholds or plan-generator settings. Spreadsheets hold plain values, never formulas. Printing never replaces the app; the clinician can enter a paper sheet's results in a few taps. Every print, export and share is written to the audit log.
+- A clinician progress summary/note for their documentation system.
 - Scope: the app is a comprehensive rehab aid for the busy AT, not an EMR. It is not a clearance authority: who may clear an athlete follows the organization's policy, the team physician and the AT's standing orders. The app records the clearance (see §18). Clinician notes export as PDF and plain text for the organization's own records system.
 - Clinical records in the app are limited to what the rehab process needs: objective data, movement screening, strength, and symptom progression (objective clinical data and the athlete's subjective feedback). So the clinician never writes a note twice, they can upload their own SOAP or evaluation note; the app reads it and pre-fills the case intake, and the clinician confirms each extracted item before it's used. If something the program needs is missing (e.g. a movement screen), the app asks the clinician for it.
 - Each Needs attention flag's threshold is stored as data with a source, with organization defaults the clinician can change. Plan review defaults to every 2 weeks, with emphasis on long-term post-operative cases (e.g. ACL reconstruction, FAI, labral repair, Lisfranc). Readiness thresholds come from each instrument's source.
@@ -202,8 +204,10 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 - Outcomes data never changes clinical rules automatically. Patterns go through the evidence pipeline (§8) and my approval.
 
 ## 17. Clinical rules already decided
-- Pain traffic light: 0–2 green, 3–5 yellow, >5 red (stop the exercise, regression flag). Silbernagel pain-monitoring model for tendon loading.
-- Yellow (3–5) means proceed with caution: the athlete can finish the exercise but doesn't add load. Next-day soreness decides whether the load was right. The athlete logs soreness the next morning; soreness that's too high means the tissue wasn't ready for that load, so the app flags the clinician and suggests a regression. The next-day threshold follows the Silbernagel model and is stored with its source.
+- Pain traffic light (in the app): 0–2 green, 3–4 yellow, 5 or more red (stop the exercise, regression suggestion). Increased swelling, warmth or redness also counts as red. Silbernagel pain-monitoring model for tendon loading. Athlete-facing documents built outside the app keep their own wording (Progress/Regress Engine decision 9).
+- Yellow (3–4) means proceed with caution: the athlete can finish the exercise but doesn't add load. Next-day soreness decides whether the load was right. The athlete logs soreness the next morning; soreness that's too high means the tissue wasn't ready for that load, so the app flags the clinician and suggests a regression. The next-day threshold follows the Silbernagel model and is stored with its source.
+- **Exercise adjustment suggestions.** The app suggests progressing, holding, regressing or swapping an exercise for a lateral variation or substitute, from the athlete's log (pain, next-morning soreness, swelling, RPE, RIR, reps, load and quality). It follows the Progress/Regress Engine: rule values come from the Reference Library's Progression Rules tab (PRG rules), each with its source. The engine checks in a fixed order (red flags, restrictions, phase gates, tissue rules, pain, then performance), changes one variable at a time, and never changes a plan phase. Each suggestion shows its reason and source. The clinician accepts, edits or dismisses it; nothing in the plan changes until they do. A clinician may change more than one variable on their own judgment, recorded as a clinician decision with their reason.
+- **Suggestion log.** Every suggestion the app makes (exercise adjustments, activity status, expected return date, flags, test choices) is saved permanently in the athlete's record: what was suggested, the log data and rule (PRG ID and content version) behind it, when and to whom it was shown, the clinician's decision (accepted, edited, dismissed, or not answered), any reason they gave, and what was actually done. Entries can't be edited or deleted. The log follows the same retention, access, audit and export rules as the rest of the record.
 - Default RTS strength threshold: LSI ≥ 90%.
 - Rehab phase (shown to clinicians only; separate from the numbered plan phases): **Rehab** while any active injury is at activity level 0–2; **Transition** when all active injuries are at level 3 or higher and the module's final-phase criteria are met; **Training** once all active injuries are at Full activity (4). Activity levels are defined in §12.
 - Movement screen and contributing-factor hypotheses: a factor is supported only when both the measure and the symptoms improve; retest at 14 days.
@@ -214,12 +218,14 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 
 ## 18. Clinical safety
 - Red-flag and referral prompts (DVT, infection, neurovascular compromise, cauda equina, fracture, non-progressing outcomes) are built into intake, logging and gates.
-- The app supports clinical judgment and never replaces it. The treating clinician makes the final call, and the UI says so where decisions are made.
+- The app supports clinical judgment and never replaces it. The app never changes an athlete's plan on its own. Progressions, regressions and substitutions are suggestions the clinician applies. The treating clinician makes the final call, and the UI says so where decisions are made.
+- **Responsibility statement.** Clinicians accept a statement at sign-up, and it appears in the terms of use, that the app gives suggestions only and the licensed clinician is solely responsible for every clinical decision and their athletes' care. A short reminder appears where decisions are made. The final wording is written by the attorney (placeholder in the attorney packet).
 - Return-to-play clearance is a signed, dated record: who cleared the athlete, their profession and credential (e.g. ATC, MD, DO), the date, and their electronic signature, with an optional uploaded physician note. Each organization sets who may clear: athletic trainers under standing orders, or a physician only. The activity status can't move to Return to play as tolerated or Full activity without a clearance record when the organization requires one.
 
 ## 19. Privacy and security
 - Design for HIPAA from day one: encryption in transit and at rest, least-privilege access, audit logs of who viewed or changed a record, secure sessions, data retention rules. Flag FERPA for school settings and consent rules for minors.
 - Every vendor that touches PHI (database, email/SMS, push notifications, file and video storage, analytics, AI services that read uploaded notes) needs a signed BAA before real patient data goes in. Remind me before launch.
+- As the business associate, the app supports each customer's HIPAA duties: (1) a written breach and incident response process, with suspected breaches reported to the affected organization within the time the BAA sets; (2) the organization can produce an athlete's full record when the athlete or guardian asks for it (§164.524); (3) corrections keep the original in the record's history, and an athlete's statement of disagreement can be attached (§164.526); (4) every disclosure outside the organization (exports, emailed reports, guardian access, team staff board) is logged so the organization can account for disclosures (§164.528).
 - Pre-launch legal checklist to remind me of: trademark clearance for the app name, PROM permissions and attribution, BAAs, privacy policy and terms of use, minors' consent (FERPA and state rules), FDA clinical decision support review, record retention periods by state, guardian identity verification, COPPA for under-13s, electronic signatures for clearance and consent, and BAA-eligible plans for every vendor. All go through an attorney review before launch.
 - Only fake or de-identified data in development. Never put real patient information in code, commits, logs, screenshots or test fixtures. Never commit secrets; use environment variables.
 - Push notifications and emails never contain health information or athlete names next to injury details. They say "You have a new message" or "Today's team report is ready" and link into the app, where the user signs in to see the details.
@@ -240,21 +246,22 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 - Supabase (Postgres, auth, row-level security, storage); Stripe for subscriptions
 - Offline-tolerant athlete logging and status updates (sidelines and gyms often have poor signal); sync when back online. Offline data is encrypted on the device and cleared at sign-out. If two edits to the same item conflict, the most recent wins, the other is kept in the record's history, and both clinicians get a "conflicting update" alert.
 - Accessible design: readable contrast, large tap targets, one-handed phone use; dense, efficient clinician views on desktop
+- **Appearance.** Each user picks Light, Dark or Night mode (Night is dimmer and warmer for late use), or "match my device". The organization admin can set the organization's colors and upload its logo, which appear on its staff, athlete, guardian and team staff screens, printouts and exports. Groundwork Performance never supplies or uploads any school, team or organization logo. The admin confirms they have the right to use the logo they upload. Logos are never added to licensed questionnaires (§7). Custom colors can't break readability: the app checks contrast and adjusts text color automatically. Pain traffic-light and flag colors stay fixed so their clinical meaning never changes.
 - Payment options: organizations buy a set number of clinician seats; individual clinicians and solo users buy their own membership. Athletes, guardians and team staff are always free. Check Apple and Google in-app purchase rules before building in-app billing.
 - Separate development, staging and production databases. Development and staging hold fake data only. Production is set up only after BAAs are signed.
 - Before locking in these defaults, price the HIPAA-eligible plan (with a BAA) of every vendor that touches health information, starting with Supabase.
 
 ## 21. Build order (unless I say otherwise)
-1. Auth, roles, organizations, onboarding questionnaire, equipment profile
+1. Auth, roles, organizations, onboarding questionnaire, equipment profile, appearance settings (light, dark, night)
 2. Invitations and guardian consent flow for minors
 3. Exercise library (rehab + performance, both language layers), custom exercises and video upload
 4. Versioned clinical content model (modules, phases, gates, tiered test options, healing windows, sources)
-5. Case intake with multiple conditions, severity and expected return date suggestion
+5. Case intake with multiple conditions, severity and expected return date suggestion; suggestion log (built with the first feature that makes suggestions)
 6. Plan generator using the content model plus the equipment profile
-7. Weekly care plan view
+7. Weekly care plan view and printable daily session sheet
 8. Athlete app: today's session, logging, pain flags, education, questionnaires
 9. Questionnaire engine (PROMs and psychological readiness) linked to gates
-10. Teams, rosters, activity status, daily status updates
+10. Teams, rosters, activity status, daily status updates, organization colors and logo
 11. Team status board and automated daily report
 12. Clinician "Needs attention" dashboard and progress trends
 13. Messaging (with guardian rules for minors)
