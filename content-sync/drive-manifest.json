@@ -2,7 +2,7 @@
  "snapshot_taken": "2026-12-16T05:10:00Z",
  "drive_folder_id": "1vnSH5IgBkz0zT-XQwnY15nrtiSEcLmiw",
  "path_separator": " > ",
- "file_count": 241,
+ "file_count": 255,
  "files": [
   {
    "path": "ACL",
@@ -754,6 +754,110 @@
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:50:26.957Z",
    "fileSize": "47239",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > ACL-RSI - Knee Psychological Readiness (form).pdf",
+   "id": "1iaHDNFuxXO0mb4tT1XZ9VKCgF1GeQZpk",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T23:46:33.588Z",
+   "fileSize": "176308",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > AFAQ - Athlete Fear Avoidance Questionnaire (editable)",
+   "id": "17_6y8tzJws409jbcPs8Pxaqdpjwe_HcUeZSItks38QE",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-12-16T23:46:30.629Z",
+   "fileSize": "7380",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > AFAQ - Athlete Fear Avoidance Questionnaire (form).pdf",
+   "id": "1v6xFZDANjZhvcFEnCqhF0B9vBPtya3SY",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T23:46:28.691Z",
+   "fileSize": "29060",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > AFAQ, Pain Catastrophizing Scale, FABQ (figures).pdf",
+   "id": "1bedzeXZq2MCIPQmr2fvSVqFQjffKI12X",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T23:46:32.253Z",
+   "fileSize": "682989",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > I-PRRS - Injury-Psychological Readiness to Return to Sport (form).pdf",
+   "id": "1JAJG57lvNqPfUzoh5ejf-sDudGST5p77",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T23:50:49.383Z",
+   "fileSize": "33246",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > IKDC Knee Examination Form - Clinician.pdf",
+   "id": "18-2yYYYu4l67GFIzF7E1V2mrvFA1f6fG",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T23:50:54.372Z",
+   "fileSize": "606085",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > IKDC Subjective Knee Form (form).pdf",
+   "id": "12-DF1Ne5_j3lGMa8xXVULi0GLqetCr9v",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T23:50:51.070Z",
+   "fileSize": "544620",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > IKDC Subjective Knee Form - Scoring Instructions.pdf",
+   "id": "1E1riI9moiejBF2eI7XlEp6Fs28v6zRgX",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T23:50:52.777Z",
+   "fileSize": "273828",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > Knee Pyschological Readiness.pdf",
+   "id": "11QsERoPnKfXNRAgtEP_Sy3ybN3tC-DbE",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-07-27T17:42:36Z",
+   "fileSize": "176308",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > LEFS PROM.pdf",
+   "id": "153aYaTJQ75pKixIOhZeCzzlzEo8M92J4",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-15T18:17:08Z",
+   "fileSize": "89473",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > QuickDASH (editable)",
+   "id": "1s3I8uH4G_eBMFeCIi2rWT9JiDSxYmKF-c7qXPch8Dms",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-12-16T23:46:36.179Z",
+   "fileSize": "3724",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > QuickDASH (form).pdf",
+   "id": "1D7njg2kfCVe1aqvhI3QH5Ao3dOslMbMT",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T23:46:34.884Z",
+   "fileSize": "267147",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > TSK-11 - Tampa Scale of Kinesiophobia (form).pdf",
+   "id": "1DgDGF-_totQeEjTfum54DDDZyH1Hl-1x",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T23:50:55.705Z",
+   "fileSize": "179122",
    "kind": "core"
   },
   {
@@ -1693,6 +1797,14 @@
    "kind": "folder"
   },
   {
+   "path": "PROMs",
+   "id": "1jjSeW-K7x6ADB-uq7d-ZS_U98h-oN4ST",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-12-16T23:46:25.427Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
    "path": "Rehab plan template",
    "id": "17cCvkYZdGLyDljAt6XTNVF-HhDtR69Rr",
    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -1932,5 +2044,6 @@
    "fileSize": "20435",
    "kind": "reference"
   }
- ]
+ ],
+ "note": "PROMs folder added 2026-12-17 when the founder uploaded it. Other files still reflect the 2026-12-16 snapshot, so Sunday's check reports everything else changed since then."
 }
