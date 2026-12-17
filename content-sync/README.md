@@ -12,7 +12,6 @@ If nothing changed that week, there's no pull request.
 
 ## What is left out
 - **Archive - Backups:** old copies, never a source.
-- **Templates and Client Programs:** may hold real client programs, so it is never read, to keep athlete information out of the code.
 - **Superseded Project Docs:** older v1 docs, kept because current docs still cite them. Listed when they move, but never used as a source. Where a doc has a v1 and a v2, the v2 is current.
 - Files whose names start with "OLD - " or "ARCHIVED - ".
 

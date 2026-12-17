@@ -126,7 +126,8 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
   - *PROMs:* the official blank questionnaire forms (§7). Selection and scoring rules are in Project Docs → PROMs-AT-Setting-Source-Notes.
   - *Source Material* and the other topic folders: original papers, protocols and textbooks behind the docs. Reference only.
   - *Superseded Project Docs:* old v1 drafts. Never used for decisions. Open one only when a current doc cites it by name, then use the matching section of the current version.
-  - *Templates and Client Programs* and *Archive - Backups:* not read by the code project.
+  - *Templates and Client Programs:* the care-plan template and example training programs. Reference only.
+  - *Archive - Backups:* old sheet backups. Not read by the code project.
   - Always use the highest version of a doc. Current foundation docs: Examination-Foundations-v2, Manual-Therapy-Foundations-v2, Therapeutic-Exercise-Foundations-v2 (replaces the six v1 parts). Manual-Therapy-Approaches I–VII are separate topics, all current.
   - The code project only reads Drive; it never edits or creates Drive files. Patient care plans and patient-specific information are never in this folder or the repo.
 - A weekly check (Sunday evening, Eastern time) compares that folder with the app's clinical content and proposes any change as a pull request for my review. Nothing changes in the app until I merge it. The steps, settings and excluded folders live in `content-sync/`.

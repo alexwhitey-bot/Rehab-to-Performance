@@ -2,7 +2,7 @@
  "snapshot_taken": "2026-12-16T05:10:00Z",
  "drive_folder_id": "1vnSH5IgBkz0zT-XQwnY15nrtiSEcLmiw",
  "path_separator": " > ",
- "file_count": 255,
+ "file_count": 262,
  "files": [
   {
    "path": "ACL",
@@ -2043,7 +2043,63 @@
    "modifiedTime": "2026-04-20T14:24:05.918Z",
    "fileSize": "20435",
    "kind": "reference"
+  },
+  {
+   "path": "Templates and Client Programs",
+   "id": "1lLUgLBHGlFuHSHgaiYfrZD7gCEpDJviy",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-12-16T04:08:16.553Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "Templates and Client Programs > AW Workout Program",
+   "id": "1DuRAnJPuVzKUaa4NWzeMy5v8t5jB8UrZRQp9rLdJEFs",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-14T19:25:34.259Z",
+   "fileSize": "103643",
+   "kind": "reference"
+  },
+  {
+   "path": "Templates and Client Programs > Beginner Workout Program- PrideFit",
+   "id": "1tC8x_K2sfJVpTC_iPRzrEC5Zod-rfFEJRmNgEQiMmAU",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-16T04:21:17.039Z",
+   "fileSize": "2121",
+   "kind": "reference"
+  },
+  {
+   "path": "Templates and Client Programs > Beginner Workout Program- PrideFit - Sheet1 (1).pdf",
+   "id": "17poMRLP2r_HlAJN742zj0zhHRo2CfK7q",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:21:39.994Z",
+   "fileSize": "50597",
+   "kind": "reference"
+  },
+  {
+   "path": "Templates and Client Programs > Beginner Workout Program- PrideFit - Sheet1.pdf",
+   "id": "1TiFWzykm4xpJmYQ_L8sbrt8Sl1uo2ptf",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-16T04:21:59.252Z",
+   "fileSize": "54158",
+   "kind": "reference"
+  },
+  {
+   "path": "Templates and Client Programs > Individualized Care Plan - TEMPLATE",
+   "id": "1WiSje3-LDKVIdlYfMWLAKkh1vqg9Mx28wFoRoD4mwcU",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-15T02:28:02.135Z",
+   "fileSize": "280109",
+   "kind": "reference"
+  },
+  {
+   "path": "Templates and Client Programs > intense workout plan",
+   "id": "1t3XxNacHqYRDhPMlX64zhFQBvEbyEB9PTPaxwSSTXMo",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-16T04:20:42.171Z",
+   "fileSize": "3701",
+   "kind": "reference"
   }
  ],
- "note": "PROMs folder added 2026-12-17 when the founder uploaded it. Other files still reflect the 2026-12-16 snapshot, so Sunday's check reports everything else changed since then."
+ "note": "PROMs folder added 2026-12-17 when the founder uploaded it. Other files still reflect the 2026-12-16 snapshot, so Sunday's check reports everything else changed since then. Templates and Client Programs added 2026-12-17 (founder confirmed it holds only templates and their own programs)."
 }

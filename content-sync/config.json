@@ -3,8 +3,7 @@
   "drive_folder_id": "1vnSH5IgBkz0zT-XQwnY15nrtiSEcLmiw",
   "schedule": "Weekly, Sunday 7:43 PM America/New_York",
   "excluded_folders": {
-    "Archive - Backups": "Old copies of sheets; never a source for the app.",
-    "Templates and Client Programs": "May hold real client programs. Never read or listed, so no athlete information reaches the repo."
+    "Archive - Backups": "Old copies of sheets; never a source for the app."
   },
   "excluded_title_prefixes": [
     "OLD - ",
@@ -31,5 +30,8 @@
     "Templates and Client Programs": "1lLUgLBHGlFuHSHgaiYfrZD7gCEpDJviy",
     "Superseded Project Docs": "1y29qNZgQVpZKhJz9Xh5Zj6bYuHYMIsYl",
     "Archive - Backups": "1HhBWu2O5Y7_k5F5OfwtWRFz94WZ4eInO"
+  },
+  "reference_only_notes": {
+    "Templates and Client Programs": "Care-plan template and example training programs (the founder's own, confirmed 2026-12-17). Tracked as reference: list titles when they change. If a new file there looks like it belongs to a real client or patient, don't open it; flag it in the report."
   }
 }

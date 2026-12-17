@@ -5,7 +5,7 @@ This is the procedure the weekly scheduled task follows. It keeps the app's clin
 ## Rules that never bend
 - **Never merge anything.** Every change goes to the founder as a pull request. Nothing reaches the app until they merge it.
 - **Never invent clinical content.** Every proposed change must come word for word, or value for value, from a Drive file. If a file is unclear or contradicts another, say so in the report and ask; don't guess.
-- **Never open or list anything in an excluded folder** (`config.json` → `excluded_folders`). Never copy real athlete or patient information into the repo. If a file looks like it holds real people's health information, leave it out and flag it in the report.
+- **Never open or list anything in an excluded folder** (`config.json` → `excluded_folders`). Never copy real athlete or patient information into the repo. If a file looks like it holds real people's health information, leave it out and flag it in the report (see `reference_only_notes`).
 - **Never change an active athlete plan.** Content changes become a new module version; clinicians choose to adopt it (CLAUDE.md §8).
 - Don't change Drive files. This check only reads Drive.
 
