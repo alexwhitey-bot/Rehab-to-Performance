@@ -19,5 +19,9 @@
     "note": "Core sources are what the app's clinical content tables are seeded from (CLAUDE.md section 8). Everything else is tracked as reference material: listed when it changes, but not compared line by line. The PROMs folder holds the official questionnaire forms (CLAUDE.md section 7): app items, response options and scoring must match them word for word, so any change there is reported and flagged for a licensing check."
   },
   "content_seed_dir": "supabase/seed/content",
-  "notes": "The content seed folder does not exist yet. Until it does, the weekly check only reports which Drive files changed."
+  "notes": "The content seed folder does not exist yet. Until it does, the weekly check only reports which Drive files changed.",
+  "superseded_folders": {
+    "Superseded Project Docs": "Older (v1) Project Docs kept because current docs still cite their sections. Tracked, never used as a current source: read one only when a current doc cites it, and say in the report that it is superseded."
+  },
+  "current_version_rule": "When a doc exists as v1 and v2 (or higher), the highest version is current."
 }
