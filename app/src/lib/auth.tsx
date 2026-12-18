@@ -14,6 +14,7 @@ export interface OrgSummary {
   kind: 'organization' | 'individual' | 'solo';
   roles: string[];
   is_current: boolean;
+  archived: boolean; // account closed: read-only
 }
 
 interface AuthValue {

@@ -70,6 +70,7 @@ export const en = {
     chooseTitle: 'Choose an organization',
     chooseBody: 'You work with more than one organization. Each one is kept completely separate.',
     current: 'Current',
+    archived: 'Closed (read-only)',
     switching: 'Switching…',
   },
   invite: {

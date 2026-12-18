@@ -60,7 +60,7 @@ describe('switching organizations', () => {
   test('lists only the organizations the person belongs to, with no data from inside them', async () => {
     const { rows } = await asUser(session(w.both, w.orgA), 'select * from public.my_organizations()');
     assert.deepEqual(rows.map((r) => r.org_id).sort(), [w.orgA, w.orgB].sort());
-    assert.deepEqual(Object.keys(rows[0]).sort(), ['is_current', 'kind', 'name', 'org_id', 'roles']);
+    assert.deepEqual(Object.keys(rows[0]).sort(), ['archived', 'is_current', 'kind', 'name', 'org_id', 'roles']);
 
     const single = await asUser(session(w.clinicianA, w.orgA), 'select org_id from public.my_organizations()');
     assert.deepEqual(single.rows.map((r) => r.org_id), [w.orgA]);

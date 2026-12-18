@@ -41,7 +41,7 @@ export default function ChooseOrganization() {
           <Body muted>
             {busyId === o.org_id
               ? t('workspace.switching')
-              : [o.is_current ? t('workspace.current') : null, ...o.roles.map((r) => t(`roles.${r}`))]
+              : [o.is_current ? t('workspace.current') : null, o.archived ? t('workspace.archived') : null, ...o.roles.map((r) => t(`roles.${r}`))]
                   .filter(Boolean)
                   .join(' · ')}
           </Body>
