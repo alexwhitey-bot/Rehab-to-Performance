@@ -3,8 +3,7 @@
   "drive_folder_id": "1vnSH5IgBkz0zT-XQwnY15nrtiSEcLmiw",
   "schedule": "Weekly, Sunday 7:43 PM America/New_York",
   "excluded_folders": {
-    "Archive - Backups": "Old copies of sheets; never a source for the app.",
-    "Templates and Client Programs": "May hold real client programs. Never read or listed, so no athlete information reaches the repo."
+    "Archive - Backups": "Old copies of sheets; never a source for the app."
   },
   "excluded_title_prefixes": [
     "OLD - ",
@@ -19,5 +18,20 @@
     "note": "Core sources are what the app's clinical content tables are seeded from (CLAUDE.md section 8). Everything else is tracked as reference material: listed when it changes, but not compared line by line. The PROMs folder holds the official questionnaire forms (CLAUDE.md section 7): app items, response options and scoring must match them word for word, so any change there is reported and flagged for a licensing check."
   },
   "content_seed_dir": "supabase/seed/content",
-  "notes": "The content seed folder does not exist yet. Until it does, the weekly check only reports which Drive files changed."
+  "notes": "The content seed folder does not exist yet. Until it does, the weekly check only reports which Drive files changed. Folders are matched by ID first (folder_ids), so a renamed folder keeps its rule.",
+  "superseded_folders": {
+    "Superseded Project Docs": "Older (v1) Project Docs kept because current docs still cite their sections. Tracked, never used as a current source: read one only when a current doc cites it, and say in the report that it is superseded."
+  },
+  "current_version_rule": "Use the highest version of a doc. Current foundation docs: Examination-Foundations-v2, Manual-Therapy-Foundations-v2, Therapeutic-Exercise-Foundations-v2 (replaces the six v1 parts). Manual-Therapy-Approaches I-VII are separate topics, all current.",
+  "folder_ids": {
+    "Project Docs": "12h6jRav_Un-Of105_wVl6-BjeATkgxR_",
+    "PROMs": "1jjSeW-K7x6ADB-uq7d-ZS_U98h-oN4ST",
+    "Source Material": "1hjUwlMmfKSpzFwI-P4yjfR87MJFisB9Z",
+    "Templates and Client Programs": "1lLUgLBHGlFuHSHgaiYfrZD7gCEpDJviy",
+    "Superseded Project Docs": "1y29qNZgQVpZKhJz9Xh5Zj6bYuHYMIsYl",
+    "Archive - Backups": "1HhBWu2O5Y7_k5F5OfwtWRFz94WZ4eInO"
+  },
+  "reference_only_notes": {
+    "Templates and Client Programs": "Care-plan template and example training programs (the founder's own, confirmed 2026-12-17). Tracked as reference: list titles when they change. If a new file there looks like it belongs to a real client or patient, don't open it; flag it in the report."
+  }
 }
