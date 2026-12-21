@@ -1,0 +1,10 @@
+DAILY TRACKER,,Entry sheet. 1) Pick the case (B3). 2) Type the session date in B4 (or Ctrl+; ) — it stays fixed. 3) Fill rows 11–30; the exercise dropdown shows only exercises tagged for today's phase that don't produce a restricted load. 4) Rehab ▸ Submit session (Apps Script) moves the rows into Session Log and clears this sheet. Next-morning pain is added in Session Log the next day.
+
+Case ID,DEMO-001,,Gate set,Generic
+Session date,2026-10-17,,Start phase,
+Phase at session,P1,,Phase override,
+Phase flag,,,Goal tier,
+Precautions,,,Event date,
+Condition,,,Days post,
+,,,Expected phase,
+Block,Exercise,Side,Sets,Reps,Load,Unit,RPE,Pain before,Pain during,Pain after,Analgesic (Y/N),Notes,Previous load (calc),Exercise flag (calc),Pain flag · Silbernagel (calc)

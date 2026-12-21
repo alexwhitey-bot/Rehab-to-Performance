@@ -1,0 +1,8 @@
+CASE TIMELINE,,,,,,View only — pick a case in B2. Expected phase comes from Healing Windows; actual phase from gates met by each date (Gate Log). Flag logic: Flag Rules tab.
+Case ID,DEMO-001,,Gate set,Generic,,Precautions,
+Days to show,180,,Start phase,,,Phase override,
+Condition,,,Goal tier,,,Today,2026-12-21
+Event date,,,Team,,,Phase today (actual),(today outside range)
+,,,,,,Flag today,
+
+Date,Days post,Week,Expected phase,Actual phase,Phase flag,Match code,Exercises logged,Max pain during,Next-AM pain (max),Pain flag (worst of day),AM-pain trend (Silbernagel),Gates met,Planned items

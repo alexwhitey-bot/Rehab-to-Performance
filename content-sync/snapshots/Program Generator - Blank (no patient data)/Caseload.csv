@@ -1,0 +1,3 @@
+CASELOAD,,"Every case not marked Discharged, as of today. Open a case in Case Timeline or 7-Day View for detail. Flag logic: Flag Rules tab."
+
+Case ID,Athlete,Primary condition,Status,Days post,Expected phase,Actual phase,Phase flag (worst across all conditions),Last session,"Pain (last 7 d, worst)",AM-pain trend,Open required gates → next phase (every gate set),Next match,Track hand-off,"All conditions — flag ‖ condition (day, expected phase)",Clinical presentation,Contributing factors (hypotheses + status),Hypotheses needing action

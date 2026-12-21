@@ -1,9 +1,9 @@
 {
- "snapshot_taken": "2026-12-21T00:48:00Z",
+ "snapshot_taken": "2026-12-21T09:40:00Z",
  "drive_folder_id": "1vnSH5IgBkz0zT-XQwnY15nrtiSEcLmiw",
  "path_separator": " > ",
  "file_count": 268,
- "note": "Weekly check of Dec 20, 2026 (Eastern time). Superseded Project Docs files are kind 'superseded': tracked, never a source.",
+ "note": "Weekly check of Dec 20, 2026 (Eastern time), updated Dec 21 after the founder replaced the Program Generator with a blank copy. Superseded Project Docs files are kind 'superseded': tracked, never a source.",
  "files": [
   {
    "path": "ACL",
@@ -51,14 +51,6 @@
    "mimeType": "application/vnd.google-apps.spreadsheet",
    "modifiedTime": "2026-08-27T22:13:01.402Z",
    "fileSize": "10356",
-   "kind": "core"
-  },
-  {
-   "path": "Program Generator",
-   "id": "1J-9DSGD7mASfUpACbwhVa6keKHzoI7ZdPaO6KQCwY5U",
-   "mimeType": "application/vnd.google-apps.spreadsheet",
-   "modifiedTime": "2026-12-17T18:23:08.650Z",
-   "fileSize": "578400",
    "kind": "core"
   },
   {
@@ -2073,7 +2065,7 @@
    "path": "Templates and Client Programs > Individualized Care Plan - TEMPLATE",
    "id": "1WiSje3-LDKVIdlYfMWLAKkh1vqg9Mx28wFoRoD4mwcU",
    "mimeType": "application/vnd.google-apps.spreadsheet",
-   "modifiedTime": "2026-12-15T02:28:02.135Z",
+   "modifiedTime": "2026-12-21T03:07:05.652Z",
    "fileSize": "280109",
    "kind": "reference"
   },
@@ -2147,6 +2139,14 @@
    "mimeType": "application/vnd.google-apps.spreadsheet",
    "modifiedTime": "2026-12-18T02:58:14.474Z",
    "fileSize": "2892",
+   "kind": "core"
+  },
+  {
+   "path": "Program Generator - Blank (no patient data)",
+   "id": "1JU3-3P88gDASUqBN-zJ1ROJfm_7BjGdictWMRdSmrf0",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-21T03:06:10.119Z",
+   "fileSize": "106162",
    "kind": "core"
   }
  ]

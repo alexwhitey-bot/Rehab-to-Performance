@@ -1,0 +1,21 @@
+PROGRAM GENERATOR,
+"Caseload, sessions, gate results and generated programs. Injury and exercise content is read live from the Reference Library; edit it there, not here.",
+,
+Connection to the Reference Library,"NOT CONNECTED: open the Healing Windows tab, hover cell A1 and click Allow access (once)"
+,
+Your tabs (data entry and views),What it holds
+Cases,"One row per patient case: condition key, event date, procedure, precautions, phase override. Pick Sport and Position (cols S and T) and the case pulls its sport demand profile and return-to-sport targets (cols U to W). Multiple conditions: put the main one in F / I, add up to 3 more in X–AC (condition + its own date), extra gate sets in AD (comma-separated, e.g. Ankle-LAS, Meniscus), and the full clinical picture in AE"
+Caseload,"Live status of every case: expected vs current phase, flag, next open gates. C, E, F and G follow the primary condition. H shows the worst flag across all conditions, L lists open gates for every gate set the case touches, O lists each condition's own flag and window, P shows the clinical presentation"
+Case Timeline / 7-Day View / Daily Tracker,"Per-case views of phase windows, the week ahead and today's eligible exercises"
+Weekly Plan / Session Log / Gate Log / Tests,"Logs. Paste values in from each patient's care plan (Plan Export, Rehab Log, Gate Tracker)"
+Fixtures,Team match-day schedule
+Client Assessment / Algorithm Logic / Generated Programs,Training program generator. Client Assessment cols T and U take Sport and Position and pull the sport demand profile and targets (cols V to X)
+Helper,Dropdown sources
+Screen Log / Cause Hypotheses,"Why did it happen? Screen Log: one row per test result (test dropdown from Movement Screen; auto side difference and the factors it implicates). Cause Hypotheses: one row per suspected contributing factor (dropdown of 88 factors: movement patterns, proximal / distal mobility, foot mechanics, weak links, posture, sport technique, equipment, load, history, and no-modifiable-cause for contact / flukes). Log baseline, retest, symptom and measure response; the sheet says whether the hypothesis is supported, needs a retest or should be dropped. Caseload cols Q–R summarise it. Cases col AF records how the injury happened"
+Read-only mirrors of the Reference Library,
+"Healing Windows, Phase Gates, Protocols, Rehab Database, Exercise Database, Interventions, Flag Rules, Progression Rules, Lists, Column Guide, Sport Demands, Movement Screen, Contributing Factors",These tabs are a live import (cell A1). Don't type in them; edits are overwritten.
+,
+Connected files,
+Reference Library,Open the Reference Library
+Care plan template,Open Individualized Care Plan - TEMPLATE (make a copy per patient)
+Return Progressions,Open Return Progressions

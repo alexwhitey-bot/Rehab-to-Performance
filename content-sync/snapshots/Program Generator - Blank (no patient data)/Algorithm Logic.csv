@@ -1,0 +1,128 @@
+,,,,,,,,,,
+
+,PERIODIZATION PHASE,GOAL,SPLIT TYPE,FREQUENCY (Mesocycle),DAY,FOCUS,TYPE MIX,PROGRESSION METRIC,NEXT MODIFICATION (Date),DELOAD (Required)
+,**Accumulation (Phase 1)**,Strength Endurance,Full Body,4 Weeks,Monday,Lower Body/Push,Strength/Hypertrophy,Load/Reps,2026-01-09,False
+,**Accumulation (Phase 1)**,Strength Endurance,Full Body,4 Weeks,Wednesday,Upper Body/Pull,Strength/Hypertrophy,Density/Rest,2026-01-09,False
+,**Accumulation (Phase 1)**,Strength Endurance,Full Body,4 Weeks,Friday,Full Body/Accessory,Strength/Hypertrophy,Tempo/TUT,2026-01-09,False
+,**Intensification (Phase 2)**,Max Strength,Upper/Lower,6 Weeks,Monday,Heavy Upper,Strength,Load,2026-02-20,False
+,**Intensification (Phase 2)**,Max Strength,Upper/Lower,6 Weeks,Tuesday,Heavy Lower,Strength,Load,2026-02-20,False
+,**Intensification (Phase 2)**,Max Strength,Upper/Lower,6 Weeks,Thursday,Volume Upper,Hypertrophy,Reps/Sets,2026-02-20,False
+,**Deload (Phase 3)**,Recovery,N/A,1 Week,Daily,Low Intensity/Mobility,N/A,10-20% Weight Reduction,2026-02-27,True
+
+,,,,,
+,
+,Column 1,Repetition/Time Scheme,Intensity/Load (% of 1RM),Sets/Bouts,Rest Interval (Approximate),Primary Focus
+,**Maximal Strength**,1–5 reps,80–95%,2–6,2–5 minutes,Maximizing force output and neural drive.
+,**Power**,1–6 reps (focus on speed),Light to Moderate (30–70%)*,3–5,2–5 minutes,Maximizing movement velocity and explosiveness.
+,**Muscle Size (Hypertrophy)**,6–12 reps,60–80%,3–6,60–90 seconds,Increasing muscle cross-sectional area (Time Under Tension).
+,**Muscular Endurance**,12 to 20+ reps,Below 60%,2–3,30–60 seconds,Increasing the muscle's ability to resist fatigue.
+,**Mobility/Stability**,"5-15 reps, distance (e.g., 5m), or time (e.g., 30s-1 min holds)",N/A (Focus on Quality/Tempo),2–3,30 seconds–1 minute,Improving range of motion and joint position maintenance.
+,**Speed & Agility**,"2–6 reps, or short time/distance (e.g., 5-10 seconds)",N/A (Focus on Max Velocity),3–6,1–3 minutes,"Maximizing movement velocity, reaction time, and change of direction."
+,**Energy System Development (Metabolic Conditioning)**,"Time (e.g., 30-90 seconds) per bout",N/A (High Effort Level),5-6 bouts,Equal or slightly longer rest,Building aerobic or anaerobic capacity (sustained high effort).
+
+
+,,,,,Mifflin-St. Jeor Equation
+,,,,,Gender,"Formula (Uses Kilograms, Centimeters, and Years)"
+,,,,,Men,(10 $\times$ weight in kg) + (6.25 $\times$ height in cm) – (5 $\times$ age in years) + 5
+,,,,,Women,(10 $\times$ weight in kg) + (6.25 $\times$ height in cm) – (5 $\times$ age in years) – 161
+,,,,,Activity Level,Multiplier,Rationale
+,,,,,Sedentary,1.2,Little or no exercise.
+,,,,,Lightly Active,1.375,Light exercise 1–3 days a week.
+,,,,,Moderately Active,1.55,Moderate exercise 3–5 days a week.
+algorithm formula,,,,,Very Active,1.725,Hard exercise 6–7 days a week.
+,,,,,Super Active,1.9,Very intense exercise or a physically demanding job.,,,
+,,,,,,,,,,
+,Category,Component,Rationale,,,,,,,
+,"**Program Structure & Periodization (The ""Blueprint"")**",Periodization Phase,"Defines the goal of the current block (e.g., Accumulation, Intensification, Deload).",,,,,,,
+,"**Program Structure & Periodization (The ""Blueprint"")**",Workout Split Structure,"Determines which muscle groups are trained on which days (e.g., Full Body, Upper/Lower, Push/Pull/Legs).",,,,,,,
+,"**Program Structure & Periodization (The ""Blueprint"")**",Regions of the Body,Defines the muscle group priority for each day.,,,,,,,
+,"**Program Structure & Periodization (The ""Blueprint"")**",Set & Rep Schemes,"The ""formula"" that links the primary goal to the specific sets/reps/rest (as outlined in the combined chart).",,,,,,,
+,"**Program Structure & Periodization (The ""Blueprint"")**",Exercise Type Mix,"Ensures a balance between primary compound lifts, accessory movements, and core work.",,,,,,,
+,"**Program Structure & Periodization (The ""Blueprint"")**",Training Phase Duration,"How long each phase lasts (e.g., 4 weeks for a mesocycle).",,,,,,,
+,"**Program Structure & Periodization (The ""Blueprint"")**",Scheduled Deload Weeks,Automatically inserts a light week every 6–12 weeks to manage fatigue.,,,,,,,
+,"**Execution & Progression Logic (The ""Algorithm"")**","Progression Criteria (The ""2-for-2"" Rule)","A clear, quantitative trigger to increase difficulty every week (micro-adjustment).",,,,,,,
+,"**Execution & Progression Logic (The ""Algorithm"")**",Progression Method,"A prioritized list of how to progress (e.g., 1. Increase Load, 2. Increase Reps, 3. Decrease Rest).",,,,,,,
+,"**Execution & Progression Logic (The ""Algorithm"")**",Regression Method,"Logic for what to do if the client fails to meet targets (e.g., Lower the weight by 5 lbs; Increase rest time by 15 seconds).",,,,,,,
+,"**Execution & Progression Logic (The ""Algorithm"")**",Skill Level Progression Logic,"Logic to substitute exercises for increasing skill level difficulty across the 3 months (e.g., Swap Machine Leg Press for Barbell Back Squat in Phase 2).",,,,,,,
+,"**Execution & Progression Logic (The ""Algorithm"")**",Monitoring Input (RPE/Reps/Load),"Requires user input after each session to drive the Progress, Regress, or Maintain decision for the next session.",,,,,,,
+,"**Execution & Progression Logic (The ""Algorithm"")**",Modification Logic,"A set of rules for structural changes (modifications) at the end of a training phase (e.g., Swap exercises for variations; Change the primary rep range).",,,,,,,
+,"**Execution & Progression Logic (The ""Algorithm"")**",Recovery Metrics Logic,"Rules that trigger an immediate deload/regression if recovery scores (e.g., sleep quality, reported fatigue) fall below a certain threshold.",,,,,,,
+,**Client Assessment & Constraints**,Exercise Goals (Primary/Secondary),"Must be specific (e.g., Increase Bench Press 1RM by 10 lbs; Reduce knee pain by 50%).",,,,,,,
+,**Client Assessment & Constraints**,Client Lifting Skill Level,"Determines complexity of exercises (Beginner: Machines, Basic Lifts; Advanced: Compound, Unstable).",,,,,,,
+,**Client Assessment & Constraints**,Injury History/Current Pain,Must include specific body areas to blacklist certain exercises (Contraindications).,,,,,,,
+,**Client Assessment & Constraints**,Movement Restrictions/Mobility,"Input for exercises that must be preceded by a mobility drill (e.g., Hip Flexor stretch before Squats).",,,,,,,
+,**Client Assessment & Constraints**,Number of Days Available to Workout,Sets the weekly volume and schedule.,,,,,,,
+,**Client Assessment & Constraints**,Total Workout Duration Available per Session,Prevents generating a 90-minute workout for a client with only 45 minutes.,,,,,,,
+,**Client Assessment & Constraints**,Exercise Equipment (Available),"Filters the database of exercises to only include viable options (e.g., Dumbbells only, or Full Gym access).",,,,,,,
+,**Client Assessment & Constraints**,Body Weight/Age/Nutrition,"Used for calculating calorie burn, general guidelines, and recovery demands.",,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,Reps Performed (Reps),Estimated 1RM Percentage (% of 1RM),Estimated Load Ratio (Multiplier),Rationale/Use in Algorithm,,,,,,
+,1,1,1,Actual Max Lift (Base),,,,,,
+,2,0.97,1.03,High-Intensity Progress Check,,,,,,
+,3,0.94,1.06,Standard Strength Test/Benchmark,,,,,,
+,4,0.92,1.09,Strength Training Load Calculation,,,,,,
+,**5**,**89%**,**1.12**,**Common Sub-Maximal Test Point**,,,,,,
+,6,0.86,1.16,Strength/Hypertrophy Crossover,,,,,,
+,8,0.81,1.23,Standard Hypertrophy Load Calculation (Used in Muscle Size goals),,,,,,
+,10,0.75,1.33,Muscular Endurance/Hypertrophy Borderline,,,,,,
+,12,0.7,1.43,High Muscular Endurance Load Calculation,,,,,,
+,15,0.65,1.54,Low Intensity/Rehabilitation Endurance,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,Rank,Modification Type,Progression Example,Regression Example,Impact Level,Rationale/Use in Algorithm
+,1,**Load/Intensity**,"Increase **Load** by the smallest available increment (e.g., 2.5kg/5lbs).",Decrease **Load** by 5-10% or reduce the **Estimated 1RM Percentage** target.,Low,Primary mechanical driver of adaptation. Lowest risk adjustment.
+,2,**Volume/Density**,Add 1-2 **Reps** per set (within the target range) or add 1 **Set**.,Remove 1 **Set** or reduce **Reps** to the lowest end of the target range.,Low-Moderate,Used when the current weight is manageable but load cannot be increased (lack of equipment).
+,3,**Tempo/TUT/Rest**,"Reduce **Rest Interval** by 30 seconds, or increase **Time Under Tension (TUT)** (e.g., slower eccentric phase).","Increase **Rest Interval** by 30-60 seconds, or reduce TUT by speeding up eccentric/concentric phases.",Moderate,Controls fatigue and metabolic stress; effective for hypertrophy and endurance goals.
+,4,**Exercise Complexity**,"Increase exercise difficulty within the same pattern (e.g., **High Pull to Hang Clean** or *Split Squat* to *Rear Foot Elevated Split Squat*).","Decrease exercise difficulty (e.g., *Barbell Squat* to *Hack Squat Machine*) or remove high-skill components.",High,Directly links to the client's **Skill Level Progression** and **Movement Pattern** logic.
+,5,**Goal/Phase Change**,"Transition to a new **Periodization Phase** (e.g., Accumulation to Intensification) or dramatically change **FOCUS** of the workout week.","Add an unscheduled **Deload** week, or change the primary **GOAL** of the mesocycle temporarily.",Very High,Used when local adjustments (Ranks 1-4) are insufficient or the planned macrocycle dictates.
+,
+,
+,
+,,
+,,
+,,
+,
+,Logic Component,Client Input Linkage,Starting Phase Determination Rule,Phase Transition Trigger (Progression),Regression Trigger Condition,Injury Override Logic (Example)
+,**Initial Phase Assignment Logic**,"Client Lifting Skill Level, GOAL, Days/Week","IF Skill Level = Beginner OR GOAL = Fat Loss, THEN Start with **Phase 1: Accumulation** (High Volume, Low Intensity).",True,False,False
+,**Phase Transition Criteria**,Progression Criteria Monitoring Input,"Rule: IF 80% of exercises meet the **Progression Criteria** (e.g., ""2-for-2"" rule) for 2 consecutive weeks, THEN Advance.",True,False,False
+,**Regression Trigger Logic**,"Injury History/Current Pain, Monitoring Input","Rule: IF client reports **Pain Level \> 3/10** on 3 consecutive days OR Fails to meet **Progression Criteria** on 75% of lifts for 3 consecutive weeks, THEN Initiate Regression.",False,True,False
+,**Injury/Restriction Override Logic**,"Movement Restrictions/Mobility, Injury History/Pain",Rule: Prioritize client safety. Ignore GOAL intensity mapping if it conflicts with restriction.,False,False,"IF **Restriction = Shoulder Impingement**, THEN set all Overhead Presses to **Load/Intensity Rank 1 (Low)**, regardless of GOAL."
+
+
+
+
+,Criteria Component,"Progression Criteria (The ""2 for 2 Rule"")","Regression Criteria (The ""Failure Rule"")",Adjustment Trigger,Adjustment Rank Priority
+,**Name**,"**The ""2 for 2"" Rule**","**The ""5 Reps Under"" Rule**",**Skill Level Advancement**,**Acute Pain**
+,**Definition**,"**IF** the client successfully completes 2 or more repetitions above the designated rep target on their final set, **AND** this performance is replicated in 2 consecutive workouts for the same movement pattern, **THEN** trigger progression.","**IF** the client fails to complete the designated rep target by 5 or more repetitions on the final set, **OR** they fail to maintain form on 2 consecutive sets, **THEN** trigger regression.","**IF** client successfully completes all exercises for 1 full mesocycle at their current skill level, **THEN** trigger skill level progression.",**IF** Pain Level \> 3/10 during lift.
+,**Resulting Action**,"Trigger **Load/Intensity Modification (Rank 1)** or **Volume/Density Modification (Rank 2)** (e.g., increase weight by 2.5kg or add 1 rep/set).","Trigger **Load/Intensity Regression (Rank 1)** or **Exercise Complexity Regression (Rank 4)** (e.g., decrease weight by 5-10% or substitute to a simpler exercise).","Trigger **Exercise Complexity Modification (Rank 4)** (e.g., swap Split Squat for Barbell Back Squat).",Trigger **Injury Override Logic** (Table 5) and stop the specific exercise.
+,**Links To**,"Phase Transition Criteria (Table 5), Progression Method (B35:C43), Training Methodologies/Goals (E22:J29)","Regression Trigger Logic (Table 5), Regression Method (B35:C43), Movement Restrictions Logic (B48:C57)","Client Lifting Skill Level (D88), Progression/Regression Ranks (C45:H50)",Injury Override Logic (Table 5)
+
+,,,,,,4
+,Category/Phase,Component,Rationale/Goal,Logic/Linkage,Typical Examples/Splits,Monitoring/Checklist
+,**Program Structure**,Workout Split Type,Defines the weekly frequency and scheduling of muscle groups.,Linked to **Number of Days Available to Workout** (Client Constraint) and **Workout Split Structure** (Blueprint).,"Full Body (3x/week), Upper/Lower (4x/week), Push/Pull/Legs (6x/week), Body Part Split (5x/week).",Days Available Check TRUE/FALSE
+,**Program Structure**,Primary Focus Regions,Ensures daily priority aligns with mesocycle goals.,Linked to **Regions of the Body** (Blueprint) and **Exercise Goals**.,"Legs & Back, Chest & Shoulders, Quads/Glutes, Pull/Push.",Muscle Group Priority TRUE/FALSE
+,**Workout Organization**,Activation/Mobility,Primes the Central Nervous System (CNS) and optimizes movement patterns.,Must include drills based on **Movement Restrictions/Mobility** (Client Constraint).,"5-10 minutes of Glute activation, Thoracic spine mobility, Dynamic warm-up.",Duration <= 10 mins TRUE/FALSE
+,**Workout Organization**,Specific Warm-up Sets,Gradually introduces the movement pattern and prepares muscles for the working load.,Linked to **Monitoring Input (RPE/Reps/Load)** for set progression.,"2-3 light sets of the first working exercise (e.g., 5 reps @ 40%, 3 reps @ 60%).",RPE Compliance TRUE/FALSE
+,**Workout Content**,Primary Compound Lifts,Drives the greatest adaptation and provides the core stimulus.,Exercises pulled from database filtered by **Exercise Equipment (Available)**.,"Barbell Squat, Deadlift, Bench Press, Overhead Press, Weighted Pull-ups.",Sets/Reps/Rest Applied TRUE/FALSE
+,**Workout Content**,Accessory/Isolation Work,"Targets specific muscle groups, addresses imbalances, or increases overall volume.",Linked to **Exercise Type Mix** and **Injury History/Current Pain** (Contraindications).,"Bicep Curls, Lateral Raises, Hamstring Curls, Core/Anti-Rotation.",Total Volume Compliance TRUE/FALSE
+,**Workout Organization**,Cool Down/Recovery,Lowers the heart rate and initiates the recovery process.,"Used as input for **Recovery Metrics Logic** (e.g., post-session RPE).","5 minutes of static stretching or foam rolling, Diaphragmatic breathing.",Duration >= 5 mins TRUE/FALSE
+,**Split Example**,Legs & Back Focus Day,Combines high-demand posterior chain work to maximize frequency and efficiency.,Linked to **Total Workout Duration Available** (Client Constraint).,"Deadlifts, Barbell Rows, Leg Press, Hamstring Curls, Lat Pulldowns.",All Primary Lifts Included TRUE/FALSE
+,**Split Example**,Chest & Back Focus Day,Balances volume between opposing muscle groups to ensure structural balance.,Linked to **Client Lifting Skill Level** (determines exercise complexity).,"Bench Press, Dumbbell Rows, Incline Press, Cable Rows, Face Pulls.",Opposing Muscle Balance TRUE/FALSE
+
+
+,Split Day,Duration Logic (Client Assessment Link),Phase 1: Warm-up/Activation (3-4 Drills),Block 1: Primary Compound Focus (3-4 Exercises),Block 2: Accessory Volume Focus (3-4 Exercises),Block 3: Isolation/Core/Finisher (3-4 Exercises),Block 4: Extended Isolation/Cool-down (3-4 Exercises)
+,**Push**,< 45 min = Blocks 1 & 3,"Thoracic Mobility, Banded Rotations, Dynamic Chest Stretch.","Primary Chest Compound, Primary Vertical Push, Heavy Tricep Compound.","Secondary Chest Volume, Lateral Delt Isolation, Abdominal Core Exercise.","Secondary Tricep Accessory, Fly Variation (High Reps), Core Stability.","5 min Static Stretching, Light Cardio Cool-down."
+,**Pull**,"45-60 min = Blocks 1, 2, 3","Scapular Activation, Band Pull-aparts, Dynamic Lat Stretch.","Primary Vertical Pull, Primary Horizontal Pull, Heavy Back Compound.","Secondary Vertical Pull Volume, Secondary Horizontal Pull Volume, Bicep Compound Lift.","Rear Delt Isolation, Direct Bicep Volume, Forearm/Grip Work.","5 min Static Stretching, Light Cardio Cool-down."
+,**Upper**,"45-60 min = Blocks 1, 2, 3","Shoulder Pass-throughs, Dynamic Arm Circles, Wrist Flexion/Extension.","Primary Upper Body Push (e.g., Bench), Primary Upper Body Pull (e.g., Row), Secondary Push.","Secondary Pull Volume, Direct Shoulder Isolation (Lateral), Bicep Accessory.","Tricep Accessory, Core Anti-Rotation, Neck/Trap Work.","5 min Static Stretching, Light Cardio Cool-down."
+,**Lower**,"45-60 min = Blocks 1, 2, 3","Ankle Mobility Drills, Glute Activation (Banded), Psoas Stretch.","Primary Squat Variation, Primary Hinge/Deadlift Variation, Secondary Quad Lift.","Secondary Hamstring Lift, Glute/Abduction Isolation, Calf Volume.","Core Flexion/Extension, Carry Variation (Finisher), Light Unilateral Work.","5 min Static Stretching, Light Cardio Cool-down."
+,**Full Body**,< 45 min = Blocks 1 & 3,"Full Dynamic Warm-up (High Knees, Bodyweight Squats), Cat-Cow.","Squat or Hinge Compound, Upper Body Push Compound, Upper Body Pull Compound.",- (Skipped for short duration),"Core Stability Exercise, Metabolic Finisher (e.g., Swings), Light Stretching.","5 min Static Stretching, Light Cardio Cool-down."
+,**Legs & Back**,"> 60 min = Blocks 1, 2, 3, 4","Hip Flexor Stretch, Glute Bridge Activation, Dynamic Hamstring Stretch.","Primary Hinge (Deadlift), Primary Back Thickness (Row), Primary Squat Variation.","Back Width Accessory (Pulldown), Secondary Quad Volume, Secondary Hamstring Isolation.","Secondary Row Variation, Glute Isolation, Calves (Superset).","Heavy Carry Variation, Core Stabilization, Static Stretching (10 min)."
+,**Chest & Shoulders & Triceps**,"45-60 min = Blocks 1, 2, 3","Banded Push-ups, Thoracic Mobility, Rotator Cuff Warm-up.","Primary Chest Press, Primary Vertical Push, Heavy Tricep Compound.","Secondary Chest Press (Incline), Lateral Delt Isolation, Rear Delt Isolation.","Secondary Tricep Accessory, Fly Variation (High Reps), Core Exercise.","5 min Static Stretching, Light Cardio Cool-down."
+,**Biceps & Back**,"45-60 min = Blocks 1, 2, 3","Scapular Activation, Elbow & Wrist Mobility, Dynamic Row Movement.","Primary Back Thickness (Heavy Row), Primary Back Width (Heavy Pulldown), Heavy Bicep Curl.","Secondary Row/Pulldown, Secondary Bicep Curl Variation (e.g., Hammer), Rear Delt Work.","Forearm Isolation, Core Anti-Rotation, Light Back Extension/Hyper.","5 min Static Stretching, Light Cardio Cool-down."
+,**Chest & Arms**,"45-60 min = Blocks 1, 2, 3","Banded Push-ups, Shoulder Mobility, Elbow Warm-up.","Primary Chest Press, Secondary Chest Press, Bicep Compound Lift.","Primary Tricep Isolation, Secondary Bicep Isolation, Fly/Press Accessory.","Secondary Tricep Isolation, Core Exercise, High-Rep Chest Finisher.","5 min Static Stretching, Light Cardio Cool-down."
+,**Shoulders & Back**,"45-60 min = Blocks 1, 2, 3","Arm Circles, Band Pull-aparts, Dynamic Scapular Retraction.","Primary Vertical Pull, Primary Vertical Press, Heavy Back Row.","Lateral Delt Isolation, Rear Delt Isolation, Secondary Back Volume.","Front Delt Isolation (if needed), Core Stabilization, Trap/Neck Work.","5 min Static Stretching, Light Cardio Cool-down."
+,**Core**,"Any Duration = Blocks 1, 2, 3","Light Cardio (5 min), Bodyweight Hips/Spine Mobility.","Anti-Extension (e.g., Cable Crunch), Anti-Rotation (e.g., Pallof Press), Anti-Lateral Flexion (e.g., Side Bend).","Dynamic Core (e.g., Russian Twist), Hip Flexion/Leg Raise, Low Back/Posterior Chain Core.","Core Isolation Finisher (High Reps), Pelvic Tilt Drills, Deep Breathing Cool-down.","5 min Static Stretching, Light Cardio Cool-down."
+,**Cardio**,"Any Duration = Blocks 1, 2, 3","Dynamic Warm-up focused on movement (e.g., Jump Rope, Light Jog).",Primary Aerobic Component (Duration/Intensity based on goal).,Secondary Aerobic Component (Different Modality/Lower Intensity).,"Metabolic Finisher (e.g., Sprints/Burpees), Full Body Static Stretch.","5 min Static Stretching, Light Cardio Cool-down."
+,**Kettlebell Day**,"45-60 min = Blocks 1, 2, 3","Joint Rotations, Light KB Swings, Goblet Squat Warm-up.","KB Ballistic Lift (e.g., Swing), KB Grinding Lift (e.g., Clean & Press), KB Squat Variation.","KB Row Variation, KB Turkish Get-up (Volume), KB Windmill/Carry.","KB High-Rep Finisher (e.g., Snatch), Core Exercise, Static Cool-down.","5 min Static Stretching, Light Cardio Cool-down."
