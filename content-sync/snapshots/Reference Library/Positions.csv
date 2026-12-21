@@ -1,0 +1,25 @@
+Level,Position,Includes,What changes: demand on the body and posture,EXOS RFM tag
+1,Supine,"Hook-lying, 90/90, bridge positions","Floor supports the whole trunk; lowest postural demand; spine unloaded. Best place to learn breathing, deep-core activation and isolated motor control.",P1
+1,Prone,"Prone on elbows, prone over a ball or incline bench",Floor support; trunk extensors and posterior chain work against gravity. Extension bias: caution with spondylolysis or extension-sensitive LBP (use side-lying instead).,P1
+1,Side-lying,"Clamshell, sleeper, side-lying leg lifts (trunk resting on the floor; once the hips lift it's Side plank)",Narrow base; lateral trunk and hip abductors stabilize; frontal-plane control.,P1
+2,Long-sitting,"Sitting on the floor, legs straight",Trunk upright without the legs helping; hamstring length and pelvic control needed to hold the posture; arms free to work.,(between P1 and P2)
+2,Seated,"Bench, box, chair or machine; feet supported",Upright trunk with the pelvis supported; removes the lower body from the task; isolates the upper body or one joint.,(between P1 and P2)
+3,Quadruped,Hands and knees; bench-supported 3-point (one knee and hand on a bench),First weight-bearing through hands and knees; 4-point base; scapular and lumbopelvic stability under gravity.,P2
+3–4,Side plank,"Side plank and Copenhagen: hips lifted, trunk suspended",Trunk suspended between forearm and legs; frontal-plane anti-lateral-flexion. Graded by supports and lever: short lever with 3 points = 3; long lever or bottom leg off the ground (2 points) = 4.,P2
+4,Bear,Quadruped with the knees hovering,Same 4-point base on hands and feet; higher trunk and shoulder demand; anterior core and hip flexors hold the hover.,P2
+4,Plank,"Forearm plank, push-up position, plank on knees",Hands or forearms plus feet; long-lever anti-extension; full upper-extremity weight-bearing.,P2 (advanced)
+5,Tall-kneeling,"Both knees down, hips extended",Upright on a narrow base with no ankle or knee strategy; glutes must hold hip extension; exposes lumbar-extension or hip-flexion compensation.,P3
+6,Half-kneeling,"One knee down, front foot flat","Narrower, staggered base; rear hip in extension; frontal- and transverse-plane demand rises. Key position for anti-rotation and hip-flexor length.",P3
+7,Standing,Bilateral stance (first step of level 7),"Fully upright; every joint contributes; ankle, knee and hip strategies available.",P4
+7,Split stance,"Staggered, B-stance, lunge, tandem (after standing, before single-leg)",Narrower base in the sagittal plane; asymmetric loading; bridge to single-leg.,P4
+7,Single-leg,Single-leg stance (last step of level 7),"Smallest base; highest balance, hip-abductor and trunk demand.",P4
+—,Hanging,"Pull-up bar, dip bars",Off the ladder: suspended or supported through the arms.,—
+—,Upright / locomotor,"Sprints, plyometrics, field drills, gait, conditioning","Off the ladder ('N/A (locomotor)' or 'N/A (conditioning)'): progress by speed, volume and complexity.",—
+—,Clinician-applied,Manual techniques,Off the ladder ('Per technique').,—
+,,,,
+HOW TO USE,,,,
+Ladder,"Follows motor development: lying → sitting → hands and knees → bear / plank → tall-kneeling → half-kneeling → standing → split stance → single-leg. Each step narrows the base of support, raises the centre of mass and adds joints the body has to stabilize, so the same exercise gets harder as it climbs."
+Grade by supports,"Grade each variation by its actual supports, not by the name of the starting position. Trunk resting on a surface = 1–2; trunk suspended between supports = 3 and up (level 3 = first level where the trunk is unsupported and the limbs bear weight closed-chain). Fewer contact points or a longer lever (more torque for the working muscles and the stabilizers) moves the variation up. Load, speed and complexity still grade difficulty within a level."
+Progress / regress,"Move one position at a time and change one variable at a time (ACL-Reference §10.1; TEF VI Table 23.1 posture variable). Progress when the current position is done with the target pattern, normal breathing and no symptoms for 2 sessions in a row; regress one position if the pattern breaks down (EXOS RFM §1.1) [CONFIRM]."
+Columns,"Rehab Database AS–AU and Exercise Database AG–AI: default position, its level, and the position variations from easiest to hardest. 'Fixed' = the position defines the exercise (progress base of support, load, lever or range instead)."
+Source,AT's developmental position progression (2026-11-21); EXOS Restoring Fundamental Movement P1–P4; Kisner TEF VI Table 23.1.

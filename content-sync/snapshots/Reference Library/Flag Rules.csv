@@ -1,0 +1,31 @@
+Flag,Colour,Rule (checked in this order; first match wins),Source
+PHASE · referral rule,RED,"The case's condition has a 'Referral rule' row in Healing Windows (e.g. femoral-neck BSI, unstable syndesmosis, AC IV–VI) → referral before or alongside any protocol",THR §9
+PHASE · time floor,RED,Actual phase is at or past a phase that has a Floor the patient hasn't reached yet (e.g. ACL tier A clearance before day 274) → hold the phase,ACL-Reference §12.1; THR-08; Amsterdam 2022
+PHASE · referral checkpoint,RED,"Days post ≥ a 'Referral checkpoint' day and the patient isn't yet at P5 (e.g. AC III at 90 d, patellar tendinopathy at 180 d, concussion at 28 d) → consider referral","THR-09, THR-14; Patricios 2023"
+PHASE · non-progressing,RED,"Actual phase is ≥2 phases behind the expected phase window → reassess, consider referral (non-progressing outcome)",Project red-flag rule; Protocol Template §4
+PHASE · behind,YELLOW,"Actual phase is 1 phase behind expected → caution, review the gates still open",[EXTENSION]
+PHASE · ahead,YELLOW,Actual phase is ahead of the expected window → confirm every gate and floor were met (criteria drive progression; time is a floor),ACL-Reference §1 governing rule
+PHASE · soft floor,YELLOW,Actual phase reached before a soft floor (hamstring RTS before day 28) → clinician confirms every RTS criterion,THR-01
+PHASE · past RTS window,YELLOW,"No phase windows for this condition, days post > expected RTS end (or typical) and not yet at P5 → reassess","THR §1 (windows are expectations, not triggers)"
+PHASE · clinical checkpoint,YELLOW,"Today falls inside a 'Clinical checkpoint' window (e.g. ACL extension wk 3–6, tendinopathy 12-wk review) → run that check",Module rows in Healing Windows
+PHASE · on track,GREEN,"Actual phase = expected phase, or within the expected RTS window, with no floor / checkpoint issue",—
+,,,
+EXERCISE · restricted load,RED,Exercise's load tags match one of the case's precautions (Cases column P) → modify or swap,Exercise-Library-Schema v1 (load tags)
+EXERCISE · outside phase,RED,Exercise isn't tagged for the current phase or either neighbouring phase → modify / regress,Phase checkboxes (P0–PM)
+EXERCISE · adjacent phase,YELLOW,Tagged for the phase before or after the current one → caution,[EXTENSION]
+EXERCISE · untagged,YELLOW,Exercise has no phase tags yet (e.g. newly migrated rows) → review and tag,Review flag
+EXERCISE · matches phase,GREEN,Tagged for the current phase and no restricted load,—
+,,,
+PAIN · high-risk zone,RED,Pain during or after ≥ 5/10 → reduce load / modify. Project threshold: pain must stay below 5/10 (set Nov 30 2026; Silbernagel's original high-risk zone starts above 5),Silbernagel 2007; user decision Nov 30 2026
+PAIN · protection phase,RED,Exercise pain rule is 'Pain-free (protection)' and pain during >2/10 → regress,Exercise-Library-Schema v1 pain rules
+PAIN · not settled,RED,Next-morning pain above the pre-session baseline → reduce load (pain must settle by next morning),Silbernagel 2007
+PAIN · week-to-week rise,RED,Average next-morning pain this week > last week (Case Timeline / Caseload) → reduce load,Silbernagel 2007
+PAIN · acceptable zone,YELLOW,>2 and < 5/10 during or after; settled (or awaiting) next morning → continue with caution,"Silbernagel 2007 (acceptable zone), capped below 5/10 by user decision Nov 30 2026"
+PAIN · analgesic / no baseline,YELLOW,Analgesic taken before the session (THR-13) or next-AM pain logged without a baseline → interpret with caution,THR-13
+PAIN · safe zone,GREEN,"0–2/10 during and after, settled next morning",Silbernagel 2007 (safe zone 0–2)
+,,,
+,,,
+GPS · above band,YELLOW,"A GPS session metric (total distance, running distance, HSR, sprint distance, metabolic load, accels, decels) is above the field-stage band, or max speed is over the stage cap or the stage's % of pre-injury max speed → reduce the next session",Return Progressions → GPS Targets; Rehab Outline GPS Log
+GPS · below band,INFO,A metric is below the field-stage band → no flag; check readiness to progress the stage,Return Progressions → GPS Targets
+GPS · within band,GREEN,Every logged metric is inside the field-stage band,—
+RTR · checklist open,YELLOW,Entry to the gate set's running phase (Lists: gate set → running phase) is held until every Required RTR-Soccer item is logged as met,Mitchell 2025 (RTR-Soccer gates in Phase Gates); Rehab Outline Setup

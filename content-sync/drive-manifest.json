@@ -1,8 +1,9 @@
 {
- "snapshot_taken": "2026-12-16T05:10:00Z",
+ "snapshot_taken": "2026-12-21T00:48:00Z",
  "drive_folder_id": "1vnSH5IgBkz0zT-XQwnY15nrtiSEcLmiw",
  "path_separator": " > ",
- "file_count": 262,
+ "file_count": 268,
+ "note": "Weekly check of Dec 20, 2026 (Eastern time). Superseded Project Docs files are kind 'superseded': tracked, never a source.",
  "files": [
   {
    "path": "ACL",
@@ -40,8 +41,8 @@
    "path": "Modalities Reference Library",
    "id": "1dp_qlOfNdLNGSwHv2MaWkkA8q-4ItzBd6exG0ENGlVs",
    "mimeType": "application/vnd.google-apps.spreadsheet",
-   "modifiedTime": "2026-12-15T22:48:54.696Z",
-   "fileSize": "51632",
+   "modifiedTime": "2026-12-20T22:48:21.032Z",
+   "fileSize": "149224",
    "kind": "core"
   },
   {
@@ -56,8 +57,8 @@
    "path": "Program Generator",
    "id": "1J-9DSGD7mASfUpACbwhVa6keKHzoI7ZdPaO6KQCwY5U",
    "mimeType": "application/vnd.google-apps.spreadsheet",
-   "modifiedTime": "2026-12-15T15:33:34.832Z",
-   "fileSize": "567491",
+   "modifiedTime": "2026-12-17T18:23:08.650Z",
+   "fileSize": "578400",
    "kind": "core"
   },
   {
@@ -90,14 +91,6 @@
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:46:24.814Z",
    "fileSize": "4021",
-   "kind": "core"
-  },
-  {
-   "path": "Project Docs > Boyle-AFT-Source-Notes-v1.md",
-   "id": "1TyI_P1Iv8GQ0xxXc4e5kPg55T7nToijY",
-   "mimeType": "text/markdown",
-   "modifiedTime": "2026-12-16T04:46:26.060Z",
-   "fileSize": "73488",
    "kind": "core"
   },
   {
@@ -205,12 +198,12 @@
    "kind": "core"
   },
   {
-   "path": "Project Docs > Examination-Foundations-v1.md",
+   "path": "Superseded Project Docs > Examination-Foundations-v1.md",
    "id": "1954tOvsi340r4Kuix9vdTdrpHq1QuWFZ",
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:47:25.148Z",
    "fileSize": "87411",
-   "kind": "core"
+   "kind": "superseded"
   },
   {
    "path": "Project Docs > Examination-Foundations-v2.md",
@@ -485,12 +478,12 @@
    "kind": "core"
   },
   {
-   "path": "Project Docs > Manual-Therapy-Foundations-v1.md",
+   "path": "Superseded Project Docs > Manual-Therapy-Foundations-v1.md",
    "id": "1p69xKTgCsc-mNuyvADS7_zUJ3M2IteOM",
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:48:57.541Z",
    "fileSize": "52921",
-   "kind": "core"
+   "kind": "superseded"
   },
   {
    "path": "Project Docs > Manual-Therapy-Foundations-v2.md",
@@ -498,14 +491,6 @@
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:48:58.630Z",
    "fileSize": "48347",
-   "kind": "core"
-  },
-  {
-   "path": "Project Docs > Motor-Control-Knowledge-Base-v1.md",
-   "id": "1PKt6GfjB-f6_rb-EpImcbNkPls-50xiN",
-   "mimeType": "text/markdown",
-   "modifiedTime": "2026-12-16T03:32:16.755Z",
-   "fileSize": "394961",
    "kind": "core"
   },
   {
@@ -645,44 +630,44 @@
    "kind": "core"
   },
   {
-   "path": "Project Docs > Therapeutic-Exercise-Foundations-II-v1.md",
+   "path": "Superseded Project Docs > Therapeutic-Exercise-Foundations-II-v1.md",
    "id": "1Xuo7NE0pL_S3i1ZdzWuqICCAkvERdPHj",
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:49:48.320Z",
    "fileSize": "51022",
-   "kind": "core"
+   "kind": "superseded"
   },
   {
-   "path": "Project Docs > Therapeutic-Exercise-Foundations-III-v1.md",
+   "path": "Superseded Project Docs > Therapeutic-Exercise-Foundations-III-v1.md",
    "id": "1Y71d3B8b2xNZzmllBy9rlmJ2bUSb-dAi",
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:49:49.359Z",
    "fileSize": "54164",
-   "kind": "core"
+   "kind": "superseded"
   },
   {
-   "path": "Project Docs > Therapeutic-Exercise-Foundations-IV-v1.md",
+   "path": "Superseded Project Docs > Therapeutic-Exercise-Foundations-IV-v1.md",
    "id": "1fW5l4kPlLcbsuFJymXGKFQxhW7dNzWLJ",
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:50:15.716Z",
    "fileSize": "60066",
-   "kind": "core"
+   "kind": "superseded"
   },
   {
-   "path": "Project Docs > Therapeutic-Exercise-Foundations-V-v1.md",
+   "path": "Superseded Project Docs > Therapeutic-Exercise-Foundations-V-v1.md",
    "id": "1xmsMq8DjaNooedeBV_fyLdGk4o8iTvOp",
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:50:16.956Z",
    "fileSize": "68696",
-   "kind": "core"
+   "kind": "superseded"
   },
   {
-   "path": "Project Docs > Therapeutic-Exercise-Foundations-v1.md",
+   "path": "Superseded Project Docs > Therapeutic-Exercise-Foundations-v1.md",
    "id": "1p79lLQXIh1LZVuqSrp4scCrMLzizn5oq",
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:50:19.206Z",
    "fileSize": "65369",
-   "kind": "core"
+   "kind": "superseded"
   },
   {
    "path": "Project Docs > Therapeutic-Exercise-Foundations-v2.md",
@@ -693,12 +678,12 @@
    "kind": "core"
   },
   {
-   "path": "Project Docs > Therapeutic-Exercise-Foundations-VI-v1.md",
+   "path": "Superseded Project Docs > Therapeutic-Exercise-Foundations-VI-v1.md",
    "id": "1wCRoPMqTmDkkeVmY2vBQuuwMNly61ovu",
    "mimeType": "text/markdown",
    "modifiedTime": "2026-12-16T04:50:17.982Z",
    "fileSize": "64774",
-   "kind": "core"
+   "kind": "superseded"
   },
   {
    "path": "Project Docs > Tissue-Healing-Reference-v1.md",
@@ -864,8 +849,8 @@
    "path": "Reference Library",
    "id": "1IdLsV2_6P_QdDKbp-Rx2BKbIZh9vs6502Q84fiDxtMU",
    "mimeType": "application/vnd.google-apps.spreadsheet",
-   "modifiedTime": "2026-12-15T20:25:33.106Z",
-   "fileSize": "585177",
+   "modifiedTime": "2026-12-20T20:25:56.348Z",
+   "fileSize": "637124",
    "kind": "core"
   },
   {
@@ -1317,7 +1302,7 @@
    "kind": "reference"
   },
   {
-   "path": "NASM CPT > CPT7_CH11_fig11-1.jpg 2,336\u00d72,342 pixels.jpeg",
+   "path": "NASM CPT > CPT7_CH11_fig11-1.jpg 2,336×2,342 pixels.jpeg",
    "id": "1gu-j3Dg7KhL99lqYx_fO-Nuegsg6J1Go",
    "mimeType": "image/jpeg",
    "modifiedTime": "2026-06-12T16:40:22.808Z",
@@ -2099,7 +2084,70 @@
    "modifiedTime": "2026-12-16T04:20:42.171Z",
    "fileSize": "3701",
    "kind": "reference"
+  },
+  {
+   "path": "Superseded Project Docs",
+   "id": "1y29qNZgQVpZKhJz9Xh5Zj6bYuHYMIsYl",
+   "mimeType": "application/vnd.google-apps.folder",
+   "modifiedTime": "2026-12-17T15:40:11.400Z",
+   "fileSize": null,
+   "kind": "folder"
+  },
+  {
+   "path": "Project Docs > Boyle-AFT-Source-Notes-v1.md",
+   "id": "1omW-u3LJ3w0X94XxV0ke-iUCvsScOBJG",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-18T12:02:06.328Z",
+   "fileSize": "130747",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Motor-Control-Knowledge-Base-v1.md",
+   "id": "1zZ3FX0iEZlhAhRCPOq6LJKjWYySS20uG",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-20T11:40:46.658Z",
+   "fileSize": "547226",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Progress-Regress-Engine-v1.md",
+   "id": "1jqh3X26FciNilSS9IiKKheiOE0fuN3pj",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-17T18:23:20.508Z",
+   "fileSize": "27989",
+   "kind": "core"
+  },
+  {
+   "path": "Project Docs > Psych-Readiness-Gate-Reference-v1.md",
+   "id": "1f-edP5bgtvTJRE96tWSXi2N_utj-brPU",
+   "mimeType": "text/markdown",
+   "modifiedTime": "2026-12-18T02:40:39.751Z",
+   "fileSize": "20252",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > KOOS PROM.pdf",
+   "id": "1sGaEmgZcVYu4sjhi2nZxdmp4bghvlIXI",
+   "mimeType": "application/pdf",
+   "modifiedTime": "2026-12-15T18:13:26Z",
+   "fileSize": "249714",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > PROM Permission Request Emails (drafts)",
+   "id": "1Hj6aiHxM4jEXu8qzuuI3Tin9IfdAiCFqI500orzH8og",
+   "mimeType": "application/vnd.google-apps.document",
+   "modifiedTime": "2026-12-18T02:58:56.454Z",
+   "fileSize": "7321",
+   "kind": "core"
+  },
+  {
+   "path": "PROMs > PROM Permission Tracker",
+   "id": "1nqVVl28QN3_9D-Y-eYvmKiZrJl0pxW329e3LoOqE05o",
+   "mimeType": "application/vnd.google-apps.spreadsheet",
+   "modifiedTime": "2026-12-18T02:58:14.474Z",
+   "fileSize": "2892",
+   "kind": "core"
   }
- ],
- "note": "PROMs folder added 2026-12-17 when the founder uploaded it. Other files still reflect the 2026-12-16 snapshot, so Sunday's check reports everything else changed since then. Templates and Client Programs added 2026-12-17 (founder confirmed it holds only templates and their own programs)."
+ ]
 }
