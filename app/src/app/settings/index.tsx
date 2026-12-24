@@ -39,11 +39,16 @@ export default function Settings() {
         </>
       ) : null}
 
+      {currentOrg?.roles.some((r) => r === 'guardian' || r === 'athlete') ? (
+        <Card onPress={() => router.push('/my')}>
+          <Body>{t('my.fromSettings')}</Body>
+        </Card>
+      ) : null}
       {orgs.length > 1 ? (
         <Button kind="secondary" label={t('settings.switchOrg')} onPress={() => router.push('/workspace/choose')} />
       ) : null}
       <Button kind="secondary" label={t('common.back')} onPress={() => router.back()} />
-      <Button kind="danger" label={t('common.signOut')} onPress={signOut} />
+      <Button kind="danger" label={t('common.signOut')} onPress={() => signOut()} />
     </Screen>
   );
 }

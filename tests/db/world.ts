@@ -61,6 +61,28 @@ export async function buildWorld(): Promise<World> {
     );
   }
 
+  // One athlete per organization, with a guardian, a waiting invitation and a
+  // signed consent.
+  for (const org of [orgA, orgB]) {
+    const guardian = await makeUser('world-guardian');
+    await addMember(org, guardian.id, 'guardian');
+    const { rows } = await p.query<{ id: string }>(
+      `insert into public.athletes (org_id, legal_first_name, legal_last_name, date_of_birth)
+       values ($1, 'Avery', 'Fake', current_date - interval '15 years') returning id`, [org]);
+    const athlete = rows[0].id;
+    await p.query(
+      `insert into public.guardianships (org_id, athlete_id, user_id, relationship) values ($1, $2, $3, 'parent')`,
+      [org, athlete, guardian.id]);
+    await p.query(
+      `insert into public.athlete_invitations (org_id, athlete_id, audience, contact_email)
+       values ($1, $2, 'athlete', 'avery@example.test')`, [org, athlete]);
+    await p.query(
+      `insert into public.consent_records
+         (org_id, athlete_id, kind, decision, document_id, signer_user_id, signer_capacity, relationship, signature, org_name, athlete_name)
+       select $1, $2, 'app_use', 'granted', d.id, $3, 'guardian', 'parent', 'Pat Fake', 'x', 'Avery Fake'
+       from public.consent_documents d where d.audience = 'guardian' and d.version = 1`, [org, athlete, guardian.id]);
+  }
+
   return {
     orgA, orgB, adminA, clinicianA, adminB, clinicianB, both,
     clinicianAMembershipId, clinicianBMembershipId,

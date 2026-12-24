@@ -58,7 +58,7 @@ export default function CreateWorkspace() {
       <ErrorText>{error}</ErrorText>
       <Button label={t('workspace.create')} onPress={create} busy={busy} disabled={!name.trim() || !stateCode} />
       <Body muted>{t('workspace.haveInvite')}</Body>
-      <Button kind="quiet" label={t('common.signOut')} onPress={signOut} />
+      <Button kind="quiet" label={t('common.signOut')} onPress={() => signOut()} />
     </Screen>
   );
 }

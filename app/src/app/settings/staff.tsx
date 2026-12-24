@@ -41,7 +41,8 @@ export default function Staff() {
 
   const load = useCallback(async () => {
     const [m, i, o] = await Promise.all([
-      supabase.from('memberships').select('id, user_id, role').eq('status', 'active').order('created_at'),
+      supabase.from('memberships').select('id, user_id, role').eq('status', 'active')
+        .not('role', 'in', '(athlete,guardian)').order('created_at'),
       supabase.from('staff_invitations').select('id, email, role')
         .is('accepted_at', null).is('revoked_at', null).gt('expires_at', new Date().toISOString()),
       supabase.from('organizations').select('clinician_seats').eq('id', claims.org_id ?? '').maybeSingle(),

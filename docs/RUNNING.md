@@ -79,6 +79,38 @@ The password for every fake account is `Practice-Only-2026`.
    Emails from the local database (like the confirmation link) appear at
    <http://localhost:54324>, not in a real inbox.
 
+## What to try: athletes, guardians and consent
+
+If you ran the app before this update, run `npm run db:reset` and then
+`npm run seed:dev` first, so your local database gets the new tables.
+
+Use a **private/incognito window** for each athlete or guardian, so you stay
+signed in as the clinician in your main window. Make up names and emails that
+end in `@example.test`. Confirmation emails appear at <http://localhost:54324>.
+
+1. **Add a teen.** As `at@lakeside.example`, open **Athletes → Add athlete**.
+   Enter a made-up name, a date of birth that makes them 15, and an email.
+   Press **Copy link**.
+2. **Join as the teen.** Paste the link into a private window and create an
+   account with that same email. Enter the name and date of birth, name a
+   parent, and sign the agreement. The account says it's waiting for the parent.
+3. **Send the parent's link.** Back as the clinician, the athlete shows
+   **Send guardian link**. Open them, press **Create link**, and copy it.
+4. **Join as the parent** in another private window. Enter the same details,
+   read the consent, check the boxes and sign. Reload the teen's window: it
+   now says "You're all set".
+5. **Turn a choice off.** As the parent, open **Consent choices** and turn off
+   "Sharing status with coaches". The clinician's page now shows "No".
+6. **Try an adult** (no guardian step) and **a child under 13** (the link goes
+   straight to the parent, and the child has no login).
+7. **Try turning 18.** Open the database viewer at http://127.0.0.1:54323,
+   choose **Table Editor**, then **athletes**, and change the teen's
+   `date_of_birth` so they are 18 or older. The parent can no longer see the
+   account. The teen is asked to take over and decides whether the parent gets
+   access. If the teen checks that box, the parent can see the account again.
+8. **Try to break it.** Enter a wrong date of birth five times: the link locks,
+   and the clinician sees **Check details**.
+
 ## Running the automated checks
 
 These prove the organization wall holds: a person in one organization tries to

@@ -1,4 +1,5 @@
 import { Image } from 'expo-image';
+import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
@@ -15,7 +16,10 @@ interface Enrollment {
 }
 
 export default function TwoStepSetup() {
-  const { refresh, signOut } = useAuth();
+  const { refresh, signOut, gate } = useAuth();
+  const router = useRouter();
+  // Staff must do this; athletes and guardians may skip it.
+  const optional = gate.orgId !== null && !gate.staffAnywhere;
   const [enrollment, setEnrollment] = useState<Enrollment | null>(null);
   const [code, setCode] = useState('');
   const [busy, setBusy] = useState(false);
@@ -44,13 +48,17 @@ export default function TwoStepSetup() {
     const { error } = await supabase.auth.mfa.challengeAndVerify({ factorId: enrollment.factorId, code: code.trim() });
     setBusy(false);
     if (error) setError(t('twoStep.wrongCode'));
-    else await refresh();
+    else {
+      await refresh();
+      if (optional) router.replace('/my');
+    }
   }
 
   return (
     <Screen>
       <Title>{t('twoStep.setupTitle')}</Title>
-      <Body>{t('twoStep.setupWhy')}</Body>
+      <Body>{t(optional ? 'twoStep.setupWhyOptional' : 'twoStep.setupWhy')}</Body>
+      {gate.orgCount === 0 ? <Body muted>{t('twoStep.invited')}</Body> : null}
       <Body>{t('twoStep.setupStep1')}</Body>
       <Body>{t('twoStep.setupStep2')}</Body>
       {enrollment ? (
@@ -65,7 +73,8 @@ export default function TwoStepSetup() {
         autoComplete="one-time-code" textContentType="oneTimeCode" maxLength={6} onSubmitEditing={verify} />
       <ErrorText>{error}</ErrorText>
       <Button label={t('twoStep.verify')} onPress={verify} busy={busy} disabled={code.trim().length !== 6} />
-      <Button kind="quiet" label={t('common.signOut')} onPress={signOut} />
+      {optional ? <Button kind="secondary" label={t('twoStep.notNow')} onPress={() => router.replace('/my')} /> : null}
+      <Button kind="quiet" label={t('common.signOut')} onPress={() => signOut()} />
     </Screen>
   );
 }

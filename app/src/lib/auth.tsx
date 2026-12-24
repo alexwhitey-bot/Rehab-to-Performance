@@ -6,6 +6,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 
 import { readClaims, type SessionClaims } from './claims';
 import type { GateState } from './routing';
+import { readPendingJoin, savePendingJoin } from './pending-join';
 import { supabase } from './supabase';
 
 export interface OrgSummary {
@@ -25,11 +26,17 @@ interface AuthValue {
   orgs: OrgSummary[];
   currentOrg: OrgSummary | null;
   isAdmin: boolean;
+  seesAthletes: boolean; // clinician or team physician, with an athlete list
+  isClinician: boolean;
   refresh: () => Promise<void>;
   switchOrganization: (orgId: string) => Promise<void>;
   markOnboardingStarted: () => void;
-  signOut: () => Promise<void>;
+  setPendingJoin: (token: string | null) => Promise<void>;
+  signOut: (opts?: { keepInvitation?: boolean }) => Promise<void>;
 }
+
+const STAFF_ROLES = ['org_admin', 'clinician', 'team_physician'];
+const isStaff = (roles: readonly string[] | undefined) => (roles ?? []).some((r) => STAFF_ROLES.includes(r));
 
 const AuthContext = createContext<AuthValue | null>(null);
 
@@ -39,7 +46,10 @@ const signedOutGate: GateState = {
   aal: 'aal1',
   orgId: null,
   orgCount: 0,
+  staffAnywhere: false,
+  staffHere: false,
   onboardingStarted: false,
+  pendingJoin: null,
 };
 
 export function AuthProvider({ children }: { children: ReactNode }) {
@@ -50,8 +60,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const load = useCallback(async (s: Session | null) => {
     setSession(s);
+    const pendingJoin = await readPendingJoin();
     if (!s) {
-      setGate(signedOutGate);
+      setGate({ ...signedOutGate, pendingJoin });
       setOrgs([]);
       setLoading(false);
       return;
@@ -64,18 +75,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const hasVerifiedFactor = (factors.data?.totp ?? []).some((f) => f.status === 'verified');
     const level = aal.data?.currentLevel === 'aal2' ? 'aal2' : 'aal1';
 
-    let orgList: OrgSummary[] = [];
+    // Names and roles only; the database shows nothing from inside an
+    // organization to staff until they pass two-step sign-in.
+    const { data } = await supabase.rpc('my_organizations');
+    const orgList = (data ?? []) as OrgSummary[];
+    const staffHere = isStaff(orgList.find((o) => o.org_id === claims.org_id)?.roles);
     let onboardingStarted = false;
-    if (level === 'aal2') {
-      const { data } = await supabase.rpc('my_organizations');
-      orgList = (data ?? []) as OrgSummary[];
-      if (claims.org_id) {
-        const { count } = await supabase
-          .from('setting_profiles')
-          .select('user_id', { count: 'exact', head: true })
-          .eq('user_id', s.user.id);
-        onboardingStarted = (count ?? 0) > 0;
-      }
+    if (level === 'aal2' && staffHere) {
+      const { count } = await supabase
+        .from('setting_profiles')
+        .select('user_id', { count: 'exact', head: true })
+        .eq('user_id', s.user.id);
+      onboardingStarted = (count ?? 0) > 0;
     }
 
     setOrgs(orgList);
@@ -85,7 +96,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       aal: level,
       orgId: claims.org_id ?? null,
       orgCount: orgList.length,
+      staffAnywhere: orgList.some((o) => isStaff(o.roles)),
+      staffHere,
       onboardingStarted,
+      pendingJoin,
     });
     setLoading(false);
   }, []);
@@ -118,13 +132,20 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const markOnboardingStarted = useCallback(() => setGate((g) => ({ ...g, onboardingStarted: true })), []);
 
-  const signOut = useCallback(async () => {
+  const setPendingJoin = useCallback(async (token: string | null) => {
+    await savePendingJoin(token);
+    setGate((g) => (g.pendingJoin === token ? g : { ...g, pendingJoin: token }));
+  }, []);
+
+  const signOut = useCallback(async (opts: { keepInvitation?: boolean } = {}) => {
+    if (!opts.keepInvitation) await savePendingJoin(null);
     await supabase.auth.signOut({ scope: 'local' });
   }, []);
 
   const value = useMemo<AuthValue>(() => {
     const claims = readClaims(session?.access_token);
     const currentOrg = orgs.find((o) => o.org_id === claims.org_id) ?? null;
+    const roles = currentOrg?.roles ?? [];
     return {
       loading,
       session,
@@ -132,13 +153,16 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       gate,
       orgs,
       currentOrg,
-      isAdmin: currentOrg?.roles.includes('org_admin') ?? false,
+      isAdmin: roles.includes('org_admin'),
+      isClinician: roles.includes('clinician') && currentOrg?.kind !== 'solo',
+      seesAthletes: (roles.includes('clinician') || roles.includes('team_physician')) && currentOrg?.kind !== 'solo',
       refresh,
       switchOrganization,
       markOnboardingStarted,
+      setPendingJoin,
       signOut,
     };
-  }, [loading, session, gate, orgs, refresh, switchOrganization, markOnboardingStarted, signOut]);
+  }, [loading, session, gate, orgs, refresh, switchOrganization, markOnboardingStarted, setPendingJoin, signOut]);
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

@@ -53,7 +53,7 @@ Store this as the clinician's **Equipment & Setting Profile**. It drives test se
 - Before giving consent, the guardian confirms the athlete's full legal name and date of birth and their own home address, and these must match what the athlete and the organization entered. The app never asks for a Social Security number or ID document. The verification method goes through attorney review before launch.
 - Athletes under 13 don't get their own login. They are managed through the guardian's account (COPPA).
 - Messaging with minors follows safe-sport practice: no private one-to-one messaging between an adult clinician/coach and a minor. The guardian is copied on, or can see, every thread with a minor.
-- At the age of adulthood for the organization's state, the athlete is prompted to take over their own consent, since they are now in charge of their care. The athlete then chooses whether their guardian keeps access.
+- At the age of adulthood for the organization's state, the athlete is prompted to take over their own consent, since they are now in charge of their care. The athlete then chooses whether their guardian keeps access. The guardian's access pauses at that age and stays paused until the athlete grants it.
 - Flag FERPA (school settings) and state consent-age differences for my review before launch.
 
 ## 6. Equipment-adaptive gates and testing

@@ -4,10 +4,12 @@ import { useState } from 'react';
 
 import { Body, Button, ErrorText, Field, Screen, Title } from '@/components/ui';
 import { t } from '@/i18n';
+import { useAuth } from '@/lib/auth';
 import { supabase } from '@/lib/supabase';
 
 export default function SignUp() {
   const router = useRouter();
+  const { gate } = useAuth();
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -33,7 +35,7 @@ export default function SignUp() {
     return (
       <Screen>
         <Title>{t('signUp.title')}</Title>
-        <Body>{t('signUp.checkEmail')}</Body>
+        <Body>{t(gate.pendingJoin ? 'signUp.checkEmailInvitation' : 'signUp.checkEmail')}</Body>
         <Button label={t('signIn.title')} onPress={() => router.replace('/sign-in')} />
       </Screen>
     );
@@ -43,7 +45,7 @@ export default function SignUp() {
     <Screen>
       <Title>{t('signUp.title')}</Title>
       <Field label={t('signUp.fullName')} value={fullName} onChangeText={setFullName} autoComplete="name" />
-      <Field label={t('signUp.email')} value={email} onChangeText={setEmail} autoCapitalize="none"
+      <Field label={t(gate.pendingJoin ? 'signIn.email' : 'signUp.email')} hint={gate.pendingJoin ? t('signUp.emailForInvitation') : undefined} value={email} onChangeText={setEmail} autoCapitalize="none"
         autoComplete="email" keyboardType="email-address" textContentType="username" />
       <Field label={t('signUp.password')} hint={t('signUp.passwordHint')} value={password} onChangeText={setPassword}
         secureTextEntry autoComplete="new-password" textContentType="newPassword" />
