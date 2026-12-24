@@ -3,10 +3,12 @@ import { useState } from 'react';
 
 import { Body, Button, ErrorText, Field, Screen, Title } from '@/components/ui';
 import { t } from '@/i18n';
+import { useAuth } from '@/lib/auth';
 import { supabase } from '@/lib/supabase';
 
 export default function SignIn() {
   const router = useRouter();
+  const { gate } = useAuth();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [busy, setBusy] = useState(false);
@@ -25,6 +27,7 @@ export default function SignIn() {
     <Screen>
       <Body muted>{t('appName')}</Body>
       <Title>{t('signIn.title')}</Title>
+      {gate.pendingJoin ? <Body>{t('signIn.forInvitation')}</Body> : null}
       <Field label={t('signIn.email')} value={email} onChangeText={setEmail} autoCapitalize="none"
         autoComplete="email" keyboardType="email-address" textContentType="username" />
       <Field label={t('signIn.password')} value={password} onChangeText={setPassword} secureTextEntry

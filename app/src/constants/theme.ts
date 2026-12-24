@@ -14,6 +14,7 @@ export const Colors = {
   surface: '#F2F5F3',
   border: '#C9D2CD',
   selected: '#E3F7C2',
+  attention: '#FFE08A',
   danger: '#B3261E',
   dangerSurface: '#FCE8E6',
 } as const;

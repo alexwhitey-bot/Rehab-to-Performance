@@ -116,6 +116,33 @@ export function Choices<T extends string>({
   );
 }
 
+// One checkbox with its full wording at reading size, for consent choices.
+export function CheckRow({ label, text, checked, onToggle }: {
+  label?: string; text: string; checked: boolean; onToggle: () => void;
+}) {
+  return (
+    <Pressable
+      accessibilityRole="checkbox"
+      accessibilityState={{ checked }}
+      accessibilityLabel={[label, text].filter(Boolean).join(' ')}
+      onPress={onToggle}
+      style={({ pressed }) => [styles.choice, styles.checkRow, checked && styles.choiceOn, pressed && styles.pressed]}
+    >
+      <View style={[styles.box, checked && styles.boxOn]}><Text style={styles.boxMark}>{checked ? '✓' : ''}</Text></View>
+      <Text style={[styles.body, styles.flex]}>
+        {label ? <Text style={styles.strong}>{`${label} `}</Text> : null}
+        {text}
+      </Text>
+    </Pressable>
+  );
+}
+
+// A small colored label: green when done, amber when the reader has something
+// to do, gray while waiting on someone else.
+export function Tag({ label, tone }: { label: string; tone: 'done' | 'act' | 'wait' }) {
+  return <View style={[styles.tag, styles[`tag_${tone}`]]}><Text style={styles.tagText}>{label}</Text></View>;
+}
+
 export function ProgressBar({ value, label }: { value: number; label: string }) {
   return (
     <View accessibilityRole="progressbar" accessibilityValue={{ now: Math.round(value * 100), min: 0, max: 100 }}>
@@ -186,6 +213,19 @@ const styles = StyleSheet.create({
   choiceOn: { borderColor: Colors.brand, backgroundColor: Colors.selected },
   choiceMark: { width: 20, fontSize: 18, fontWeight: '900', color: Colors.brand },
   choiceText: { fontSize: 17, color: Colors.text },
+  checkRow: { alignItems: 'flex-start', paddingVertical: Spacing.md },
+  box: {
+    width: 26, height: 26, borderRadius: 6, borderWidth: 2, borderColor: Colors.textMuted,
+    alignItems: 'center', justifyContent: 'center', marginRight: Spacing.xs, backgroundColor: Colors.background,
+  },
+  boxOn: { borderColor: Colors.brand, backgroundColor: Colors.brand },
+  boxMark: { color: Colors.accent, fontSize: 16, fontWeight: '900', lineHeight: 20 },
+  strong: { fontWeight: '700' },
+  tag: { alignSelf: 'flex-start', borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3 },
+  tag_done: { backgroundColor: Colors.selected },
+  tag_act: { backgroundColor: Colors.attention },
+  tag_wait: { backgroundColor: Colors.border },
+  tagText: { fontSize: 14, fontWeight: '700', color: Colors.text },
   track: { height: 8, borderRadius: 4, backgroundColor: Colors.surface, overflow: 'hidden', marginTop: Spacing.xs },
   fill: { height: 8, backgroundColor: Colors.accent },
   card: { padding: Spacing.md, borderRadius: 12, backgroundColor: Colors.surface, gap: Spacing.xs },

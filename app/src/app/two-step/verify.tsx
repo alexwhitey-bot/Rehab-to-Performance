@@ -32,7 +32,7 @@ export default function TwoStepVerify() {
         autoComplete="one-time-code" textContentType="oneTimeCode" maxLength={6} autoFocus onSubmitEditing={verify} />
       <ErrorText>{error}</ErrorText>
       <Button label={t('twoStep.verify')} onPress={verify} busy={busy} disabled={code.trim().length !== 6} />
-      <Button kind="quiet" label={t('common.signOut')} onPress={signOut} />
+      <Button kind="quiet" label={t('common.signOut')} onPress={() => signOut()} />
     </Screen>
   );
 }

@@ -13,7 +13,7 @@ import { supabase } from '@/lib/supabase';
 
 export default function Home() {
   const router = useRouter();
-  const { currentOrg, orgs, session } = useAuth();
+  const { currentOrg, orgs, session, seesAthletes } = useAuth();
   const [setupUnfinished, setSetupUnfinished] = useState(false);
 
   useEffect(() => {
@@ -34,6 +34,7 @@ export default function Home() {
           <Title>{t('home.title')}</Title>
         </View>
         <View style={styles.actions}>
+          {seesAthletes ? <Button label={t('athletes.title')} onPress={() => router.push('/athletes')} /> : null}
           {orgs.length > 1 ? (
             <Button kind="secondary" label={t('settings.switchOrg')} onPress={() => router.push('/workspace/choose')} />
           ) : null}
@@ -54,5 +55,5 @@ export default function Home() {
 const styles = StyleSheet.create({
   header: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'flex-end', gap: Spacing.md },
   flex: { flex: 1, minWidth: 200 },
-  actions: { flexDirection: 'row', gap: Spacing.sm },
+  actions: { flexDirection: 'row', flexWrap: 'wrap', gap: Spacing.sm },
 });

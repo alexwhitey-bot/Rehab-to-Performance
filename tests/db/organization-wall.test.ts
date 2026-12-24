@@ -77,6 +77,29 @@ async function assertCannotTouchOrg(s: Session, victimOrg: string, label: string
   await expectRefused(() => asUser(s,
     `insert into public.organizations (name, kind, state_code) values ('Sneaky', 'organization', 'OH')`));
 
+  // Athletes and consent: every action aimed at B's athlete is refused, and
+  // so is adding rows directly.
+  const p = await db();
+  const { rows: [victim] } = await p.query(
+    `select a.id, i.id as invitation from public.athletes a
+     join public.athlete_invitations i on i.athlete_id = a.id where a.org_id = $1 limit 1`, [victimOrg]);
+  const { rows: [doc] } = await p.query(`select id from public.consent_documents where audience = 'guardian' limit 1`);
+  for (const [sql, params] of [
+    ['select public.make_invitation_link($1)', [victim.invitation]],
+    [`select public.invite_athlete($1, 'thief@example.test')`, [victim.id]],
+    [`select public.invite_guardian($1, 'thief@example.test', null, '1 Fake St', '44101')`, [victim.id]],
+    [`select public.correct_athlete($1, 'A', 'B', '2010-01-01')`, [victim.id]],
+    ['select public.remove_guardian($1)', [victim.id]],
+    [`select public.sign_consent($1, $2, '{"app_use":true}', 'Thief')`, [victim.id, doc.id]],
+    [`select public.withdraw_consent($1, 'app_use')`, [victim.id]],
+    [`insert into public.athletes (org_id, legal_first_name, legal_last_name, date_of_birth) values ($1, 'X', 'Y', '2010-01-01')`, [victimOrg]],
+    [`insert into public.guardianships (org_id, athlete_id, user_id, relationship) values ($1, $2, $3, 'parent')`, [victimOrg, victim.id, me.id]],
+  ] as [string, unknown[]][]) {
+    await expectRefused(() => asUser(s, sql, params));
+  }
+  const listed = await asUser(s, 'select athlete_id from public.athlete_list()');
+  assert.ok(!listed.rows.some((r) => r.athlete_id === victim.id), `${label}: athlete list leaked`);
+
   // Switching in is only possible for real members (and then it is audited).
   if (!alsoMemberOfVictim) {
     await expectRefused(() => asUser(s, 'select public.switch_organization($1)', [victimOrg]));
@@ -86,7 +109,8 @@ async function assertCannotTouchOrg(s: Session, victimOrg: string, label: string
 describe('organization wall', () => {
   test('the org-owned tables are found (sanity check for this test)', async () => {
     const tables = await orgOwnedTables();
-    for (const t of ['public.memberships', 'public.setting_profiles', 'public.staff_invitations', 'public.audit_log']) {
+    for (const t of ['public.memberships', 'public.setting_profiles', 'public.staff_invitations', 'public.audit_log',
+      'public.athletes', 'public.athlete_invitations', 'public.guardianships', 'public.consent_records']) {
       assert.ok(tables.includes(t), `${t} should be covered`);
     }
   });

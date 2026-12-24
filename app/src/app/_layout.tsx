@@ -21,8 +21,8 @@ function Gate() {
   useEffect(() => {
     if (loading) return;
     SplashScreen.hideAsync();
-    if (!allowed) router.replace(pathFor(dest) as never);
-  }, [loading, allowed, dest, router]);
+    if (!allowed) router.replace(pathFor(dest, gate.pendingJoin) as never);
+  }, [loading, allowed, dest, gate.pendingJoin, router]);
 
   if (loading) return <Loading />;
   // Re-mount every screen when the organization changes, so nothing from the

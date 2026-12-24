@@ -49,7 +49,7 @@ export default function ChooseOrganization() {
       ))}
       <ErrorText>{error}</ErrorText>
       {gate.orgId ? <Button kind="secondary" label={t('common.back')} onPress={() => router.back()} /> : null}
-      <Button kind="quiet" label={t('common.signOut')} onPress={signOut} />
+      <Button kind="quiet" label={t('common.signOut')} onPress={() => signOut()} />
     </Screen>
   );
 }
