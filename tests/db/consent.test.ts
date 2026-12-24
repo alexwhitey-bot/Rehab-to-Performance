@@ -237,16 +237,16 @@ describe('under 13 (COPPA)', () => {
 });
 
 describe('reaching the age of adulthood', () => {
-  test('the athlete keeps access, the guardian keeps theirs until the athlete decides', async () => {
+  test('the athlete keeps access, the guardian view pauses until the athlete grants it', async () => {
     const t = await teen();
     await sign(t.kidS, t.id, 'athlete_minor', { athlete_agreement: true });
     await sign(t.parentS, t.id, 'guardian', ALL);
     await setAge(t.id, 18);
 
     assert.equal(await canSee(t.kidS), 1, "care isn't interrupted");
-    assert.equal(await canSee(t.parentS), 1, 'full access until the athlete chooses');
+    assert.equal(await canSee(t.parentS), 0, 'paused until the athlete grants it');
     const g = (await mine(t.parentS))[0];
-    assert.deepEqual([g.next_step, g.is_open], ['none', true]);
+    assert.deepEqual([g.next_step, g.is_open], ['guardian_ended', false]);
     await expectRefused(() => sign(t.parentS, t.id, 'guardian', ALL), /can't sign/);
     await expectRefused(() => asUser(t.parentS, `select public.withdraw_consent($1,'app_use')`, [t.id]), /can't change/);
 
@@ -263,12 +263,12 @@ describe('reaching the age of adulthood', () => {
     assert.equal(await canSee(t.parentS), 1, 'the athlete can turn it back on');
   });
 
-  test('a new adult who says no ends the guardian view at once', async () => {
+  test('a new adult who says no keeps the guardian view off', async () => {
     const t = await teen();
     await sign(t.kidS, t.id, 'athlete_minor', { athlete_agreement: true });
     await sign(t.parentS, t.id, 'guardian', ALL);
-    await setAge(t.id, 18);
     assert.equal(await canSee(t.parentS), 1);
+    await setAge(t.id, 18);
     await sign(t.kidS, t.id, 'takeover', { ...ALL, guardian_access: false });
     assert.equal(await canSee(t.parentS), 0);
     assert.equal((await mine(t.parentS))[0].next_step, 'guardian_ended');

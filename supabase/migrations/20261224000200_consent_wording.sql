@@ -1,7 +1,7 @@
 -- Build step 2: consent wording, version 1.
 --
 -- Word for word from "Draft: consent text" in the founder's attorney review
--- packet (Dec 16, 2026), except the anonymous research data choice, which the
+-- packet (Dec 16, 2026), except the anonymous data choice, which the
 -- founder reworded on Dec 24, 2026. The adult wording follows the packet's instruction:
 -- the guardian text written to the athlete ("you" instead of "your athlete").
 -- DRAFT: attorney_approved stays false until the attorney signs off (§19).
@@ -51,8 +51,8 @@ insert into public.consent_documents (audience, version, title, sections, items,
  {
   "kind": "outcomes_data",
   "required": false,
-  "label": "Anonymous research data (optional).",
-  "text": "I agree to let Groundwork Performance use my athlete''s information anonymously for research purposes. All identifying and personal information will be removed before any data is shared. This information will be used to improve rehab protocols and track return timelines. This does not affect any portion or quality of my athlete''s care."
+  "label": "Anonymous research and marketing data (optional).",
+  "text": "I agree to let Groundwork Performance use my athlete''s information anonymously for research and marketing purposes. All identifying and personal information will be removed before any data is shared. This information will be used to improve rehab protocols and track return timelines. This does not affect any portion or quality of my athlete''s care."
  }
 ]',
  '[
@@ -124,8 +124,8 @@ insert into public.consent_documents (audience, version, title, sections, items,
  {
   "kind": "outcomes_data",
   "required": false,
-  "label": "Anonymous research data (optional).",
-  "text": "I agree to let Groundwork Performance use my information anonymously for research purposes. All identifying and personal information will be removed before any data is shared. This information will be used to improve rehab protocols and track return timelines. This does not affect any portion or quality of my care."
+  "label": "Anonymous research and marketing data (optional).",
+  "text": "I agree to let Groundwork Performance use my information anonymously for research and marketing purposes. All identifying and personal information will be removed before any data is shared. This information will be used to improve rehab protocols and track return timelines. This does not affect any portion or quality of my care."
  }
 ]',
  '[
@@ -190,8 +190,8 @@ insert into public.consent_documents (audience, version, title, sections, items,
  {
   "kind": "outcomes_data",
   "required": false,
-  "label": "Anonymous research data (optional).",
-  "text": "I agree to let Groundwork Performance use my information anonymously for research purposes. All identifying and personal information will be removed before any data is shared. This information will be used to improve rehab protocols and track return timelines. This does not affect any portion or quality of my care."
+  "label": "Anonymous research and marketing data (optional).",
+  "text": "I agree to let Groundwork Performance use my information anonymously for research and marketing purposes. All identifying and personal information will be removed before any data is shared. This information will be used to improve rehab protocols and track return timelines. This does not affect any portion or quality of my care."
  }
 ]',
  '[

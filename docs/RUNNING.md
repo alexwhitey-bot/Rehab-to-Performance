@@ -105,9 +105,9 @@ end in `@example.test`. Confirmation emails appear at <http://localhost:54324>.
    straight to the parent, and the child has no login).
 7. **Try turning 18.** Open the database viewer at http://127.0.0.1:54323,
    choose **Table Editor**, then **athletes**, and change the teen's
-   `date_of_birth` so they are 18 or older. The parent still sees the account. The teen is asked to take
-   over and decides whether the parent keeps access. If the teen leaves that
-   box unchecked, the parent's view ends right away.
+   `date_of_birth` so they are 18 or older. The parent can no longer see the
+   account. The teen is asked to take over and decides whether the parent gets
+   access. If the teen checks that box, the parent can see the account again.
 8. **Try to break it.** Enter a wrong date of birth five times: the link locks,
    and the clinician sees **Check details**.
 

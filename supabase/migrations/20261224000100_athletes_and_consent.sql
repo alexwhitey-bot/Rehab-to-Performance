@@ -264,18 +264,14 @@ as $$
 $$;
 
 -- Does a guardian still see the athlete? Always while the athlete is a minor.
--- Once the athlete is an adult, the guardian keeps full access until the
--- athlete decides, and then the athlete's latest choice counts (founder's
+-- Once the athlete is an adult, the guardian's view pauses until the athlete
+-- grants it, and the athlete's latest choice counts from then on (founder's
 -- decision, Dec 24, 2026; the attorney is asked to confirm it before launch).
 create function app.guardian_keeps_view(p_athlete_id uuid) returns boolean
 language sql stable security definer
 set search_path = ''
 as $$
-  select app.athlete_is_minor(p_athlete_id)
-    or app.consent_in_force(p_athlete_id, 'guardian_access')
-    or not exists (
-      select 1 from public.consent_records r
-      where r.athlete_id = p_athlete_id and r.kind = 'guardian_access')
+  select app.athlete_is_minor(p_athlete_id) or app.consent_in_force(p_athlete_id, 'guardian_access')
 $$;
 
 -- May the signed-in person see this athlete's information? Clinical staff of
