@@ -52,7 +52,7 @@ insert into public.consent_documents (audience, version, title, sections, items,
   "kind": "outcomes_data",
   "required": false,
   "label": "Anonymous research data (optional).",
-  "text": "I agree to let Groundwork Performance use my athlete''s information anonymously. All identifying and personal information will be removed before the data is shared. It is only combined with many other athletes'' information, to improve rehab and for research. This does not affect their care."
+  "text": "I agree to let Groundwork Performance use my athlete''s information anonymously for research purposes. All identifying and personal information will be removed before any data is shared. This information will be used to improve rehab protocols and track return timelines. This does not affect any portion or quality of my athlete''s care."
  }
 ]',
  '[
@@ -125,7 +125,7 @@ insert into public.consent_documents (audience, version, title, sections, items,
   "kind": "outcomes_data",
   "required": false,
   "label": "Anonymous research data (optional).",
-  "text": "I agree to let Groundwork Performance use my information anonymously. All identifying and personal information will be removed before the data is shared. It is only combined with many other athletes'' information, to improve rehab and for research. This does not affect my care."
+  "text": "I agree to let Groundwork Performance use my information anonymously for research purposes. All identifying and personal information will be removed before any data is shared. This information will be used to improve rehab protocols and track return timelines. This does not affect any portion or quality of my care."
  }
 ]',
  '[
@@ -191,7 +191,7 @@ insert into public.consent_documents (audience, version, title, sections, items,
   "kind": "outcomes_data",
   "required": false,
   "label": "Anonymous research data (optional).",
-  "text": "I agree to let Groundwork Performance use my information anonymously. All identifying and personal information will be removed before the data is shared. It is only combined with many other athletes'' information, to improve rehab and for research. This does not affect my care."
+  "text": "I agree to let Groundwork Performance use my information anonymously for research purposes. All identifying and personal information will be removed before any data is shared. This information will be used to improve rehab protocols and track return timelines. This does not affect any portion or quality of my care."
  }
 ]',
  '[
