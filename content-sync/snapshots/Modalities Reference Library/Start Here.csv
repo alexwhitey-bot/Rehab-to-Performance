@@ -1,0 +1,35 @@
+MODALITIES REFERENCE LIBRARY,
+What this is,"Every modality an athletic trainer typically has access to, one tab per category: what it does to tissue, how to dose it, and which parameter to change to change its effect. For clinical use and for the Reference Library / app."
+Original,"Modeled on the AT's ""modalities chart"" from modalities class. That file is kept as it is and is never edited; this library is a separate, expanded build."
+,
+TABS,
+Cryotherapy,"CRYO- IDs. Ice pack, ice massage, cold whirlpool / cold-water immersion, cold + compression units, vapocoolant spray, whole-body cryo"
+Superficial Heat,"HEAT- IDs. Moist heat pack, warm whirlpool, paraffin, fluidotherapy, contrast therapy"
+Ultrasound & Diathermy,"USD- IDs. Continuous and pulsed ultrasound, LIPUS, phonophoresis, shortwave diathermy"
+Light Therapy,"LIGHT- IDs. Low-level laser / photobiomodulation, high-intensity laser, LED"
+Electrical Stimulation,"ES- IDs. TENS (conventional, acupuncture-like, burst, brief intense), IFC, premodulated, NMES, Russian, HVPC, microcurrent, FES, iontophoresis, EMG biofeedback. Extra parameter columns Q-Y"
+BFR,"BFR- IDs. Resistance, aerobic and passive BFR. Extra parameter columns Q-Y"
+Compression & Mechanical,"MECH- IDs. Intermittent pneumatic compression, mechanical traction, percussive and vibration devices, shockwave, kinesiology taping. Extra parameter columns Q-U"
+Manual Therapy,"MT- IDs, grouped by Sub-category: soft tissue (massage, IASTM, cupping / myofascial decompression, trigger point, pin and stretch), joint (mobilization grades, manipulation), neuromuscular (muscle energy, PNF stretching, strain-counterstrain, positional release), neural mobilization, dry needling"
+Build Log,One line per build or review session
+,
+COLUMNS ON EVERY TAB,
+A  ID,Stable code used by the Reference Library Interventions tab and the app
+B  Sub-category,"Group within the tab (e.g. Soft tissue, Joint, TENS)"
+C  Modality / technique,
+D  Purpose,Why you would choose it: the clinical goal it serves
+E  Mechanism of action,What it does physiologically
+F  Effects on the body,
+G  Parameters (standard dose),Default dose for the most common goal
+H  How to change the effect,Parameter -> what changes in the tissue (the toolbox column)
+I  Technique: how to apply,"Setup, patient and clinician position, step-by-step application, cues, what to feel for, how to know it's working. Most detailed on the Manual Therapy tab"
+J  Best tissues / depth,
+K  Indications,
+L  Contraindications,Do not use
+M  Precautions,Use with care
+N  Best injuries & rehab phase,When in the phase model it fits
+"O  Works best for, and why","The injuries, symptoms, tissues and situations where it works best, with the reasoning (tissue, mechanism, evidence)"
+P  Evidence / CPG note,Certainty of evidence and any CPG position
+Q  Sources,"Citations (CPG, review, textbook)"
+R  Original chart match,Which row of the original chart it builds on
+S  Status,"Draft or AT-approved. Electrical Stimulation, BFR and Compression & Mechanical have extra parameter columns from T"

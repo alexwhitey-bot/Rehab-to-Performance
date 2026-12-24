@@ -1,0 +1,23 @@
+REFERENCE LIBRARY,
+"Injury timelines, phases, gates, protocols and the exercise libraries. No patient data lives here. Edit injury and exercise content in this file only; the Program Generator and every care plan read from it.",
+,
+Tab,What it holds
+Healing Windows,"Phase windows, RTS expectations, clinical checkpoints, floors and referral rules for each condition key"
+Phase Gates,"Criteria to move between phases, by gate set. Only Required gates block progression"
+Protocols,"Phase-by-phase program for each condition: goals, precautions, treatment, key exercises, gate range"
+Rehab Database,"Rehab exercises (RH- IDs) with phase tags, load tags, dose and progressions"
+Exercise Database,Training exercises (EX- IDs); linked to the Rehab Database through the Same-as columns
+Interventions,Treatment and modality options (TX- IDs)
+Flag Rules,"How RED / YELLOW / GREEN flags are decided for phase, exercise, pain, GPS and the return-to-run checklist"
+Progression Rules,"When to progress or regress, how many good sessions count as tolerating it, and how big each step is (PRG- IDs). The app's progress/regress engine reads this tab"
+Lists,Dropdown values used by every file
+Review Queue,Items waiting on your sign-off
+Column Guide,What each column in every file means
+Outline Migration,Where each item from the original Rehab Outline now lives
+,
+Connected files,
+Program Generator,"Open Program Generator (caseload, sessions, generated programs)"
+Care plan template,Open Individualized Care Plan - TEMPLATE (make a copy per patient)
+Return Progressions,"Open Return Progressions (return-to-run ladder, GPS targets)"
+OIFI charts (muscle anatomy),"Open WEITMAN OIFI CHARTS (origin, insertion, function, innervation by region). Mirrored read-only in the Muscle Reference (OIFI) tab"
+Modalities chart,"Open modalities chart (mechanism, effects, parameters, indications, contraindications). Mirrored read-only in the Modalities Reference tab and looked up from Interventions H–J"

@@ -1,0 +1,101 @@
+Tab,Column,Header,What it means,Values
+Rehab Database,A,ID,Unique exercise ID. Other columns link to exercises by this ID.,"RH-001, RH-002 … (Exercise Database uses EX-)"
+Rehab Database,B,Exercise,Exercise name.,Free text
+Rehab Database,C,Region,Main body region the exercise targets. Used to filter by region.,"Dropdown (Lists tab, column A)"
+Rehab Database,D,Primary muscles,Muscles doing most of the work.,Free text; 'N/A' for passive or manual techniques
+Rehab Database,E,Secondary muscles,Assisting or stabilizing muscles.,Free text
+Rehab Database,F,Tissue / deficit target,The impairment or tissue this exercise is chosen for. Links the exercise to the deficit map in each injury module.,Free text
+Rehab Database,G,Track,Which program type can use it.,rehab = patients only · both = patients and clients · training = clients only
+Rehab Database,H–N,P0 · P1 · P2 · P3 · P4 · P5 · PM,"Phases the exercise is appropriate for (checked = yes). Phases match the Protocol Template: 0 prehab / acute, 1 protection, 2 controlled loading, 3 strength and return to function, 4 power and sport prep, 5 return to sport, M maintenance.",Checkboxes
+Rehab Database,O,Gate (minimum to use),"What the patient must meet before this exercise can be prescribed. This is the progression criterion: to move to the exercise in 'Progresses to', the patient must meet that exercise's gate.","Free text, with source (e.g. 'Phase 4 entry: LSI ≥ 85%')"
+Rehab Database,P,Pain rule,Pain allowed during and after the exercise.,"Dropdown (Lists tab, column C)"
+Rehab Database,Q,Load tags,"Loads the exercise puts on tissue. When a patient has a matching restriction (e.g. PCL → posterior tibial shear), the exercise is filtered out.","One or more values from the Lists tab, column D, separated by commas"
+Rehab Database,R,Exclude or modify if,Diagnoses or situations where the exercise is skipped or changed.,Free text
+Rehab Database,S,LE weight-bearing,Lower-extremity weight-bearing the exercise needs.,NWB-compatible · PWB · FWB · N/A (no LE load)
+Rehab Database,T,UE weight-bearing,Weight through the arms.,"None · Partial (quadruped, wall, elbows) · Full (plank, push-up, hanging)"
+Rehab Database,U,Chain,Kinetic chain.,OKC = open chain (distal segment free) · CKC = closed chain (distal segment fixed) · Mixed · Passive / manual
+Rehab Database,V,Contraction,Type of muscle work.,isometric (static hold) · isotonic (concentric + eccentric) · eccentric-emphasis (slow lowering) · plyometric (stretch-shortening) · AROM / AAROM (active or assisted range of motion) · motor control (low load) · passive / stretch · conditioning (cyclic)
+Rehab Database,W,Equipment,Equipment needed.,Free text
+Rehab Database,X,Default dose,Starting sets × reps or hold time. The clinician can change it.,Free text
+Rehab Database,Y,Tempo / hold,"Speed of each phase of the rep, or hold time.",Free text
+Rehab Database,Z,Frequency,How often per day or week.,Free text
+Rehab Database,AA,Progresses to,ID of the next harder exercise in the chain. Move up when the patient meets that exercise's Gate.,RH- or EX- ID
+Rehab Database,AB,Regresses to,"ID of the easier exercise to drop back to if pain, swelling or form breaks down.",RH- or EX- ID
+Rehab Database,AC,Same as (Exercise DB),"The matching exercise in the other tab, so the generator doesn't pick it twice.",EX- ID
+Rehab Database,AD,Mod: Load,How to make it harder or easier by changing resistance.,Free text
+Rehab Database,AE,Mod: Speed,How to progress or regress by changing speed.,Free text
+Rehab Database,AF,Mod: ROM,How to progress or regress by changing range of motion.,Free text
+Rehab Database,AG,Mod: Base of support,How to progress or regress by changing stance or surface.,Free text
+Rehab Database,AH,Mod: Complexity,"How to progress or regress by adding planes, tasks or reactive elements.",Free text
+Rehab Database,AI,Cue,Coaching cue to give the patient.,Free text
+Rehab Database,AJ,External-focus cue required,"Y = the cue must point attention outside the body (landing, jumping, cutting, throwing, single-leg work).",Y · N
+Rehab Database,AK,Foot contacts / throws per rep,Counts toward plyometric or throwing volume per session.,Number; blank for running drills
+Rehab Database,AL,Credential,Credential or referral needed before the exercise can be used.,"Dropdown (Lists tab, column I)"
+Rehab Database,AM,CPT,"Billing code (97110 therapeutic exercise, 97112 neuromuscular re-education, 97140 manual therapy, 97032 e-stim, 97116 gait).",Number
+Rehab Database,AN,Clinical notes,"Rationale and, for manual techniques, step-by-step instructions.",Free text
+Rehab Database,AO,Source,"Where the content comes from (your modules, TEF, THR, etc.). [CONFIRM] or [NEEDS SOURCING] = not yet verified.",Free text
+Rehab Database,AP,Review flag,Yellow = needs your sign-off. Clear the cell once approved.,Free text
+Exercise Database,A–J,Your original columns,"Unchanged (exercise, category, goal, body region, equipment, skill level, variations, hybrid tag, notes, movement pattern).",
+Exercise Database,K,EXERCISE ID,Unique exercise ID.,EX-001 … EX-164
+Exercise Database,L,TRACK (rehab / both / training),Which program type can use it.,rehab · both · training
+Exercise Database,M–S,"PHASE 0 … PHASE 5, PHASE M",Phases the exercise is appropriate for (same definitions as the Rehab Database).,Checkboxes
+Exercise Database,T,GATE (minimum criteria to use),What must be met before prescribing it in rehab.,Free text
+Exercise Database,U,PAIN RULE,Pain allowed during and after.,Dropdown
+Exercise Database,V,LOAD TAGS (loads the exercise produces),Loads the exercise produces; used to filter out exercises that conflict with a restriction.,"Values from Lists, column D"
+Exercise Database,W,LE WEIGHT-BEARING,Lower-extremity weight-bearing needed.,Dropdown
+Exercise Database,X,UE WEIGHT-BEARING,Weight through the arms.,Dropdown
+Exercise Database,Y,KINETIC CHAIN (OKC / CKC),Open or closed chain.,OKC · CKC · Mixed · Passive / manual
+Exercise Database,Z,CONTRACTION TYPE,Type of muscle work.,Same values as the Rehab Database
+Exercise Database,AA,PROGRESSES TO (exercise ID),Next harder exercise (ID). Move up when its Gate is met.,RH- or EX- ID
+Exercise Database,AB,REGRESSES TO (exercise ID),Easier exercise to drop back to.,RH- or EX- ID
+Exercise Database,AC,SAME AS (Rehab Database ID),The matching exercise in the Rehab Database.,RH- ID
+Exercise Database,AD,REVIEW FLAG (needs sign-off),Yellow = needs your sign-off.,Free text
+Rehab Database,AV,Patellar tendon load (tier · index),"Calculated (don't type). Patellar tendon loading tier and index looked up from the Tendon Loading tab by ID. Tier 1 ≤ 0.33 · Tier 2 > 0.33 to < 0.66 · Tier 3 ≥ 0.66 (Scattone Silva 2024). Use it to order patellar tendinopathy exercises within a stage, lower tier first. Blank = not measured, not 'low'.",e.g. Tier 2 (0.56)
+Rehab Database,AW,Loading rate vs running (group),"Calculated (don't type). From the Tendon Loading tab: 1 lower than running · 2 about equal · 3 higher · Ref = running. Orders Stage 3 fast loads (vertical → horizontal → cutting). Provisional (Cordeiro, in press).",1 · 2 · 3 · Ref
+Exercise Database,AJ–AK,PATELLAR TENDON LOAD · LOADING RATE VS RUNNING,"Same as Rehab Database AV–AW, looked up by EXERCISE ID (col K).",Calculated
+Tendon Loading,A–J,Reference,"Patellar tendon loading index by exercise (Scattone Silva 2024) and loading-rate group vs running (Cordeiro, in press), with value status, source and mapping notes. One row per library ID; rows with no ID are reference values waiting for a library exercise. Edit values here only; the database columns update themselves. Module: Patellar-Tendinopathy-Module-v1 §7.0.",Slide-read and provisional values carry [CONFIRM]
+Progression Rules,A,Rule ID,Unique rule ID. The app and Progress-Regress-Engine-v1 refer to rules by this ID.,"PRG-001 … (grouped by tens: 00 precedence, 10 pain, 20–31 tissue, 40 good session, 50–61 progress, 70–79 step size, 80–93 non-load steps, 100–110 regress, 120 clinician review)"
+Progression Rules,B,Category,Group the rule belongs to.,"Precedence, Pain, Tendon, Joint, Bone, Plyometric gate, Good session, Progress, Step size, Non-load step, Variable order, Regress, Clinician review"
+Progression Rules,C,Applies to,"Track, progression mode or tissue the rule covers.",Free text
+Progression Rules,D,Trigger,The condition the app checks in the logs.,Free text
+Progression Rules,E,Value,The number or threshold in the trigger or action.,"Number, range or text (e.g. ≥ 5, 5–10, 2)"
+Progression Rules,F,Unit,Unit for the Value column.,"/10, sessions, % of working load, sec, days, etc."
+Progression Rules,G,Action,What the app suggests when the trigger is met.,Free text
+Progression Rules,H,Precedence (1–6),"Order of checking. Lower number is checked first and wins: 1 red flags, 2 restrictions, 3 phase gates and stages, 4 tissue rules, 5 pain, 6 performance.",1–6
+Progression Rules,I,Who acts,"Whether the app blocks, suggests, or leaves the decision to the clinician. Every RED is a suggestion; the clinician makes the final call.",App blocks · App suggests · App suggests · clinician decides · Clinician decides
+Progression Rules,J,Source,"Project doc, library tab or paper the rule comes from.",Free text
+Progression Rules,K,Status,Sign-off state.,Approved [AT date] · Default
+Progression Rules,L,Notes,"Caveats, history, superseded wording.",Free text
+Rehab Database,AQ,Compensation patterns addressed,Movement faults this exercise helps correct (Movement-Compensation-Framework-v1). The generator pulls exercises by the patient's pattern codes.,"Codes from the Lists tab, column P (e.g. L1 = dynamic knee valgus), separated by commas"
+Rehab Database,AR,Session stage,"Where the exercise sits in the session sequence. 1 Treatment (joint / soft-tissue mobilization) and 2 Activation (movement prep, mobility, stabilization, motor control) open the window for motor learning; 3 Controlled loading loads those same tissues / patterns through a specific range, slow and controlled, with specific cueing, to build neuromuscular control and neural drive and correct the pattern; 4 Weight room / performance strengthens around the injury and integrates into the kinetic chain.",1 · 2 · 3 · 4 (Lists column Q)
+Exercise Database,AE,COMPENSATION PATTERNS ADDRESSED,Same as the Rehab Database column.,"Codes from the Lists tab, column P"
+Exercise Database,AF,SESSION STAGE,"Same scale as the Rehab Database. The Exercise Database is the bridge from rehab to performance, so most rows are 3 (controlled loading) or 4 (weight room / performance, incl. plyometrics, field work and conditioning). Motor-control drills (e.g. dead bugs) are 2 and belong with rehab.",1 · 2 · 3 · 4
+,,,,
+CASE LAYER (added 2026-10-17),,,"Tab colours: green = view (formulas only, don't type except the blue selector cells), blue = data (one row per record), purple = reference, grey = migration log. Purple header cells = calculated columns — never type in them.",
+Caseload,—,View,"Every non-discharged case as of today: expected vs actual phase, phase flag, worst pain flag (7 d), AM-pain trend, open gates for the next phase, next match, hand-off to the training track at PM.",Formulas only
+Case Timeline,"B2, B3",View,"One case, one row per day from the event date: expected phase, actual phase (gates met by that date), phase flag, match code, logged volume, pain flags, gates met. Today is highlighted.",B2 case · B3 days to show (7–392)
+7-Day View,"B2, B3",View,Four Monday–Sunday weeks. Week 1 = week containing the event date; dates are fixed (no TODAY drift). Blocks pull from Weekly Plan with 🟢🟡🔴 exercise flags.,B2 case · B3 week # (B4 shows the current week)
+Daily Tracker,"B3, B4, rows 11–30",Entry,Session entry. Exercise dropdown = only exercises tagged for today's phase with no restricted load. Previous load looks up case + exercise + side (row-14 bug fixed). Rehab ▸ Submit session moves rows to Session Log.,Apps Script menu required for Submit
+Cases,A–R,Data,"One row per episode of care. Condition key drives the healing windows and the gate set. Precautions = load tags (Lists col D), comma-separated; they filter exercises everywhere.",Start phase P0–PM; Phase override only when the clinician decides outside the gates
+Weekly Plan,A–H (+I–J calc),Data,"One row per planned exercise per day per block. Blocks: Monitor, Treatment, Activation, Controlled loading, Plyometrics, Field-based, Weight room, Conditioning, Recovery. J = region (from the exercise), used for the alternate-region check in 7-Day View.",Exercise = 'ID · Name' from Helper list
+Session Log,A–S (+T–W calc),Data,"One row per exercise performed. Phase is stored as a fixed value at submit. Next-AM pain is added the following day. T ID, U volume load, V exercise flag, W Silbernagel pain flag.",Pain fields 0–10
+Gate Log,A–G (+H–L calc),Data,One row per phase-gate criterion met. Actual phase = start phase advanced through every transition whose Required gates are all met by that date.,Gate dropdown from Phase Gates
+Tests,A–I (+J–L calc),Data,Strength / hop / functional tests. LSI vs uninvolved and vs pre-op baseline; RTS readiness flag at the project's LSI ≥ 90% threshold. Set 'Higher is better' = N for timed tests.,—
+Fixtures,A–D,Data,Team match dates. Drives MD-6 … MD … MD+2 codes in the views (Cases col M links a case to a team).,—
+Healing Windows,A–R (+S–T calc),Reference,"Expected windows by condition key, from Tissue-Healing-Reference v1, ACL-Reference, Hamstring-Module and Amsterdam 2022. Window types: Phase window, RTS expectation, Floor, Soft floor, Clinical checkpoint, Referral checkpoint, Referral rule, Tissue healing (info). Status letters follow THR (V/N/A/C/[CONFIRM]).","Expectations, never progression triggers (THR §1)"
+Phase Gates,A–M,Reference,"Gate library by gate set (ACL-R, Hamstring, Concussion, Ankle-LAS, Syndesmosis, Ankle-Deltoid, Lisfranc, Turf-Toe, Sand-Toe, MTSS, FAIS, Hip-Scope-FAI, Hip-Labral, SIJ, Lumbar-Disc, Spondylolysis, Meniscus, MCL, Rotator-Cuff, AC-Joint, Shoulder-Labral, Shoulder-OA, Adhesive-Capsulitis, TSA, RTSA, Elbow-UCL, Elbow-Tendinopathy, Achilles-Tendinopathy (incl. Sever's), Achilles-Rupture, Patellar-Tendinopathy, Plantar-Heel-Pain, Patellofemoral-Pain, ITB-Syndrome, Gluteal-Tendinopathy, Hip-OA, Knee-OA, Ankle-OA, TKA, THA, Generic). Only 'Required' gates block progression; Conditional / Advisory are logged but don't block. A condition uses the gate set named on its first Healing Windows row. Each joint replacement (TKA, THA, TSA, RTSA) has its own complication referral key, which carries the general post-op red flags plus the joint-specific ones and shows that joint's gates.",—
+Phase Gates,RTR-Soccer set (PG-090 to PG-111),Reference,"Mitchell 2025 return-to-running checklist for soccer (JOSPT Open, CC BY). It is a checkpoint, not a phase transition ('Pre-RTR → RTR'), so the master's phase engine ignores it. Running phase it guards: ACL-R → P4, Hamstring → P2, Generic → P4. The internal Rehab Outline sheet blocks entry to that phase until every Required RTR gate is logged as met.",Required / Conditional / Advisory as in the rest of the library
+Interventions,A–G,Reference,"Manual therapy and modalities (TX- IDs) moved out of the old exercise list, with CPT and credential.",CPT values marked [CONFIRM] need payer check
+Flag Rules,A–D,Reference,Plain-language definition of every green / yellow / red flag and its source (Silbernagel pain-monitoring model governs pain flags).,—
+Outline Migration,A–E,Log,"Where every name from Rehab Outline – Master now lives (mapped ID, new ID, or Interventions).",—
+Helper (hidden),A–G,Helper,Dropdown sources. Don't edit.,—
+Protocols,A–O,Reference,"Readable protocol for each gate set and phase: goals, restrictions (with the load tags to enter in Cases), treatment, key exercises by library ID, the gates that move the case on, regress / refer rules, patient education and sources. Concussion also has return-to-learn rows (RTL-1 to RTL-4). Day ranges match the Healing Windows phase windows.",Reference only; the gates decide progression
+Rehab Database,AS,Position (default),The position the exercise is prescribed in by default. Name it first in every prescription (e.g. 'Half-kneeling Pallof press').,"Dropdown (Positions tab, column B)"
+Rehab Database,AT,Position level (1–7),"Where the default position sits on the developmental ladder: 1 supine / prone / side-lying · 2 long-sitting / seated · 3 quadruped · 3–4 side plank · 4 bear / plank · 5 tall-kneeling · 6 half-kneeling · 7 standing → split stance → single-leg. Graded by the variation's actual supports and lever: trunk on a surface 1–2, trunk suspended 3+, fewer contact points or a longer lever moves it up.","1–7, or — (off the ladder)"
+Rehab Database,AU,Position variations (easiest → hardest),"Positions the same exercise can be done in, in ladder order. Progress or regress one position at a time. 'Fixed' = the position defines the exercise; 'N/A' = locomotor or conditioning; 'Per technique' = manual.",Positions separated by →
+Exercise Database,AG–AI,POSITION (default) · POSITION LEVEL · POSITION VARIATIONS,Same as Rehab Database AS–AU.,See Positions tab
+Positions,A–E,Reference,"The developmental position ladder (supine/prone → long-sitting → quadruped → bear → tall-kneeling → half-kneeling → standing), what each position demands, the EXOS P1–P4 mapping and the progress / regress rule.",Reference only
+EMG Activation,A–L,Reference,"Sourced sEMG amplitudes (%MVIC) by exercise, muscle and condition, with an auto activation tier (Low < 21 · Moderate 21–40 · High 41–60 · Very high > 60). Used to order exercises for a target muscle from lower to higher activation (EMG-Activation-Progression-Framework-v1). Only enter values from a named primary study with DOI.",One row per exercise × muscle × condition
+Muscle Reference (OIFI),A–F,Reference (mirror),"Read-only IMPORTRANGE mirror of all six region tabs of WEITMAN OIFI CHARTS, stacked with a Region column. Edit the muscles in the OIFI file, never here. H2 is a connection check: if it shows #REF!, hover it and click Allow access.",—
+Modalities Reference,A–H,Reference (mirror),"Read-only IMPORTRANGE mirror of the modalities chart (mechanism, effects, parameters, best tissues, indications, contraindications, best injuries). Edit in the modalities chart, never here.",—
+Interventions,H–J,Reference,H: the matching row name in the modalities chart (blue = typed input; leave blank if there is no match). I and J look up that row's parameters and contraindications from the Modalities Reference tab.,H must match column A of Modalities Reference

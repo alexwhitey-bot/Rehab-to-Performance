@@ -1,0 +1,122 @@
+Outline column,Outline name,Action,Now lives at,Note
+Exhaustive list,Abductor Machine,Mapped,EX-078,Hip abduction (machine = equipment variant)
+Exhaustive list,Adductor Machine,Mapped,EX-081,Hip adduction
+Exhaustive list,BB Bench,Mapped,EX-001
+Exhaustive list,BB Goodmorning,Mapped,EX-088
+Exhaustive list,BB Overhead Press,Mapped,EX-004,Shoulder press
+Exhaustive list,BB RDL,Mapped,EX-069
+Exhaustive list,Box Squat w/ MB Throw,New,EX-165
+Exhaustive list,BW A-Y-T,Mapped,RH-015,Prone Y-T-W-L series
+Exhaustive list,BW Push-ups,Mapped,EX-026
+Exhaustive list,BW Roman Chair Hinge,Mapped,EX-032,Back extensions
+Exhaustive list,Cable Tricep Extention,Mapped (duplicate),EX-045,Spelling duplicate of the next row
+Exhaustive list,Cable Triceps Extension,Mapped,EX-045
+Exhaustive list,Coppenhagen (Reps),Mapped,EX-133,Copenhagen — dose as reps
+Exhaustive list,Coppenhagen Plank,Mapped,EX-133
+Exhaustive list,DB A-Y-T,Mapped,RH-015,Loaded variant
+Exhaustive list,DB Arnold Press,Mapped,EX-050
+Exhaustive list,DB Bicep Curl,Mapped,EX-055
+Exhaustive list,DB Bulgarians,Mapped,EX-082
+Exhaustive list,DB Floor Press,Mapped,EX-001,Floor-press variant
+Exhaustive list,DB Forward Lunge,Mapped,EX-072
+Exhaustive list,DB Goblet Box Squat,Mapped,EX-085,Box variant
+Exhaustive list,DB Goblet Squat,Mapped,EX-085
+Exhaustive list,DB Lateral Lunge,Mapped,EX-073
+Exhaustive list,DB Lateral Raise,Mapped,EX-007,Shoulder abduction
+Exhaustive list,DB RDL,Mapped,EX-069
+Exhaustive list,DB Shoulder Press,Mapped,EX-004
+Exhaustive list,Dead Bugs,Mapped,EX-161
+Exhaustive list,Hack Squat,New,EX-166
+Exhaustive list,Hamstring Curl Machine,Mapped,EX-087,Leg curls
+Exhaustive list,Hollow Hold,New,EX-167
+Exhaustive list,Horizontal Cable Fly,Mapped,EX-012,Horizontal shoulder adduction
+Exhaustive list,Incline BB Bench,Mapped,EX-002
+Exhaustive list,Incline DB Bench,Mapped,EX-002
+Exhaustive list,Incline DB Fly,Mapped,EX-003
+Exhaustive list,KB Step-up,Mapped,EX-075
+Exhaustive list,Leg Extension,Mapped,EX-086
+Exhaustive list,Leg Extension Machine,Mapped (duplicate),EX-086,Duplicate of Leg Extension
+Exhaustive list,Leg Press,Mapped,EX-067
+Exhaustive list,Machine Chest Press,Mapped,EX-001,Machine variant
+Exhaustive list,MB Russian Twist,Mapped,EX-115
+Exhaustive list,MB Sit Up,New,EX-168
+Exhaustive list,Mountain Climbers,Mapped,EX-107
+Exhaustive list,Palloff Press,Mapped,EX-041
+Exhaustive list,Pec Deck Fly,Mapped,EX-144
+Exhaustive list,Plank,Mapped,EX-036
+Exhaustive list,Pull-Ups w/ or w/o Assistance,Mapped,EX-022,Assisted variant
+Exhaustive list,Rear Delt Fly Machine,Mapped,EX-051
+Exhaustive list,SA Landmine Press,New,EX-169
+Exhaustive list,Shoulder Press Machine,Mapped,EX-004
+Exhaustive list,SL BB RDL,Mapped,EX-070
+Exhaustive list,SL DB RDL,Mapped,EX-070
+Exhaustive list,SL Smith Machine RDL,Mapped,EX-070
+Exhaustive list,Smith Machine Back Squat,Mapped,EX-065
+Exhaustive list,Smith Machine Bulgarian,Mapped,EX-082
+Exhaustive list,Smith Machine Lunge,Mapped,EX-072
+Exhaustive list,Smith Machine RDL,Mapped,EX-069
+Exhaustive list,Wall Sit,Mapped,EX-083
+Exhaustive list,Weighted Roman Chair Hinge,Mapped,EX-032
+Exhaustive list,Kelso Shrugs,New,EX-170
+Tx,STM,Moved to Interventions,TX-001
+Tx,Hivamat,Moved to Interventions,TX-002
+Tx,GT,Moved to Interventions,TX-003,Graston / IASTM
+Tx,Cupping,Moved to Interventions,TX-004
+Tx,BFR Recovery,Moved to Interventions,TX-005
+Tx,E-Stim,Moved to Interventions,TX-006
+Foot/Ankle,4-Way Ankle,New,RH-065
+Foot/Ankle,Tib. Ant. Raises,Mapped,EX-156
+Foot/Ankle,Calf Raises,Mapped,EX-063
+Foot/Ankle,Iso Calf Raise,Mapped,EX-063,Isometric variant
+Foot/Ankle,SL Balance - N,Mapped,RH-056,Neutral ankle
+Foot/Ankle,SL Balance - PF,Mapped,RH-056,Plantarflexed (heel raised) variant
+Foot/Ankle,SL Balance - DF,Mapped,RH-056,Dorsiflexed variant
+Foot/Ankle,Ball Squeeze Squats - PF,New,RH-066
+Knee,Knee Extension,Mapped,EX-086,Restricted-arc rehab version: RH-047
+Knee,Hamstring Curl,Mapped,EX-087,Prone rehab version: RH-053
+Knee,Nordics,Mapped,EX-084
+Knee,Reverse Nordics,New,EX-172
+Knee,Quad Sets,Mapped,RH-001
+Knee,SL Bridge,Mapped,EX-139
+Knee,SL Long Lever Bridge,New,RH-067,Hamstring gate PG-043
+Knee,Bridge on Swiss Ball,New,RH-068
+Knee,SL Bridge on Swiss Ball,Mapped,RH-068,Single-leg progression
+Knee,Goblet Squat - PF,Mapped,EX-085,Heels-raised variant
+Knee,Isomestic Hanstring Curl,Mapped,RH-054,Typo in outline
+Hip,Seated IR,New,RH-069
+Hip,Seated ER,Mapped,RH-037
+Hip,4-Way Hip,Mapped,EX-078,"Covers EX-078 to EX-081 (abd, ext, flex, add)"
+Hip,Prone Hip Flexor,New (confirm),RH-070,Stretch or strength drill?
+Hip,Lateral Lunge,Mapped,EX-073
+Hip,Goblet Squat,Mapped,EX-085
+Hip,Standing Abduction,Mapped,EX-078
+Hip,Copenhagen Dips,Mapped,EX-133,Dynamic variant
+Hip,Copenhagen Iso,Mapped,EX-133
+Hip,Copenhagens S.L.,Mapped,EX-133,Short lever
+Hip,Copenhagens L.L.,Mapped,EX-133,Long lever
+Back,Kelso Row,New (confirm),EX-171,May duplicate EX-170
+Back,Superman Iso,New,EX-173
+Back,Scapular Pull-Ups,New,EX-174
+Back,Pull-Ups,Mapped,EX-022
+Back,Negative Pull-Ups,Mapped,EX-022,Eccentric variant
+Back,Weighted Pull-Ups,Mapped,EX-022
+Back,SA Cable Row,Mapped,EX-016
+Back,SA DB Row,Mapped,EX-020,Lawnmowers
+Back,Bent-over BB Row,Mapped,EX-018
+Core,TA Breathing,Mapped,RH-024,ADIM
+Core,Bird-Dog,Mapped,RH-026
+Core,Landmine Sit-Up,New,EX-175
+Core,Cable Crunch,New,EX-176
+Core,Ab Wheel,Mapped,EX-116
+Core,Low-High Cable Chop,New,EX-177
+Core,Leg Raises,Mapped,EX-117
+Core,DB / KB / BB Lateral Reach,New,EX-178,"One row, three implements"
+Shoulder,Seated Banded Iso ER / Seated DB ER / Standing Iso ER,Mapped,EX-010,Shoulder ER variants
+Shoulder,Cable ER Iso Walk,New,EX-179
+Shoulder,KB Armbar Reach,New,EX-180
+Elbow,DB Bicep Curl / BB Curl / EZ Bar Curl / DB Prone Curl,Mapped,EX-055,Curl variants
+Elbow,DB Hammer Curl,Mapped,EX-061
+Concussion,Walking Laps / Jogging Laps,Mapped,RH-059,Walk-jog ladder
+Concussion,3 Cone Accel-Deccel Progression,New,RH-071
+Concussion,6 Cone Star COD,New,RH-072
+Concussion,SS Drills,New (confirm),RH-073

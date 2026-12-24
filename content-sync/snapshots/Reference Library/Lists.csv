@@ -1,0 +1,42 @@
+Region,Track,Pain rule,Load tags,LE weight-bearing,UE weight-bearing,Chain,Contraction,Credential,Yes / No,,Library summary,Rehab DB,Exercise DB,,Compensation pattern codes,Correction stages,,Session block,Phase,Side,Event type,Case status,Goal tier,Case track,Window type,,,,Match day,Effusion (modified stroke test),Side (detail),Gate set (running-phase map),Running phase (RTR checklist guards entry)
+Knee,rehab,Pain-free (protection),None,NWB-compatible,None,OKC,isometric,None,Y,,Total exercises,314,185,,L1 Dynamic knee valgus,1 Treatment: joint and soft-tissue mobilization (manual therapy / modalities),,Monitor,P0,Involved,Injury,Active,A,rehab,Phase window,,,,Monday,Zero,Involved,ACL-R,P4
+Hip / pelvis,both,"Per phase: pain-free in protection; later < 5/10 during and after, settled by next morning, not rising week to week (Silbernagel)",anterior tibial shear,PWB,"Partial (quadruped, wall, elbows)",CKC,isotonic,BFR certification + screen (TEF A9.6),N,,Phase 0,32,0,,L2 Contralateral pelvic drop / Trendelenburg,"2 Activation: movement prep, mobility, stabilization and motor control. With treatment, opens the window for motor learning",,Treatment,P1,Uninvolved,Surgery,On hold,B,transition,RTS expectation,,,,Tuesday,Trace,Uninvolved,Hamstring,P2
+Thigh,training,"< 5/10 during and after, settled by next morning, not rising week to week (Silbernagel)",posterior tibial shear,FWB,"Full (plank, push-up, hanging)",Mixed,eccentric-emphasis,NMES (per state practice act),,,Phase 1,151,1,,L3 Lateral trunk lean over stance leg,"3 Controlled loading: load the tissues / patterns just activated, through a specific range, slow and controlled tempo, specific cueing, to build neuromuscular control and neural drive and correct the movement pattern",,Activation,P2,Bilateral,,Discharged,C,,Floor,,,,Wednesday,1+,Bilateral,Generic,P4
+Lower leg,,"< 5/10 during and after, settled by next morning, not rising week to week (Silbernagel; tendinopathy)",knee valgus load,N/A (no LE load),,Passive / manual,plyometric,Manual therapy training (MTF v2 tiers),,,Phase 2,232,74,,L4 Quadriceps avoidance / offloading the injured knee,"4 Weight room / performance: strengthen the rest of the body around the injury, integrate into the kinetic chain, plyometrics, field work and conditioning",,Controlled loading,P3,N/A,,Transitioned to training,,,Soft floor,,,,Thursday,2+,Left
+Ankle / foot,,< 2/10 and no effusion increase next day (knee impact / running),knee varus load,,,,AROM / AAROM,None for external cueing; internal work = pelvic-health PT (TEF B2.1),,,Phase 3,234,137,,L5 Stiff landing,,,Plyometrics,P4,,,,,,Clinical checkpoint,,,,Friday,3+,Right
+Lower extremity (multi-joint),,"Symptom response: centralizes, never peripheralizes (spine)",tibial rotation / pivot,,,,motor control (low load),Referral only,,,Phase 4,184,173,,L6 Heel rise / forward trunk in squat (limited dorsiflexion),,,Field-based,P5,,,,,,Referral checkpoint,,,,Saturday
+Lumbar spine,,,loaded knee flexion > 60°,,,,passive / stretch,,,,Phase 5,63,176,,L7 Excessive pronation / medial arch collapse,,,Weight room,PM,,,,,,Referral rule,,,,Sunday
+Thoracic spine / rib cage,,,loaded knee flexion > 90°,,,,conditioning (cyclic),,,,Maintenance (M),142,183,,L8 Extensor lag / reduced stance-phase knee extension,,,Conditioning,,,,,,,Tissue healing (info),,,,No match
+Cervical spine,,,resisted knee flexion,,,,,,,,Track: rehab,105,0,,L9 Hamstring-dominant hip extension / anterior pelvic tilt,,,Recovery
+Core / trunk,,,hamstring long-length load,,,,,,,,Track: both,209,168,,L10 Lumbar flexion in the hinge,,,
+Pelvic floor,,,hip adductor long-lever load,,,,,,,,Track: training,0,15,,"L11 Running overstride, crossover gait, hip adduction"
+Shoulder,,,ankle inversion load,,,,,,,,Open review flags,313,32,,T1 Breath-holding / Valsalva bracing
+Scapula,,,dorsiflexion + external rotation (syndesmosis),,,,,,,,,,,,T2 Rib flare / lumbar hyperextension overhead or in plank
+Elbow / forearm,,,end-range dorsiflexion under load (Achilles compression),,,,,,,,How the tabs connect,,,,T3 Loss of trunk control under rotation
+Wrist / hand,,,impact / landing,,,,,,,,"Each exercise has one ID (RH- or EX-). Progresses to, Regresses to and Same as columns link rows across both databases. Phase checkboxes and the Lists tab values are shared, so one filter works on both tabs. Load tags name what the exercise produces; the generator excludes a row when its tag matches an active restriction.",,,,U1 Scapular dyskinesis
+Upper extremity (multi-joint),,,plyometric (SSC),,,,,,,,,,,,U2 Shoulder hiking during elevation
+Total body,,,cutting / change of direction,,,,,,,,,,,,U3 Forward head / cervical protraction under load
+,,,max-velocity sprint,,,,,,,,,,,,U4 Limited thoracic extension / rotation
+,,,loaded lumbar flexion,,,,,,,,,,,,L12 Lumbar extension instead of hip extension
+,,,lumbar flexion end-range,,,,,,,,,,,,L13 Loss of hip–trunk dissociation
+,,,lumbar extension end-range
+,,,loaded trunk rotation
+,,,axial spinal load
+,,,cervical extension end-range
+,,,high intra-abdominal pressure / Valsalva
+,,,elbow valgus load
+,,,shoulder end-range ER
+,,,shoulder 90/90 abduction-ER
+,,,overhead loading
+,,,resisted shoulder IR
+,,,resisted elbow flexion / supination
+,,,shoulder horizontal abduction end-range
+,,,grip load
+,,,"deep hip flexion (loaded, > 90°)"
+,,,hip extension end-range (loaded / stretch)
+,,,pelvic shear / asymmetric single-leg loading (SIJ)
+,,,resisted shoulder ER / elevation (cuff load)
+,,,upper-extremity weight-bearing (closed chain)
+,,,"AC joint compression (cross-body / horizontal adduction, end-range elevation, hand-behind-back)"
+,,,"posterior capsule load (flexion + IR + horizontal adduction; push-ups, bench)"
+,,,hip adduction / lateral hip compression (gluteal tendon)
